@@ -23,6 +23,21 @@ state, and leaves the Clause 04 runtime unchanged. See
 [`ADR-0004`](docs/architecture/ADR-0004-shared-governed-kernel.md) and the
 [`Phase 3 implementation guide`](docs/implementation/toolkit_release_0_2_phase_3_shared_kernel.md).
 
+Toolkit Release 0.2 Phase 4 adds the deterministic Clause 05 question bank,
+evidence map, adapter, and aggregation library. It contains 21 mandatory
+questions, 46 mappings, and 15 source artifacts. Phase 04 was approved on
+9 October 2026 and merged through PR #22. Its approved candidate is
+`759e2542b61dcdcbbde6a0094f65534cb870c445`. See
+[`ADR-0005`](docs/architecture/ADR-0005-clause05-deterministic-layer.md).
+There is no governed Clause 05 runtime workflow yet.
+
+As of 8 December 2026, Phases 01–04 are approved; Phases 05–07 and overall
+Toolkit Release 0.2 approval remain outstanding. Option B, a clause-neutral
+human applicability decision record, is approved for design only. Its
+implementation is pending; see
+[`ADR-0006`](docs/architecture/ADR-0006-governed-applicability.md). The Python
+package remains at `0.4.0`.
+
 ## Requirements
 
 - Python 3.11 or newer
@@ -58,6 +73,11 @@ python -m pip install -e "./MVP_1[dev]"
 ```
 
 ## Validation
+
+The recorded local regression on 7 December 2026 passed 402 tests with Python
+3.12.0. GitHub Actions run `37914097029` succeeded on Python 3.11, 3.12, and
+3.13. These are prior validation records, not new results from this
+documentation reconciliation.
 
 Run the complete test suite from the repository root:
 

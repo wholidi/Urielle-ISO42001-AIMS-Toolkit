@@ -46,6 +46,9 @@ Each workbook contains:
 - Evidence mapping guidance
 - Improvement recommendations
 
+`05_Leadership/` currently contains a Clause 05 register. The executable
+Clause 05 material is the Phase 04 deterministic library under `MVP_1/`.
+
 ---
 
 ## Methodology
@@ -96,21 +99,15 @@ The ERT provides traceability between:
 
 ## Repository Structure
 
+Implemented at the repository root: `04_Context/`, `05_Leadership/`,
+`Evidence_Repository/`, and `MVP_1/`. The following are roadmap directories,
+not directories in this checkout: `06_Planning/` through `10_Improvement/`,
+`Annex_A/` through `Annex_D/`, and `Reference/`.
+
 ```text
 04_Context/
 05_Leadership/
-06_Planning/
-07_Support/
-08_Operation/
-09_Performance_Evaluation/
-10_Improvement/
-
-Annex_A/
-Annex_B/
-Annex_C/
-Annex_D/
-
-Reference/
+Evidence_Repository/
 
 MVP_1/
 ├── agentic_assessment/
@@ -124,7 +121,8 @@ MVP_1/
 └── tests/
 ```
 
-`04_Context/` through `Reference/` are the manual, template-based AIMS framework described above. `MVP_1/` is a separate, executable agentic assessment pilot — see the next section.
+`04_Context/` and `05_Leadership/` hold the current manual toolkit material.
+`MVP_1/` is the separate executable assessment pilot described below.
 
 ---
 
@@ -132,7 +130,19 @@ MVP_1/
 
 Alongside the template-based AIMS framework above, `MVP_1/` is a separate, executable pilot showing how a governed agentic assessment workflow can be layered on top of the frozen deterministic ISO/IEC 42001 Clause 04 implementation without replacing its scoring authority.
 
-Scope: ISO/IEC 42001 Clause 4 only.
+The existing runtime workflow covers Clause 04. Toolkit Release 0.2 also
+implements a Clause 05 deterministic configuration and adapter library; it
+does not yet provide a governed Clause 05 workflow.
+
+### Toolkit Release 0.2 checkpoint (8 December 2026)
+
+Phases 01–04 are approved. Phase 04 was merged through PR #22 after human
+approval on 9 October 2026. Its Clause 05 layer has 21 mandatory questions,
+46 mappings, and 15 source artifacts. The Clause 04 authoritative engine
+remains frozen. Phases 05–07 and overall Release 0.2 approval are outstanding.
+Option B, a clause-neutral human applicability decision record, is approved
+for design only; implementation remains pending. See
+[`ADR-0006`](MVP_1/docs/architecture/ADR-0006-governed-applicability.md).
 
 The design principle is:
 
@@ -241,9 +251,11 @@ Clean-clone installation, test, and acceptance-demo commands are documented in
 - [x] Acceptance evidence generation
 
 Next:
-- Extend the governed assessment pattern beyond Clause 04
-- Add additional acceptance scenarios for incomplete and review-required evidence
-- Continue strengthening human-review and audit-trace boundaries
+- Integrate the approved Clause 05 deterministic layer into a governed runtime
+  in a later phase.
+- Implement the separately approved applicability design after contract and
+  governance review.
+- Complete Phases 05–07 and seek overall Release 0.2 approval.
 
 ### Version 0.1
 - Clause 4 Context Toolkit

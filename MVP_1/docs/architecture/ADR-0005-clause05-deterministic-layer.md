@@ -54,3 +54,23 @@ F02 remains ACTION OPEN until independent verification and the human owner's clo
 Step 4 adds no supervisor, runtime workflow, governance registration, permission expansion,
 portfolio scenario, release tag, model-use authority, autonomous decision authority or certification
 conclusion. Those remain outside P04.
+
+## Closure addendum — 2026-12-08
+
+The proposed checkpoint above is retained as the historical design record.
+Phase 04 was subsequently approved by the human owner on 2026-10-09. Approved
+candidate `759e2542b61dcdcbbde6a0094f65534cb870c445` was merged through
+PR #22. The issued historical audit workbook records E01–E04 ACCEPTED,
+T01–T04 PASS, and F01–F04 CLOSED / ACCEPTED. Thus the earlier F02 ACTION OPEN
+statement documents the pre-closure state, not the current disposition.
+
+The approved implementation has 21 mandatory Clause 05 questions, 46 mappings,
+and 15 source artifacts. The Clause 04 authoritative engine remains frozen;
+v1/v2 contracts, the P03 shared kernel, and existing Phase 04 behavior retain
+their approved boundaries. This addendum does not erase the original
+limitations or turn a historical audit disposition into a new independent
+audit result. Phases 05–07 and overall Release 0.2 approval remain outstanding.
+Conditional applicability is still unresolved by Phase 04 unless an explicit
+caller decision places the mapping in scope; Phase 04 does not create a
+governed human applicability decision record. ADR-0006 records the later
+design approval for that record. Its implementation is pending.
