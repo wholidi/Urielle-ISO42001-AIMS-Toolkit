@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-08 — W0.6 documentation reconciliation
+
+Status: Documentation-only checkpoint; human review pending.
+
+- Reconciled Toolkit Release 0.2 Phases 01–04 as approved. Phase 04 approved
+  candidate `759e2542b61dcdcbbde6a0094f65534cb870c445` was merged through
+  PR #22 following human approval dated 2026-10-09.
+- Recorded the issued historical audit dispositions: E01–E04 ACCEPTED,
+  T01–T04 PASS, and F01–F04 CLOSED / ACCEPTED. Earlier entries below retain
+  their point-in-time status and limitations.
+- Recorded the implemented Clause 05 inventory: 21 mandatory questions, 46
+  mappings, and 15 source artifacts. The Clause 04 engine remains frozen.
+- Recorded prior validation: 402 passed locally on Python 3.12.0 on
+  2026-12-07; GitHub Actions run `37914097029` succeeded on Python 3.11,
+  3.12, and 3.13. No new regression or independent audit was performed here.
+- Added an ADR-0005 closure addendum and ADR-0006 for Option B, the
+  clause-neutral human applicability decision record. Option B is design
+  approved; implementation is pending.
+- Phases 05–07 and overall Release 0.2 approval remain outstanding. Frozen
+  v1/v2 contracts, Phase 04 behavior, and package version `0.4.0` are unchanged.
+
 ## Toolkit Release 0.2 - Step 3 Shared Governed Kernel
 
 Date: 2026-09-16

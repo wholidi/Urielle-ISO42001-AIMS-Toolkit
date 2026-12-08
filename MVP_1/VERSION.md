@@ -18,12 +18,35 @@ Current Evidence Integrity Milestone: Phase 4
 Evidence Integrity Status: Complete; local regression and Python 3.11–3.13 CI passed
 
 Current Toolkit Roadmap Milestone: Toolkit Release 0.2 — Clause 05 Leadership
-Toolkit Release Status: Step 1 baseline and governance alignment locally complete; remote CI pending
+Toolkit Release Status: Phases 01–04 approved; Phases 05–07 and overall Release 0.2 approval outstanding
 
 Python Package Version: 0.4.0
 
 The Toolkit Release 0.2 roadmap label is separate from the Python package
 version. It does not downgrade or replace package version 0.4.0.
+
+## Release 0.2 reconciliation — 2026-12-08
+
+- Phase 04 approved candidate: `759e2542b61dcdcbbde6a0094f65534cb870c445`;
+  merged through PR #22 after human approval dated 2026-10-09.
+- The issued historical audit workbook records E01–E04 ACCEPTED, T01–T04
+  PASS, and F01–F04 CLOSED / ACCEPTED. This is a record of historical
+  disposition, not a new audit conclusion.
+- The implemented Clause 05 layer contains 21 mandatory questions, 46
+  mappings, and 15 source artifacts. It has no governed Clause 05 runtime
+  workflow at this checkpoint.
+- Local regression recorded on 2026-12-07: 402 passed on Python 3.12.0.
+  GitHub Actions run `37914097029` succeeded on Python 3.11, 3.12, and 3.13.
+  No new regression was run for this documentation update.
+- Option B, a clause-neutral human applicability decision record, is design
+  approved; implementation remains pending. See `docs/architecture/ADR-0006-governed-applicability.md`.
+- The frozen Clause 04 engine remains authoritative for its readiness score.
+  Frozen v1/v2 contracts and existing Phase 04 behavior are unchanged.
+- Package version remains `0.4.0`; overall Toolkit Release 0.2 is not approved.
+
+The older milestone and validation entries below retain their original
+point-in-time meaning. Historical audit limitations remain in force and are
+not superseded by the Phase 04 closure record.
 
 Release Artifact:
 - MVP1-Clause04-Pilot-v1.0.zip
