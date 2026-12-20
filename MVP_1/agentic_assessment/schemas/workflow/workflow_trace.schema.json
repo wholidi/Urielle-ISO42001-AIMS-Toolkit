@@ -1,0 +1,402 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow.workflow_trace",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "$ref": "#/$defs/V"
+    },
+    "trace_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "assessment_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "run_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "execution_revision_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "approved_plan_revision_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ID"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "provider_snapshot_digest": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/D"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "governance_snapshot_digest": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/D"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authority_snapshot_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ID"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "assurance_classification": {
+      "type": "string",
+      "enum": [
+        "CONTROLLED_DEMONSTRATION",
+        "CONTROLLED_EXTERNAL_AUTHORITY"
+      ]
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      },
+      "minItems": 0
+    },
+    "record_revisions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record_revision"
+      },
+      "minItems": 0
+    },
+    "requirement_summaries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/requirement_summary"
+      },
+      "minItems": 0
+    },
+    "execution_state": {
+      "type": "string",
+      "enum": [
+        "CREATED",
+        "RUNNING",
+        "WAITING_FOR_HUMAN",
+        "BLOCKED",
+        "VALIDATION_FAILED",
+        "FAILED",
+        "COMPLETED"
+      ]
+    },
+    "trace_digest": {
+      "$ref": "#/$defs/D"
+    }
+  },
+  "required": [
+    "schema_version",
+    "trace_id",
+    "assessment_id",
+    "run_id",
+    "execution_revision_id",
+    "approved_plan_revision_id",
+    "provider_snapshot_digest",
+    "governance_snapshot_digest",
+    "authority_snapshot_id",
+    "assurance_classification",
+    "entries",
+    "record_revisions",
+    "requirement_summaries",
+    "execution_state",
+    "trace_digest"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "entry_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "sequence": {
+          "$ref": "#/$defs/POS"
+        },
+        "stage_id": {
+          "type": "string",
+          "enum": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06",
+            "S07",
+            "S08",
+            "S09",
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14"
+          ]
+        },
+        "component_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "event_type": {
+          "type": "string",
+          "enum": [
+            "GOVERNANCE_VALIDATED",
+            "PROVIDER_VALIDATED",
+            "PLAN_APPROVAL_VALIDATED",
+            "AUTHORIZATION_VALIDATED",
+            "AUTHORIZATION_DENIED",
+            "APPLICABILITY_RESOLVED",
+            "DECISION_SUPERSEDED",
+            "COVERAGE_VALIDATED",
+            "RECORD_REVISION_BOUND",
+            "REQUIREMENT_AGGREGATED",
+            "FINALIZATION_EVALUATED",
+            "EXECUTION_STATE_CHANGED",
+            "OUTPUT_COMMITTED",
+            "STAGE_EXECUTION"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "STARTED",
+            "SUCCEEDED",
+            "BLOCKED",
+            "FAILED",
+            "AWAITING_HUMAN"
+          ]
+        },
+        "occurred_at": {
+          "$ref": "#/$defs/T"
+        },
+        "subject_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authorization_record_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "v2_event_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reason_code": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "result_digest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/D"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "entry_id",
+        "sequence",
+        "stage_id",
+        "component_id",
+        "event_type",
+        "status",
+        "occurred_at",
+        "subject_revision_id",
+        "authorization_record_id",
+        "v2_event_id",
+        "reason_code",
+        "result_digest"
+      ],
+      "additionalProperties": false
+    },
+    "record_revision": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "ASSESSMENT_PLAN",
+            "PLAN_APPROVAL_BINDING",
+            "HUMAN_AUTHORIZATION_RECORD",
+            "APPLICABILITY_DECISION_RECORD",
+            "AUTHORITY_SNAPSHOT",
+            "EVIDENCE_MANIFEST",
+            "EVIDENCE_MAPPING",
+            "EVIDENCE_LIFECYCLE_RECORD",
+            "EVIDENCE_ACCEPTANCE_RECORD",
+            "REQUIREMENT_ASSESSMENT",
+            "FINDING",
+            "REPORT_STATE",
+            "EXECUTION_EVENT",
+            "WORKFLOW_TRACE",
+            "FINALIZATION_RECORD"
+          ]
+        },
+        "logical_record_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "record_revision_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "content_digest": {
+          "$ref": "#/$defs/D"
+        },
+        "dependency_revision_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 0
+        },
+        "supersedes_record_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "record_type",
+        "logical_record_id",
+        "record_revision_id",
+        "content_digest",
+        "dependency_revision_ids",
+        "supersedes_record_revision_id"
+      ],
+      "additionalProperties": false
+    },
+    "requirement_summary": {
+      "type": "object",
+      "properties": {
+        "requirement_ref": {
+          "$ref": "#/$defs/REF"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "SUPPORTED",
+            "UNSUPPORTED",
+            "UNRESOLVED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "expected_question_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 1
+        },
+        "assessment_revision_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 0
+        },
+        "missing_question_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 0
+        },
+        "unresolved_question_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "requirement_ref",
+        "outcome",
+        "expected_question_ids",
+        "assessment_revision_ids",
+        "missing_question_ids",
+        "unresolved_question_ids"
+      ],
+      "additionalProperties": false
+    },
+    "D": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+    },
+    "ID": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9_.:-]+(?![\\s\\S])"
+    },
+    "POS": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9223372036854775807
+    },
+    "REF": {
+      "type": "string",
+      "pattern": "[^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+      "not": {
+        "pattern": "[\\ud800-\\udfff]"
+      }
+    },
+    "T": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{6}Z(?![\\s\\S])",
+      "format": "date-time"
+    },
+    "V": {
+      "type": "string",
+      "const": "1.0.0"
+    }
+  }
+}

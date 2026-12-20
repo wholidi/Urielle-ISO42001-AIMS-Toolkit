@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow.authority_snapshot",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "$ref": "#/$defs/V"
+    },
+    "authority_snapshot_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "authority_registry_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "revision": {
+      "$ref": "#/$defs/REV"
+    },
+    "issued_at": {
+      "$ref": "#/$defs/T"
+    },
+    "effective_from": {
+      "$ref": "#/$defs/T"
+    },
+    "effective_until": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/T"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "assurance_classification": {
+      "type": "string",
+      "enum": [
+        "CONTROLLED_DEMONSTRATION",
+        "CONTROLLED_EXTERNAL_AUTHORITY"
+      ]
+    },
+    "principals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/principal"
+      },
+      "minItems": 0
+    },
+    "role_assignments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/role_assignment"
+      },
+      "minItems": 0
+    },
+    "revocations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/revocation"
+      },
+      "minItems": 0
+    },
+    "independence_rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/independence_rule"
+      },
+      "minItems": 0
+    },
+    "source_reference": {
+      "$ref": "#/$defs/REF"
+    },
+    "supersedes_snapshot_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ID"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "snapshot_digest": {
+      "$ref": "#/$defs/D"
+    }
+  },
+  "required": [
+    "schema_version",
+    "authority_snapshot_id",
+    "authority_registry_id",
+    "revision",
+    "issued_at",
+    "effective_from",
+    "effective_until",
+    "assurance_classification",
+    "principals",
+    "role_assignments",
+    "revocations",
+    "independence_rules",
+    "source_reference",
+    "supersedes_snapshot_id",
+    "snapshot_digest"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "principal": {
+      "type": "object",
+      "properties": {
+        "principal_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "principal_type": {
+          "type": "string",
+          "enum": [
+            "HUMAN"
+          ]
+        },
+        "external_identity_ref": {
+          "$ref": "#/$defs/REF"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "ACTIVE",
+            "INACTIVE"
+          ]
+        }
+      },
+      "required": [
+        "principal_id",
+        "principal_type",
+        "external_identity_ref",
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "role_assignment": {
+      "type": "object",
+      "properties": {
+        "assignment_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "principal_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "AIMS_OWNER",
+            "AI_GOVERNANCE_LEAD",
+            "EVIDENCE_OWNER",
+            "INDEPENDENT_REVIEWER"
+          ]
+        },
+        "scope_type": {
+          "type": "string",
+          "enum": [
+            "ASSESSMENT",
+            "PROVIDER"
+          ]
+        },
+        "scope_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "effective_from": {
+          "$ref": "#/$defs/T"
+        },
+        "effective_until": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/T"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "assignment_id",
+        "principal_id",
+        "role",
+        "scope_type",
+        "scope_id",
+        "effective_from",
+        "effective_until"
+      ],
+      "additionalProperties": false
+    },
+    "revocation": {
+      "type": "object",
+      "properties": {
+        "revocation_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "target_type": {
+          "type": "string",
+          "enum": [
+            "PRINCIPAL",
+            "ROLE_ASSIGNMENT",
+            "AUTHORIZATION"
+          ]
+        },
+        "target_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "effective_at": {
+          "$ref": "#/$defs/T"
+        },
+        "reason": {
+          "$ref": "#/$defs/REF"
+        },
+        "source_reference": {
+          "$ref": "#/$defs/REF"
+        }
+      },
+      "required": [
+        "revocation_id",
+        "target_type",
+        "target_id",
+        "effective_at",
+        "reason",
+        "source_reference"
+      ],
+      "additionalProperties": false
+    },
+    "independence_rule": {
+      "type": "object",
+      "properties": {
+        "rule_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "ACCEPT_ASSESSMENT_FINDING",
+            "MODIFY_ASSESSMENT_FINDING",
+            "REJECT_ASSESSMENT_FINDING",
+            "CONFIRM_NOT_APPLICABLE",
+            "APPROVE_EVIDENCE_DECISION",
+            "APPROVE_ASSESSMENT_PLAN",
+            "CONFIRM_APPLICABLE",
+            "RECORD_UNDETERMINED_APPLICABILITY",
+            "RECORD_EVIDENCE_CONTENT_REVIEW"
+          ]
+        },
+        "distinct_from_originator": {
+          "$ref": "#/$defs/B"
+        },
+        "distinct_from_content_reviewer": {
+          "$ref": "#/$defs/B"
+        },
+        "distinct_from_evidence_acceptor": {
+          "$ref": "#/$defs/B"
+        },
+        "distinct_approvers_required": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "rule_id",
+        "action",
+        "distinct_from_originator",
+        "distinct_from_content_reviewer",
+        "distinct_from_evidence_acceptor",
+        "distinct_approvers_required"
+      ],
+      "additionalProperties": false
+    },
+    "B": {
+      "type": "boolean"
+    },
+    "D": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+    },
+    "ID": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9_.:-]+(?![\\s\\S])"
+    },
+    "REF": {
+      "type": "string",
+      "pattern": "[^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+      "not": {
+        "pattern": "[\\ud800-\\udfff]"
+      }
+    },
+    "REV": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "T": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{6}Z(?![\\s\\S])",
+      "format": "date-time"
+    },
+    "V": {
+      "type": "string",
+      "const": "1.0.0"
+    }
+  }
+}

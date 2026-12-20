@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow.finalization_record",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "$ref": "#/$defs/V"
+    },
+    "finalization_record_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "assessment_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "execution_revision_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "approved_plan_revision_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "record_set_digest": {
+      "$ref": "#/$defs/D"
+    },
+    "trace_prefix_digest": {
+      "$ref": "#/$defs/D"
+    },
+    "mandatory_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "assessed_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "applicable_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "not_applicable_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "unresolved_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "unsupported_question_count": {
+      "$ref": "#/$defs/N"
+    },
+    "required_finding_count": {
+      "$ref": "#/$defs/N"
+    },
+    "disposed_finding_count": {
+      "$ref": "#/$defs/N"
+    },
+    "gate_results": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/gate_result"
+      },
+      "minItems": 14,
+      "maxItems": 14
+    },
+    "eligibility": {
+      "type": "string",
+      "enum": [
+        "ELIGIBLE",
+        "NOT_ELIGIBLE"
+      ]
+    },
+    "evaluated_at": {
+      "$ref": "#/$defs/T"
+    }
+  },
+  "required": [
+    "schema_version",
+    "finalization_record_id",
+    "assessment_id",
+    "execution_revision_id",
+    "approved_plan_revision_id",
+    "record_set_digest",
+    "trace_prefix_digest",
+    "mandatory_question_count",
+    "assessed_question_count",
+    "applicable_question_count",
+    "not_applicable_question_count",
+    "unresolved_question_count",
+    "unsupported_question_count",
+    "required_finding_count",
+    "disposed_finding_count",
+    "gate_results",
+    "eligibility",
+    "evaluated_at"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "gate_result": {
+      "type": "object",
+      "properties": {
+        "gate_id": {
+          "type": "string",
+          "enum": [
+            "FG01",
+            "FG02",
+            "FG03",
+            "FG04",
+            "FG05",
+            "FG06",
+            "FG07",
+            "FG08",
+            "FG09",
+            "FG10",
+            "FG11",
+            "FG12",
+            "FG13",
+            "FG14"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_ESTABLISHED"
+          ]
+        },
+        "reason_code": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ID"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis_revision_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ID"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "gate_id",
+        "status",
+        "reason_code",
+        "basis_revision_ids"
+      ],
+      "additionalProperties": false
+    },
+    "D": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+    },
+    "ID": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9_.:-]+(?![\\s\\S])"
+    },
+    "N": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9223372036854775807
+    },
+    "T": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{6}Z(?![\\s\\S])",
+      "format": "date-time"
+    },
+    "V": {
+      "type": "string",
+      "const": "1.0.0"
+    }
+  }
+}
