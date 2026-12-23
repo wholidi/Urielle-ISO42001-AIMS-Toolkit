@@ -26,6 +26,28 @@ _OPERATIONS = {
     _GATEWAY: (_RESOURCE, {"VALIDATE_HUMAN_AUTHORIZATION", "CONSUME_HUMAN_AUTHORIZATION"}),
     _INTAKE: ("AUTHORITY_SNAPSHOT", {"VERIFY_AUTHORITY_SNAPSHOT"}),
 }
+_S34_OPERATIONS = {
+    **_OPERATIONS,
+    "generic_workflow.engine": ("DRAFT_ASSESSMENT", {
+        "VALIDATE_GOVERNANCE",
+        "SELECT_PROVIDER",
+        "VERIFY_APPROVED_PLAN",
+        "RESOLVE_APPLICABILITY",
+        "BUILD_EVIDENCE_MAPPINGS",
+        "VERIFY_EVIDENCE_INTEGRITY",
+        "RECORD_CONTENT_REVIEW",
+        "RECORD_EVIDENCE_ACCEPTANCE",
+        "ASSESS_QUESTIONS",
+        "AGGREGATE_REQUIREMENTS",
+        "DERIVE_DRAFT_FINDINGS",
+        "RECORD_FINDING_DISPOSITION",
+        "ASSEMBLE_DRAFT",
+    }),
+}
+_POLICY_PROFILES = {
+    "S2": ("GENERIC_WORKFLOW_S2", "generic_workflow_policy.yaml", _OPERATIONS),
+    "S34": ("GENERIC_WORKFLOW_S34", "generic_workflow_policy_s34.yaml", _S34_OPERATIONS),
+}
 _OVERRIDE = "OVERRIDE_POLICY_DECISION"
 _ACTION = re.compile(r"[A-Z][A-Z0-9_]{2,99}")
 _LEAD = "AI_GOVERNANCE_LEAD"
@@ -103,17 +125,17 @@ def _rule_index(rows):
     return result
 
 
-def _load_policy(data, expected_digest):
+def _load_policy(data, expected_digest, policy_id, operations):
     _require(_is_digest(expected_digest), "missing_policy_pin")
     _require(type(data) is bytes and raw_digest(data.replace(b"\r\n", b"\n")) == expected_digest, "untrusted_policy")
     policy = _parse_document(data, "yaml")
     _shape(policy, "schema_version policy_id assurance_classification components permissions rules")
-    _require(policy["schema_version"] == "1.0.0" and policy["policy_id"] == "GENERIC_WORKFLOW_S2"
+    _require(policy["schema_version"] == "1.0.0" and policy["policy_id"] == policy_id
              and policy["assurance_classification"] == DEMONSTRATION, "invalid_policy_identity")
-    registry = _index(policy["components"], "component_id", _OPERATIONS.keys())
-    permissions = _index(policy["permissions"], "component_id", _OPERATIONS.keys())
+    registry = _index(policy["components"], "component_id", operations.keys())
+    permissions = _index(policy["permissions"], "component_id", operations.keys())
     compiled = {}
-    for component, (resource, actions) in _OPERATIONS.items():
+    for component, (resource, actions) in operations.items():
         entry, matrix = registry[component], permissions[component]
         _shape(entry, "component_id enabled execution_mode allowed_actions denied_actions")
         _shape(matrix, "component_id resource allowed_actions denied_actions")
@@ -172,14 +194,25 @@ class AuthorizationGateway:
 
     def __init__(self, *, expected_policy_digest: str,
                  trust_context: Callable[[], TrustedAuthorization | None],
-                 policy_bytes: bytes | None = None):
+                 policy_bytes: bytes | None = None, policy_profile: str = "S2"):
         _require(callable(trust_context), "missing_trust_provider")
+        _require(type(policy_profile) is str and policy_profile in _POLICY_PROFILES,
+                 "unknown_policy_profile")
+        policy_id, resource, operations = _POLICY_PROFILES[policy_profile]
         if policy_bytes is None:
-            policy_bytes = files("governance").joinpath("generic_workflow_policy.yaml").read_bytes()
-        self._permissions, self._rules = _load_policy(policy_bytes, expected_policy_digest)
+            policy_bytes = files("governance").joinpath(resource).read_bytes()
+        self._permissions, self._rules = _load_policy(
+            policy_bytes, expected_policy_digest, policy_id, operations,
+        )
+        self._policy_identity = policy_profile, expected_policy_digest
         self._trust_context = trust_context
         self._consumed = {}
         self._lock = Lock()
+
+    @property
+    def policy_identity(self):
+        """Return the profile and trusted resource pin selected at setup."""
+        return self._policy_identity
 
     def check_operation(self, *, component_id: str, resource: str, action: str) -> Decision:
         """Evaluate deterministic operation permission only."""
