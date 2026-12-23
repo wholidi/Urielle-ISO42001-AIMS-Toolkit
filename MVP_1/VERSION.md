@@ -22,6 +22,11 @@ Toolkit Release Status: Phases 01–04 approved; Phases 05–07 and overall Rele
 
 Python Package Version: 0.4.0
 
+Phase 05 candidate: Governed Clause 05 draft, finalization and controlled
+publication implemented for independent review. Human closure and overall
+Toolkit Release 0.2 approval are pending.
+
+
 The Toolkit Release 0.2 roadmap label is separate from the Python package
 version. It does not downgrade or replace package version 0.4.0.
 

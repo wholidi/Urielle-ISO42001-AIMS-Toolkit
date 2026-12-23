@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "workflow.human_authorization_record",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "$ref": "#/$defs/V"
+    },
+    "authorization_record_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "authority_snapshot_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "assessment_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "ACCEPT_ASSESSMENT_FINDING",
+        "MODIFY_ASSESSMENT_FINDING",
+        "REJECT_ASSESSMENT_FINDING",
+        "CONFIRM_NOT_APPLICABLE",
+        "APPROVE_EVIDENCE_DECISION",
+        "APPROVE_ASSESSMENT_PLAN",
+        "CONFIRM_APPLICABLE",
+        "RECORD_UNDETERMINED_APPLICABILITY",
+        "RECORD_EVIDENCE_CONTENT_REVIEW"
+      ]
+    },
+    "approval_rule_id": {
+      "type": "string",
+      "enum": [
+        "HAR-001",
+        "HAR-002",
+        "HAR-003",
+        "HAR-004",
+        "HAR-005",
+        "HAR-007",
+        "HAR-008",
+        "HAR-009",
+        "HAR-010"
+      ]
+    },
+    "subject_type": {
+      "type": "string",
+      "enum": [
+        "ASSESSMENT_PLAN",
+        "APPLICABILITY_DECISION",
+        "EVIDENCE_CONTENT_REVIEW",
+        "EVIDENCE_ACCEPTANCE",
+        "FINDING_DISPOSITION"
+      ]
+    },
+    "subject_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "subject_revision_id": {
+      "$ref": "#/$defs/ID"
+    },
+    "subject_digest": {
+      "$ref": "#/$defs/D"
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "APPROVED",
+        "DENIED"
+      ]
+    },
+    "originator_principal_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ID"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "approvals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/approval"
+      },
+      "minItems": 1
+    },
+    "issued_at": {
+      "$ref": "#/$defs/T"
+    },
+    "valid_until": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/T"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source_record_ref": {
+      "$ref": "#/$defs/REF"
+    },
+    "supersedes_authorization_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ID"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "authorization_record_id",
+    "authority_snapshot_id",
+    "assessment_id",
+    "action",
+    "approval_rule_id",
+    "subject_type",
+    "subject_id",
+    "subject_revision_id",
+    "subject_digest",
+    "decision",
+    "originator_principal_id",
+    "approvals",
+    "issued_at",
+    "valid_until",
+    "source_record_ref",
+    "supersedes_authorization_id"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "approval": {
+      "type": "object",
+      "properties": {
+        "principal_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "role_assignment_id": {
+          "$ref": "#/$defs/ID"
+        },
+        "approved_at": {
+          "$ref": "#/$defs/T"
+        },
+        "rationale": {
+          "$ref": "#/$defs/REF"
+        },
+        "basis_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/REF"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "principal_id",
+        "role_assignment_id",
+        "approved_at",
+        "rationale",
+        "basis_refs"
+      ],
+      "additionalProperties": false
+    },
+    "D": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+    },
+    "ID": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9_.:-]+(?![\\s\\S])"
+    },
+    "REF": {
+      "type": "string",
+      "pattern": "[^\\u0009-\\u000d\\u0020\\u0085\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+      "not": {
+        "pattern": "[\\ud800-\\udfff]"
+      }
+    },
+    "T": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{6}Z(?![\\s\\S])",
+      "format": "date-time"
+    },
+    "V": {
+      "type": "string",
+      "const": "1.0.0"
+    }
+  }
+}

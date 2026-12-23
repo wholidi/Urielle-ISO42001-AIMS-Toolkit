@@ -1,5 +1,15 @@
 # Changelog
 
+## Phase 05 - governed Clause 05 closure candidate
+
+- Added the governed Clause 05 draft workflow, reusable provider interface and
+  exact applicability and authorization bindings.
+- Added fourteen finalization gates and controlled local publication with
+  separate postcommit verification under the independently pinned S56 policy.
+- Recorded implementation and verification evidence for independent review.
+  Phase 05 closure and release acceptance are pending. Package version stays 0.4.0.
+
+
 ## 2026-12-08 — W0.6 documentation reconciliation
 
 Status: Documentation-only checkpoint; human review pending.
