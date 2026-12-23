@@ -44,9 +44,17 @@ _S34_OPERATIONS = {
         "ASSEMBLE_DRAFT",
     }),
 }
+_S56_OPERATIONS = {
+    **_S34_OPERATIONS,
+    "generic_workflow.finalization": ("FINALIZATION_CANDIDATE", {"FREEZE_INPUTS", "EVALUATE_GATES"}),
+    "generic_workflow.publication": ("ASSESSMENT_OUTPUT", {
+        "PREPARE_PUBLICATION", "INSTALL_PUBLICATION", "VERIFY_PUBLICATION",
+    }),
+}
 _POLICY_PROFILES = {
     "S2": ("GENERIC_WORKFLOW_S2", "generic_workflow_policy.yaml", _OPERATIONS),
     "S34": ("GENERIC_WORKFLOW_S34", "generic_workflow_policy_s34.yaml", _S34_OPERATIONS),
+    "S56": ("GENERIC_WORKFLOW_S56", "generic_workflow_policy_s56.yaml", _S56_OPERATIONS),
 }
 _OVERRIDE = "OVERRIDE_POLICY_DECISION"
 _ACTION = re.compile(r"[A-Z][A-Z0-9_]{2,99}")

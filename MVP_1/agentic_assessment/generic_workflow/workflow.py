@@ -1,6 +1,7 @@
 """Deterministic Session B workflow producing a governed draft and WC04 trace."""
 
 from collections import defaultdict
+from contextvars import ContextVar
 from copy import deepcopy
 from dataclasses import dataclass, field
 
@@ -12,10 +13,12 @@ from agentic_assessment.shared_kernel.records import ReportState, RequirementAss
 from agentic_assessment.shared_kernel.validation import SharedKernelError, canonical_identifier, require_contract
 
 from .applicability import aggregate_outcomes, resolve_applicability
-from .authority_intake import DEMONSTRATION, _is_digest, _is_id, _validate_time
-from .authorization_gateway import AuthorizationGateway, SubjectBinding
+from .authority_intake import DEMONSTRATION, _is_digest, _is_id, _validate_time, verify_authority
+from .authorization_gateway import AuthorizationGateway, SubjectBinding, TrustedAuthorization
 from .canonicalization import WorkflowError, canonical_bytes, parse_json
+from .finalization import RecordGraph, evaluate_finalization
 from .provider import ProviderRegistry, build_mappings, descriptor_digest
+from .publication import Destination, PublicationError, prepare_bundle, publish, require_permission
 from .records import companion_revision, projection_digest, verify_identities
 from .validation import APPLICABILITY, AUTH, PLAN, TRACE
 
@@ -107,10 +110,12 @@ class _Stop(Exception):
 class DraftWorkflow:
     """Integrate a pinned policy, controlled pack, scope and external approvals."""
 
+    _policy_profile = "S34"
+
     def __init__(self, *, gateway, registry: ProviderRegistry, scope: Scope,
                  resolve_approval, evidence_root):
-        if type(gateway) is not AuthorizationGateway or gateway.policy_identity[0] != "S34":
-            raise WorkflowError("s34_profile_required")
+        if type(gateway) is not AuthorizationGateway or gateway.policy_identity[0] != self._policy_profile:
+            raise WorkflowError(f"{self._policy_profile.lower()}_profile_required")
         if type(registry) is not ProviderRegistry or type(scope) is not Scope or not callable(resolve_approval):
             raise WorkflowError("untrusted_workflow_setup")
         identities = (scope.assessment_id, scope.provider_id, scope.provider_revision,
@@ -154,6 +159,45 @@ class DraftWorkflow:
         return _Attempt(self, deepcopy(request), now, None).execute()
 
 
+@dataclass(frozen=True)
+class FinalApproval:
+    """Current independent S2 context and Session B exact operation bytes."""
+
+    context: TrustedAuthorization
+    operation: bytes | None = None
+
+
+@dataclass(frozen=True)
+class FinalResult(DraftResult):
+    finalization: dict | None = None
+    gate_results: tuple[dict, ...] = ()
+    publication_status: str | None = None
+    receipt: dict | None = None
+
+
+class FinalWorkflow(DraftWorkflow):
+    """S56 uses fresh trusted evidence and recognizes FINAL only after readback."""
+
+    _policy_profile = "S56"
+
+    def __init__(self, *, gateway, registry, scope, resolve_approval, evidence_root,
+                 destination: Destination, finalization_record_id: str, policy_bytes=None, external_dependencies=()):
+        super().__init__(gateway=gateway, registry=registry, scope=scope,
+                         resolve_approval=resolve_approval, evidence_root=evidence_root)
+        if type(destination) is not Destination:
+            raise WorkflowError("trusted_destination_required")
+        if not _is_id(finalization_record_id):
+            raise WorkflowError("external_finalization_id_required")
+        self.finalization_record_id = finalization_record_id
+        self.destination = destination
+        self.external_dependencies = tuple(external_dependencies)
+        self._authorization_context = ContextVar("s56_authorization_context", default=None)
+        self._human_gateway = AuthorizationGateway(
+            expected_policy_digest=gateway.policy_identity[1], policy_profile="S56",
+            policy_bytes=policy_bytes, trust_context=self._authorization_context.get,
+        )
+
+
 class _Attempt:
     def __init__(self, engine, request, now, previous):
         _validate_time(now)
@@ -168,6 +212,12 @@ class _Attempt:
         self.previous = previous
         self.observations = []
         self.applied_subjects = set()
+        self.graph = None
+        self.finalization, self.gate_results, self.publication_status, self.receipt = None, (), None, None
+        if engine._policy_profile == "S56":
+            self.graph = RecordGraph(self.scope.assessment_id, self.scope.plan_revision_id)
+            for identifier, kind, digest in engine.external_dependencies:
+                self.graph.reference(identifier, kind, digest)
         self.trace = dict(
             schema_version="1.0.0", trace_id=f"TRC-{descriptor_digest([request.run_id, self.scope.assessment_id])}",
             assessment_id=self.scope.assessment_id, run_id=request.run_id,
@@ -182,20 +232,32 @@ class _Attempt:
         self.report = None
 
     def _entry(self, status, *, kind="STAGE_EXECUTION", reason=None, revision=None, authorization=None,
-               event_id=None):
+               event_id=None, result_digest=None):
+        if self.graph is not None and event_id is not None:
+            event = self.graph.events[event_id]["identity"]
+            result_digest = event["content_digest"]
         seq = len(self.trace["entries"]) + 1
         self.trace["entries"].append(dict(
             entry_id=f"ENTRY-{seq}", sequence=seq, stage_id=self.stage,
             component_id=_COMPONENT, event_type=kind, status=status, occurred_at=self.now,
             subject_revision_id=revision, authorization_record_id=authorization,
-            v2_event_id=event_id, reason_code=reason, result_digest=None,
+            v2_event_id=event_id, reason_code=reason, result_digest=result_digest,
         ))
 
     def _emit(self, event_type, subject_id):
-        return self.events.record(event_type=event_type, status="SUCCEEDED", occurred_at=self.now,
-                                  subject_id=subject_id).event_id
+        event = self.events.record(event_type=event_type, status="SUCCEEDED", occurred_at=self.now,
+                                   subject_id=subject_id)
+        if self.graph is not None:
+            from .finalization import _EVENT_SUBJECTS
+
+            kind = _EVENT_SUBJECTS.get(event_type)
+            dependencies = [self.graph.rid(kind, subject_id)] if kind else []
+            self.graph.add_v2("EXECUTION_EVENT", event.to_contract(), dependencies)
+        return event.event_id
 
     def _revision(self, kind, record, logical, dependencies):
+        if self.graph is not None:
+            return self.graph.add_wc(kind, record)
         revision = companion_revision(kind, record, dependencies=sorted(set(dependencies)))
         self.trace["record_revisions"].append(dict(
             record_type=kind, logical_record_id=logical, record_revision_id=revision,
@@ -210,6 +272,16 @@ class _Attempt:
         if proof is None:
             raise _Stop("WAITING_FOR_HUMAN", "authorization_missing")
         trusted = self.engine._resolve_approval(identifier)
+        context, snapshot = None, None
+        if self.graph is not None:
+            if type(trusted) is not FinalApproval or type(trusted.context) is not TrustedAuthorization:
+                raise WorkflowError("untrusted_approval_context")
+            context = trusted.context
+            if context.now != self.now:
+                raise WorkflowError("untrusted_approval_clock")
+            snapshot = verify_authority(context.snapshot_data, expected=context.authority_pin,
+                                        now=self.now, encoding=context.snapshot_encoding)
+            trusted = TrustedApproval(self.engine._human_gateway, context.subject, trusted.operation)
         if (type(trusted) is not TrustedApproval or type(trusted.gateway) is not AuthorizationGateway
                 or trusted.gateway.policy_identity != self.engine._gateway.policy_identity
                 or type(trusted.subject) is not SubjectBinding):
@@ -239,12 +311,25 @@ class _Attempt:
             raise WorkflowError("authorization_assertion_mismatch")
         if at is not None and at > self.now:
             raise WorkflowError("authorization_after_workflow_clock")
-        result = trusted.gateway.consume(proof, subject=subject)
+        if context is None:
+            result = trusted.gateway.consume(proof, subject=subject)
+        else:
+            token = self.engine._authorization_context.set(context)
+            try:
+                result = trusted.gateway.consume(proof, subject=subject)
+            finally:
+                self.engine._authorization_context.reset(token)
         if not result.permitted:
             self._entry("BLOCKED", kind="AUTHORIZATION_DENIED", reason=result.reason,
                         revision=subject.revision_id, authorization=identifier)
             raise _Stop("BLOCKED", result.reason)
         self.trace["authority_snapshot_id"] = snapshot_id
+        if self.graph is not None:
+            if snapshot["authority_snapshot_id"] != snapshot_id:
+                raise WorkflowError("authority_snapshot_changed")
+            self.graph.add_wc("AUTHORITY_SNAPSHOT", snapshot)
+            self.graph.reference(subject.revision_id, subject.subject_type, subject.digest,
+                                 parse_json(operation) if operation is not None else None)
         if identifier not in self.applied_subjects:
             dependencies = [record["subject_revision_id"], snapshot_id]
             if record["supersedes_authorization_id"] is not None:
@@ -291,16 +376,99 @@ class _Attempt:
             state, reason = "FAILED", "dependency_unavailable"
             self._entry("FAILED", reason=reason)
         self.trace["execution_state"] = state
-        # A separate run descriptor binds observations without using the WC04 digest to derive its own link.
+        self._execution_identity(state, reason)
+        if self.graph is not None and state == "COMPLETED":
+            state, reason = self._finish()
+        self.trace["execution_state"] = state
+        self.trace["trace_digest"] = projection_digest("DP05", self.trace)
+        verify_identities(TRACE, self.trace)
+        common = (state, reason, self.report, self.trace, tuple(event.to_contract() for event in self.events.events))
+        if self.graph is not None:
+            return FinalResult(*common, self.finalization, self.gate_results, self.publication_status, self.receipt)
+        return DraftResult(*common)
+
+    def _execution_identity(self, state, reason):
         run_binding = [
             self.req.run_id, self.scope.assessment_id, self.scope.plan_revision_id,
             self.trace["governance_snapshot_digest"], self.trace["provider_snapshot_digest"],
             self.now, self.previous, state, reason, self.stage, self.observations,
         ]
+        if self.graph is not None:
+            run_binding.extend([self.engine.destination.expected_revision_id, self.graph.rows()])
         self.trace["execution_revision_id"] = f"EXR-{descriptor_digest(run_binding)}"
-        self.trace["trace_digest"] = projection_digest("DP05", self.trace)
-        verify_identities(TRACE, self.trace)
-        return DraftResult(state, reason, self.report, self.trace, tuple(event.to_contract() for event in self.events.events))
+
+    def _final_permission(self, action):
+        result = self.engine._gateway.check_operation(
+            component_id="generic_workflow.finalization", resource="FINALIZATION_CANDIDATE", action=action,
+        )
+        if not result.permitted:
+            raise WorkflowError(result.reason)
+
+    def _finish(self):
+        gateway, destination = self.engine._gateway, self.engine.destination
+        self.trace["record_revisions"] = self.graph.rows()
+        try:
+            self._final_permission("FREEZE_INPUTS")
+            _, digest, _ = destination.verify(assessment_id=self.scope.assessment_id,
+                approved_plan_revision_id=self.scope.plan_revision_id, run_id=self.req.run_id)
+            self.trace["execution_state"] = "RUNNING"
+            self._entry("SUCCEEDED", reason="FINALIZATION_INPUT_FROZEN", result_digest=digest)
+            prefix = deepcopy(self.trace)
+            prefix["trace_digest"] = projection_digest("DP05", prefix)
+            self.stage = "S13"
+            self._final_permission("EVALUATE_GATES")
+            ready = True
+            try:
+                for action in ("PREPARE_PUBLICATION", "INSTALL_PUBLICATION", "VERIFY_PUBLICATION"):
+                    require_permission(gateway, action)
+            except WorkflowError:
+                ready = False
+            events = [event.to_contract() for event in self.events.events]
+            inventory = self.graph.document(prefix["execution_revision_id"])
+            record, gates = evaluate_finalization(
+                self, prefix, inventory, events, destination.expected_revision_id, ready,
+            )
+            self.finalization, self.gate_results = record, tuple(gates)
+            if record is None or record["eligibility"] != "ELIGIBLE":
+                self._entry("BLOCKED", kind="FINALIZATION_EVALUATED", reason="finalization_ineligible")
+                return "BLOCKED", "finalization_ineligible"
+            finalization_digest = projection_digest("DP10", record, record_type="FINALIZATION_RECORD")
+            self._entry("SUCCEEDED", kind="FINALIZATION_EVALUATED",
+                        result_digest=finalization_digest, revision=companion_revision("FINALIZATION_RECORD", record))
+            self.stage = "S14"
+            require_permission(gateway, "PREPARE_PUBLICATION")
+            self._entry("SUCCEEDED", reason="publication_prepared")
+            candidate = deepcopy(self.trace)
+            candidate["execution_state"] = "COMPLETED"
+            candidate["trace_digest"] = projection_digest("DP05", candidate)
+            result = dict(
+                report_state=dict(self.report["report_state"], status="FINAL"),
+                requirements=self.requirements,
+                atomic=[item["record"] for item in inventory["records"]
+                        if item["identity"]["record_type"] == "REQUIREMENT_ASSESSMENT"],
+                findings=[item["record"] for item in inventory["records"]
+                          if item["identity"]["record_type"] == "FINDING"],
+            )
+            artifacts = {name: canonical_bytes(value) for name,value in {
+                "trace-prefix.json": prefix, "workflow-trace.json": candidate,
+                "records.json": inventory, "execution-events.json": events,
+                "finalization-record.json": record, "report.json": result,
+            }.items()}
+            manifest = prepare_bundle(artifacts=artifacts, finalization=record, destination=destination, gateway=gateway)
+            publication = publish(artifacts=artifacts, manifest=manifest, destination=destination, gateway=gateway,
+                                  verified_at=self.now)
+            self.publication_status, self.receipt = publication.status, publication.receipt
+            self.report["report_state"] = result["report_state"]
+            self._entry("SUCCEEDED", kind="OUTPUT_COMMITTED", result_digest=self.receipt["receipt_digest"])
+            return "COMPLETED", None
+        except PublicationError as error:
+            self.publication_status = error.status
+            self._entry("BLOCKED", reason=error.code)
+            return "BLOCKED", error.code
+        except (WorkflowError, SharedKernelError, OSError) as error:
+            reason = getattr(error, "code", "finalization_evidence_unavailable")
+            self._entry("BLOCKED", reason=reason)
+            return "BLOCKED", reason
 
     def _governance(self):
         self._entry("SUCCEEDED", kind="GOVERNANCE_VALIDATED")
@@ -328,6 +496,9 @@ class _Attempt:
         identifier = plan["authorization_record_id"]
         self._authorize(identifier, binding, at=plan["approved_at"])
         self.trace["approved_plan_revision_id"] = plan["plan_revision_id"]
+        if self.graph is not None:
+            self.graph.reference(self.spec.revision, "PROVIDER", self.spec.digest)
+            self.graph.reference(self.scope.context_revision_id, "ASSESSMENT_CONTEXT", self.scope.context_digest)
         companion = self._revision("PLAN_APPROVAL_BINDING", plan, self.scope.assessment_id,
                                    [plan["plan_revision_id"], identifier])
         self._entry("SUCCEEDED", kind="PLAN_APPROVAL_VALIDATED", revision=companion, authorization=identifier)
@@ -348,6 +519,10 @@ class _Attempt:
             self.observations.append([qid, answer.active, answer.outcome, answer.reason])
             if answer.decision is not None:
                 row = answer.decision
+                if self.graph is not None:
+                    for older in records[qid]:
+                        if older["decision_revision_id"] != row["decision_revision_id"]:
+                            self.graph.add_wc("APPLICABILITY_DECISION_RECORD", older, historic=True)
                 revision = self._revision(
                     "APPLICABILITY_DECISION_RECORD", row, row["decision_id"],
                     [row["decision_revision_id"], row["authorization_record_id"]],
@@ -366,6 +541,11 @@ class _Attempt:
             for mapping in build_mappings(self.scope.assessment_id, question, self.now,
                                           active=self.applicability[qid].active)
         }
+        if self.graph is not None:
+            for mapping in self.mappings.values():
+                decision = self.applicability[mapping["question_id"]].decision
+                deps = [self.graph.rid("APPLICABILITY_DECISION_RECORD", decision["decision_id"])] if decision else []
+                self.graph.add_v2("EVIDENCE_MAPPING", mapping, deps)
         if self.req.reviews.keys() - self.mappings.keys() or self.req.acceptances.keys() - self.mappings.keys():
             raise WorkflowError("unexpected_evidence_decision")
 
@@ -377,6 +557,7 @@ class _Attempt:
         tagged = [item["evidence_id"] for item in manifest["evidence_items"]]
         if manifest["assessment_id"] != self.scope.assessment_id or len(tagged) != len(set(tagged)):
             raise WorkflowError("invalid_manifest_scope")
+        manifest_revision = self.graph.add_v2("EVIDENCE_MANIFEST", manifest) if self.graph is not None else None
         for mid, mapping in self.mappings.items():
             if mapping["mapping_status"] == "IN_SCOPE" and mapping["evidence_id"] in tagged:
                 record = verify_evidence_integrity(
@@ -384,6 +565,9 @@ class _Attempt:
                     recorded_at=self.now, recorded_by="GENERIC-WORKFLOW",
                 ).to_contract()
                 self.lifecycle[mid] = record
+                if self.graph is not None:
+                    self.graph.add_v2("EVIDENCE_LIFECYCLE_RECORD", record,
+                                      [manifest_revision, self.graph.rid("EVIDENCE_MAPPING", mid)])
                 self.observations.append([mid, record["state"], record.get("sha256")])
                 event = self._emit("INTEGRITY_CHECKED", record["lifecycle_id"])
                 self._entry("SUCCEEDED", event_id=event)
@@ -427,6 +611,9 @@ class _Attempt:
             binding = self._intent(mid, decision, "RECORD_EVIDENCE_CONTENT_REVIEW", "EVIDENCE_CONTENT_REVIEW",
                                    self._evidence_payload(mid))
             self.lifecycle[mid] = successor
+            if self.graph is not None:
+                self.graph.add_v2("EVIDENCE_LIFECYCLE_RECORD", successor,
+                                  [self.graph.rid("HUMAN_AUTHORIZATION_RECORD", decision.authorization_id)], replace=True)
             self.review_subjects[mid] = (decision, binding)
             event = self._emit("CONTENT_REVIEW_RECORDED", successor["lifecycle_id"])
             self._entry("SUCCEEDED", revision=binding.revision_id, authorization=decision.authorization_id, event_id=event)
@@ -449,6 +636,12 @@ class _Attempt:
                                    {**self._evidence_payload(mid), "review_revision_id": review_binding.revision_id,
                                     "review_authorization_id": review.authorization_id, "reviewer": review.actor})
             self.lifecycle[mid], self.acceptance[mid] = terminal.to_contract(), acceptance.to_contract()
+            if self.graph is not None:
+                deps = [self.graph.rid("EVIDENCE_LIFECYCLE_RECORD", terminal.lifecycle_id),
+                        self.graph.rid("EVIDENCE_MAPPING", mid),
+                        self.graph.rid("HUMAN_AUTHORIZATION_RECORD", decision.authorization_id)]
+                accepted_revision = self.graph.add_v2("EVIDENCE_ACCEPTANCE_RECORD", self.acceptance[mid], deps)
+                self.graph.add_v2("EVIDENCE_LIFECYCLE_RECORD", self.lifecycle[mid], [accepted_revision], replace=True)
             event = self._emit("EVIDENCE_ACCEPTANCE_RECORDED", acceptance.acceptance_id)
             self._entry("SUCCEEDED", revision=binding.revision_id, authorization=decision.authorization_id, event_id=event)
 
@@ -491,6 +684,15 @@ class _Attempt:
                    for item in self.atomic.values()):
                 raise WorkflowError("duplicate_atomic_id")
             self.atomic[qid] = value
+            if self.graph is not None:
+                deps = [self.graph.rid("EVIDENCE_MAPPING", mid) for mid in mids]
+                deps.extend(self.graph.rid("EVIDENCE_LIFECYCLE_RECORD", self.lifecycle[mid]["lifecycle_id"])
+                            for mid in mids if mid in self.lifecycle)
+                deps.extend(self.graph.rid("EVIDENCE_ACCEPTANCE_RECORD", self.acceptance[mid]["acceptance_id"])
+                            for mid in mids if mid in self.acceptance)
+                if answer.decision:
+                    deps.append(self.graph.rid("APPLICABILITY_DECISION_RECORD", answer.decision["decision_id"]))
+                self.graph.add_v2("REQUIREMENT_ASSESSMENT", value, deps)
             event = self._emit("REQUIREMENT_ASSESSED", value["requirement_assessment_id"])
             self._entry("SUCCEEDED", event_id=event)
 
@@ -504,14 +706,19 @@ class _Attempt:
             self.requirements[ref] = outcome
             self.trace["requirement_summaries"].append(dict(
                 requirement_ref=ref, outcome=outcome, expected_question_ids=expected,
-                assessment_revision_ids=[], missing_question_ids=[],
+                assessment_revision_ids=sorted(self.graph.rid("REQUIREMENT_ASSESSMENT",
+                    self.atomic[qid]["requirement_assessment_id"]) for qid in expected) if self.graph is not None else [],
+                missing_question_ids=[],
                 unresolved_question_ids=[qid for qid in expected if self.atomic[qid]["outcome"] == "UNRESOLVED"],
             ))
             self._entry("SUCCEEDED", kind="REQUIREMENT_AGGREGATED")
 
     def _findings(self):
         self.findings = {item.finding_id: item.to_contract() for item in derive_findings(list(self.atomic.values()))}
-        for finding_id in self.findings:
+        for finding_id, finding in self.findings.items():
+            if self.graph is not None:
+                revision = self.graph.rid("REQUIREMENT_ASSESSMENT", finding["requirement_assessment_id"])
+                self.graph.add_v2("FINDING", finding, [revision])
             self._entry("SUCCEEDED", event_id=self._emit("FINDING_RECORDED", finding_id))
 
     def _dispositions(self):
@@ -532,6 +739,10 @@ class _Attempt:
                                         criteria=original["criteria"], created_at=original["created_at"],
                                         outcome=self.atomic[original["question_id"]]["outcome"]))
             self.findings[identifier] = changed
+            if self.graph is not None:
+                deps = [self.graph.rid("REQUIREMENT_ASSESSMENT", original["requirement_assessment_id"]),
+                        self.graph.rid("HUMAN_AUTHORIZATION_RECORD", decision.authorization_id)]
+                self.graph.add_v2("FINDING", changed, deps, replace=True)
             self._entry("SUCCEEDED", revision=binding.revision_id, authorization=decision.authorization_id)
 
     def _draft(self):
