@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "clause": "9",
+  "artifact_catalog": ["TOY-01", "TOY-02", "TOY-03"],
+  "mappings": [
+    {
+      "mapping_id": "TOYMAP-9.1-001-A",
+      "question_id": "Q-TOY-9.1-001",
+      "clause_ref": "9.1",
+      "evidence_id": "TOY-01",
+      "evidence_role": "PRIMARY",
+      "combination_rule": "ALL_OF",
+      "claim_supported": "Synthetic rehearsal record.",
+      "human_acceptance_required": true
+    },
+    {
+      "mapping_id": "TOYMAP-9.1-001-B",
+      "question_id": "Q-TOY-9.1-001",
+      "clause_ref": "9.1",
+      "evidence_id": "TOY-02",
+      "evidence_role": "CORROBORATING",
+      "combination_rule": "ALL_OF",
+      "claim_supported": "Synthetic rehearsal log.",
+      "human_acceptance_required": true
+    },
+    {
+      "mapping_id": "TOYMAP-9.2-001-A",
+      "question_id": "Q-TOY-9.2-001",
+      "clause_ref": "9.2",
+      "evidence_id": "TOY-03",
+      "evidence_role": "CONDITIONAL",
+      "combination_rule": "CONDITIONAL",
+      "claim_supported": "Synthetic observer briefing record.",
+      "human_acceptance_required": true,
+      "applicability_condition": "An observer joined the synthetic rehearsal."
+    }
+  ]
+}
