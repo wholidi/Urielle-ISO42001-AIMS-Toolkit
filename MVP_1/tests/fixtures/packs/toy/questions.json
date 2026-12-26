@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "clause": "9",
+  "source": "Synthetic toy pack for governed workflow tests",
+  "questions": [
+    {
+      "question_id": "Q-TOY-9.1-001",
+      "clause_ref": "9.1",
+      "requirement_ref": "9.1/REHEARSAL",
+      "question_text": "Is the synthetic rehearsal documented?",
+      "mandatory": true,
+      "applicability": "APPLICABLE",
+      "human_acceptance_required": true
+    },
+    {
+      "question_id": "Q-TOY-9.2-001",
+      "clause_ref": "9.2",
+      "requirement_ref": "9.2",
+      "question_text": "Is the synthetic observer briefing documented?",
+      "mandatory": true,
+      "applicability": "CONDITIONAL",
+      "human_acceptance_required": true
+    }
+  ]
+}
