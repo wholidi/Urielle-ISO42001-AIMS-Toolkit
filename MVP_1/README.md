@@ -1,9 +1,10 @@
-# MVP_1 — Governed Agentic Clause 04 Assessment
+# MVP_1 — Governed Clause 04 and Clause 05 Assessments
 
 `MVP_1` is the executable part of the Urielle ISO/IEC 42001 AIMS Toolkit. It
 combines a frozen deterministic Clause 04 readiness engine with governed
 orchestration, evidence decisions, finding generation, explicit human review,
-and auditable report generation.
+and auditable report generation. It also includes the clause-neutral governed
+Clause 05 assessment workflow accepted at Toolkit Release 0.2 Phase 05.
 
 The implementation is an audit-readiness and portfolio demonstration. It does
 not provide certification, make certification decisions, or replace qualified
@@ -31,26 +32,95 @@ questions, 46 mappings, and 15 source artifacts. Phase 04 was approved on
 [`ADR-0005`](docs/architecture/ADR-0005-clause05-deterministic-layer.md).
 The governed Clause 05 runtime workflow was pending at the Phase 04 checkpoint.
 
-As of 8 December 2026, Phases 01–04 are approved; Phases 05–07 and overall
-Toolkit Release 0.2 approval remain outstanding. Option B, a clause-neutral
-human applicability decision record, is approved for design only. Its
-implementation is pending; see
-[`ADR-0006`](docs/architecture/ADR-0006-governed-applicability.md). The Python
-package remains at `0.4.0`.
+At the 8 December 2026 checkpoint, Phases 01–04 were approved and Phase 05
+implementation was pending. Phase 05 now implements governed applicability
+under the approved design, including
+[ADR-0006](docs/architecture/ADR-0006-governed-applicability.md).
 
-## 2026-12-27 Phase 05 acceptance
+## Clause 05 — Leadership governed assessment
 
-The owner accepted and closed Toolkit Release 0.2 Phase 05, which added the
-governed Clause 05 workflow.
-Independent review: none recorded.
+ISO/IEC 42001:2023 defines requirements for an Artificial Intelligence
+Management System (AIMS). Clause 05 addresses leadership and accountability:
+
+| Subclause | Assessment focus | Questions |
+|---|---|---:|
+| 5.1 Leadership and commitment | Strategy, integration with business operations, resources and continual improvement | 6 |
+| 5.2 AI policy | Documented policy, objectives, commitments and communication | 8 |
+| 5.3 Roles, responsibilities and authorities | Assigned authority for AIMS conformance and performance reporting to top management | 7 |
+
+The deterministic Clause 05 provider contains 21 mandatory questions,
+46 mappings and 15 source artifacts. The
+[leadership register](../05_Leadership/5_Leadership_Clause_Register.xlsx)
+and [Section 5 evidence templates](../Evidence_Repository/Section_5/) provide
+manual toolkit material.
+
+### Toolkit Release 0.2: phases 01–05
+
+| Phase | Function | Implementation record |
+|---|---|---|
+| 01 — Baseline and governance alignment | Protect Clause 04 compatibility; align governance and source-artifact inventory. | [Changelog](CHANGELOG.md) |
+| 02 — Clause-neutral contracts | Define closed v2 records for assessment planning, evidence, human acceptance, requirements, findings and reports. | [Controlled vocabulary](docs/implementation/toolkit_release_0_2_phase_2_controlled_vocabulary.md) |
+| 03 — Shared governed kernel | Validate evidence integrity/lifecycle and linked acceptance; derive deterministic requirements, findings and report states. | [Shared kernel](docs/implementation/toolkit_release_0_2_phase_3_shared_kernel.md) |
+| 04 — Deterministic assessment layer | Apply explicit ALL_OF, ANY_OF and conditional evidence rules and aggregate Clause 05 requirements. | [Deterministic layer](docs/implementation/toolkit_release_0_2_phase_4_clause05_deterministic.md) |
+| 05 — Governed assessment workflow | Orchestrate independent authorization, applicability, evidence review, acceptance, finding disposition and controlled publication. | [Phase 05 closure](docs/implementation/toolkit_release_0_2_phase_5_closure.md) |
+
+### Governed workflow (high level)
+
+```mermaid
+flowchart TD
+    A[Approved plan and provider] --> B[Authorization and applicability]
+    B --> C[Evidence mapping and integrity]
+    C --> D[Human review and question-specific acceptance]
+    D --> E[Deterministic assessment and requirement aggregation]
+    E --> F[Findings and human disposition]
+    F --> G[DRAFT report and immutable trace]
+    G --> H{14 finalization gates pass?}
+    H -->|No| I[Blocked / DRAFT]
+    H -->|Yes| J[Controlled local publication]
+    J --> K{Verified readback and receipt?}
+    K -->|No| I
+    K -->|Yes| L[FINAL - workflow completion only]
+```
+
+The reusable workflow (`agentic_assessment/generic_workflow/`) separates operation
+permission from independently supplied human authorization, binds current
+record revisions and trace, and recognizes authoritative FINAL only after
+verified readback. The Clause 05 provider is under
+`agentic_assessment/clause05/` and a two-question synthetic provider has
+demonstrated reuse of the same workflow engine. The frozen Clause 04 engine
+and its scoring authority remain unchanged.
+
+### Phase 05 acceptance and verification
+
+- Implementation merged via [PR #25](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit/pull/25)
+  on 23 December 2026.
+- Owner accepted and closed Phase 05 on 27 December 2026. Independent review:
+  none recorded.
+- 735 local Windows regression tests passed (pytest 8.4.2), preserving all
+  402 original test identities and 40 legacy DENY probe outcomes.
+- [Windows GitHub Actions validation](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit/actions/runs/51347719053)
+  succeeded on Python 3.11, 3.12 and 3.13 after CI was aligned with the verified
+  Windows local publication mechanism.
+- Controlled demonstration cases covered completed Clause 05 FINAL, blocked
+  Clause 05 DRAFT, and a synthetic provider FINAL.
+
+These are historical verification results, not new regression results for this
+README update. Historical S0-F04 and S2 legacy-append FAIL dispositions remain
+recorded. Authority is limited to CONTROLLED_DEMONSTRATION: production trust
+deployment, durable cross-process authorization consumption and cross-platform
+publication are not established. A FINAL report means workflow completion
+(WORKFLOW_STATE_ONLY), not conformity, certification or independent audit assurance.
+
 Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
-See the
-[Phase 05 closure record](docs/implementation/toolkit_release_0_2_phase_5_closure.md).
+Python package version remains `0.4.0`; the roadmap release label and package
+version are separate. See the [Phase 05 approved design](docs/implementation/toolkit_release_0_2_phase_5_approved_design.md)
+and [closure record](docs/implementation/toolkit_release_0_2_phase_5_closure.md).
 
 ## Requirements
 
 - Python 3.11 or newer
 - `pip`
+- Windows local filesystem for verified Phase 05 publication; cross-platform publication is not established.
 
 ## Clean-clone installation
 
@@ -88,7 +158,7 @@ The recorded local regression on 7 December 2026 passed 402 tests with Python
 3.13. These are prior validation records, not new results from this
 documentation reconciliation.
 
-Run the complete test suite from the repository root:
+Run the complete test suite from the repository root on Windows:
 
 ```bash
 python -m pytest MVP_1/tests
@@ -139,5 +209,7 @@ behavior or Clause 04 scoring.
 - Human dispositions are externally supplied and are never invented.
 - No LLM or external model participates in the governed acceptance path.
 - A reference, present file, or matching hash cannot by itself establish content sufficiency.
-- A `FINAL` report means no generated finding remains pending; it is not a
+- A Clause 05 `FINAL` report requires eligible assessment records, authorized
+  dispositions, all finalization gates and verified publication. A Clause 04
+  `FINAL` report requires no generated finding to remain pending. Neither is a
   certification or conformity decision.
