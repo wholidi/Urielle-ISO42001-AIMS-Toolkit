@@ -29,7 +29,7 @@ questions, 46 mappings, and 15 source artifacts. Phase 04 was approved on
 9 October 2026 and merged through PR #22. Its approved candidate is
 `759e2542b61dcdcbbde6a0094f65534cb870c445`. See
 [`ADR-0005`](docs/architecture/ADR-0005-clause05-deterministic-layer.md).
-There is no governed Clause 05 runtime workflow yet.
+The governed Clause 05 runtime workflow was pending at the Phase 04 checkpoint.
 
 As of 8 December 2026, Phases 01–04 are approved; Phases 05–07 and overall
 Toolkit Release 0.2 approval remain outstanding. Option B, a clause-neutral
@@ -37,6 +37,15 @@ human applicability decision record, is approved for design only. Its
 implementation is pending; see
 [`ADR-0006`](docs/architecture/ADR-0006-governed-applicability.md). The Python
 package remains at `0.4.0`.
+
+## 2026-12-27 Phase 05 acceptance
+
+The owner accepted and closed Toolkit Release 0.2 Phase 05, which added the
+governed Clause 05 workflow.
+Independent review: none recorded.
+Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+See the
+[Phase 05 closure record](docs/implementation/toolkit_release_0_2_phase_5_closure.md).
 
 ## Requirements
 
