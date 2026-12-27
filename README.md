@@ -19,13 +19,13 @@ The toolkit combines:
 - Evidence mapping
 - Governance documentation examples
 - Practical implementation guidance
-- A governed, executable Agentic Clause 04 assessment MVP
+- A governed, executable Clause 04 assessment MVP and Clause 05 assessment workflow
 
 The objective is to help practitioners understand not only **what documents to create**, but also **how an auditor evaluates them**.
 
 ---
 
-## Current Release
+## Current toolkit coverage
 
 ### Clause 4 — Context of the Organization
 
@@ -46,8 +46,25 @@ Each workbook contains:
 - Evidence mapping guidance
 - Improvement recommendations
 
-`05_Leadership/` currently contains a Clause 05 register. The executable
-Clause 05 material is under `MVP_1/`.
+### Clause 5 — Leadership
+
+ISO/IEC 42001:2023 defines requirements for establishing, implementing,
+maintaining and continually improving an Artificial Intelligence Management
+System (AIMS). Clause 5 addresses leadership and organizational accountability.
+
+| Requirement | Assessment focus |
+|---|---|
+| 5.1 Leadership and commitment | Alignment of the AI policy and objectives with strategy, integration into business processes, resources, and continual improvement. |
+| 5.2 AI policy | Documented AI policy, objectives, commitments to applicable requirements and continual improvement, and communication. |
+| 5.3 Roles, responsibilities and authorities | Assigned and communicated responsibilities for AIMS conformance and reporting AIMS performance to top management. |
+
+- [Leadership register](05_Leadership/5_Leadership_Clause_Register.xlsx)
+- [Section 5 evidence templates](Evidence_Repository/Section_5/)
+- [Executable Clause 05 workflow and implementation guide](MVP_1/README.md#clause-05--leadership-governed-assessment)
+
+The governed Clause 05 workflow covers 21 atomic questions, 46 evidence
+mappings and 15 source artifacts. Phase 05 is owner-accepted and closed;
+Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
 
 ---
 
@@ -126,22 +143,36 @@ MVP_1/
 
 ---
 
-## MVP_1 — Governed Agentic Clause 04 MVP
+## MVP_1 — Governed Clause 04 and Clause 05 assessments
 
 Alongside the template-based AIMS framework above, `MVP_1/` is a separate, executable pilot showing how a governed agentic assessment workflow can be layered on top of the frozen deterministic ISO/IEC 42001 Clause 04 implementation without replacing its scoring authority.
 
-Toolkit Release 0.2 Phase 05 added a governed Clause 05 workflow built on the
-Phase 04 deterministic layer.
+### Toolkit Release 0.2 — Clause 05 phases 01–05
 
-### 2026-12-27 Phase 05 acceptance
+| Phase | Delivered capability |
+|---|---|
+| 01 — Baseline and governance alignment | Protect Clause 04 behavior and align governance and artifact inventory. |
+| 02 — Clause-neutral contracts | Standardize assessment, evidence acceptance, finding and report records. |
+| 03 — Shared governed kernel | Verify linked records and evidence lifecycle; derive deterministic outcomes and findings. |
+| 04 — Deterministic Clause 05 assessment | Evaluate 21 questions across 5.1–5.3 with explicit evidence rules and aggregation. |
+| 05 — Governed assessment workflow | Orchestrate independently authorized decisions, evidence integrity, traceability, 14 finalization gates and verified publication. |
 
-The owner accepted and closed Toolkit Release 0.2 Phase 05.
-Independent review: none recorded.
-Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
-See the
-[Phase 05 closure record](MVP_1/docs/implementation/toolkit_release_0_2_phase_5_closure.md).
+Phase 05 was merged through [PR #25](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit/pull/25)
+on 23 December 2026 and accepted and closed by the owner on 27 December 2026.
+Independent review: none recorded. The recorded validation includes 735 local
+Windows regression passes and successful [Windows CI](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit/actions/runs/51347719053)
+on Python 3.11, 3.12 and 3.13.
 
-### Toolkit Release 0.2 checkpoint (8 December 2026)
+The workflow is a controlled demonstration. Production trust deployment,
+durable cross-process authorization consumption and cross-platform publication
+are not established. A FINAL report indicates governed assessment completion,
+not conformity or certification. Phases 06 and 07 and overall Toolkit Release
+0.2 approval remain outstanding; Python package version remains `0.4.0`.
+
+See the [Phase 05 closure record](MVP_1/docs/implementation/toolkit_release_0_2_phase_5_closure.md)
+and [MVP_1 README](MVP_1/README.md) for implementation details.
+
+### Historical Toolkit Release 0.2 checkpoint (8 December 2026)
 
 Phases 01–04 are approved. Phase 04 was merged through PR #22 after human
 approval on 9 October 2026. Its Clause 05 layer has 21 mandatory questions,
@@ -160,7 +191,7 @@ evidence path, an incomplete path that remains draft, and an explicitly
 human-reviewed path. See `MVP_1/README.md` for the execution command and
 artifact locations.
 
-### End-to-End Workflow
+### Clause 04 end-to-end workflow
 
 ```text
 SequentialSupervisor
@@ -187,7 +218,7 @@ Auditable Clause 04 Report
 | Phase 2 | Complete | Deterministic, fail-closed governance enforcement (`governance/`): component registry, default-deny permission matrix, human-approval rules, startup validation, and model-use controls. |
 | Phase 3 | **Complete** | Governed runtime orchestration: schema validation, sequential supervisor, Clause 04 adapter, evidence assessment, finding generation, explicit human-review integration, report generation, end-to-end workflow integration, and acceptance evidence generation. |
 
-### Phase 3 Validation
+### Clause 04 Phase 3 validation
 
 Phase 3 has been validated at both regression and end-to-end levels:
 
@@ -238,7 +269,7 @@ Architecture decisions and phase-by-phase implementation records are documented 
 
 Clean-clone installation, test, and acceptance-demo commands are documented in
 [`MVP_1/README.md`](MVP_1/README.md). Automated validation runs on Python 3.11,
-3.12, and 3.13 through GitHub Actions.
+3.12, and 3.13 through GitHub Actions (Windows runners for Phase 05 publication).
 
 ---
 
@@ -256,6 +287,8 @@ Clean-clone installation, test, and acceptance-demo commands are documented in
 - [x] Report generator
 - [x] End-to-end Clause 04 workflow
 - [x] Acceptance evidence generation
+- [x] Clause 05 deterministic assessment (Toolkit Release 0.2 Phase 04)
+- [x] Governed Clause 05 workflow (Toolkit Release 0.2 Phase 05)
 
 Next:
 - Complete Phases 06 and 07 and seek overall Release 0.2 approval.
