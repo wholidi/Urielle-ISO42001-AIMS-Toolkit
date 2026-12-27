@@ -47,7 +47,7 @@ Each workbook contains:
 - Improvement recommendations
 
 `05_Leadership/` currently contains a Clause 05 register. The executable
-Clause 05 material is the Phase 04 deterministic library under `MVP_1/`.
+Clause 05 material is under `MVP_1/`.
 
 ---
 
@@ -130,9 +130,16 @@ MVP_1/
 
 Alongside the template-based AIMS framework above, `MVP_1/` is a separate, executable pilot showing how a governed agentic assessment workflow can be layered on top of the frozen deterministic ISO/IEC 42001 Clause 04 implementation without replacing its scoring authority.
 
-The existing runtime workflow covers Clause 04. Toolkit Release 0.2 also
-implements a Clause 05 deterministic configuration and adapter library; it
-does not yet provide a governed Clause 05 workflow.
+Toolkit Release 0.2 Phase 05 added a governed Clause 05 workflow built on the
+Phase 04 deterministic layer.
+
+### 2026-12-27 Phase 05 acceptance
+
+The owner accepted and closed Toolkit Release 0.2 Phase 05.
+Independent review: none recorded.
+Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+See the
+[Phase 05 closure record](MVP_1/docs/implementation/toolkit_release_0_2_phase_5_closure.md).
 
 ### Toolkit Release 0.2 checkpoint (8 December 2026)
 
@@ -251,11 +258,7 @@ Clean-clone installation, test, and acceptance-demo commands are documented in
 - [x] Acceptance evidence generation
 
 Next:
-- Integrate the approved Clause 05 deterministic layer into a governed runtime
-  in a later phase.
-- Implement the separately approved applicability design after contract and
-  governance review.
-- Complete Phases 05–07 and seek overall Release 0.2 approval.
+- Complete Phases 06 and 07 and seek overall Release 0.2 approval.
 
 ### Version 0.1
 - Clause 4 Context Toolkit

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 Phase 05 acceptance
+
+- The owner accepted and closed Toolkit Release 0.2 Phase 05.
+- Independent review: none recorded.
+- Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+
 ## Phase 05 - governed Clause 05 closure candidate
 
 - Added the governed Clause 05 draft workflow, reusable provider interface and

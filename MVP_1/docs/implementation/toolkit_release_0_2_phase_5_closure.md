@@ -1,6 +1,14 @@
-# Toolkit Release 0.2 Phase 05 closure candidate
+# Toolkit Release 0.2 Phase 05 closure
 
-**URI-R02-G05-C4-S56-001 | G05-C.4 | Independent review and human acceptance pending**
+**URI-R02-G05-C4-S56-001 | G05-C.4 | Accepted and closed**
+
+## 2026-12-27 Phase 05 acceptance
+
+The owner accepted and closed Toolkit Release 0.2 Phase 05.
+Independent review: none recorded.
+Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+
+## Closure candidate record
 
 Phase 05 adds a clause-neutral governed assessment workflow and a Clause 05 provider. The provider uses the existing deterministic question bank, mappings and evaluation functions for all 21 questions across 5.1 through 5.3. FINAL signifies governed assessment completion. The conclusion type remains WORKFLOW_STATE_ONLY.
 
