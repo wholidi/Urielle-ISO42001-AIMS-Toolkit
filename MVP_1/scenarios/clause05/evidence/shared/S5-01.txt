@@ -1,0 +1,8 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Controlled AI policy | SYN-POL-01 revision 03 | effective 2030-01-02
+Scope: the fictional AI routing service, including model selection, release review and live monitoring.
+SYN-ROLE-EXEC owns the policy. SYN-ROLE-AIMS maintains the controlled copy and version history.
+Business direction: dependable routing, traceable decisions and a human appeal route. The AIMS objectives are timely human escalation, documented release decisions and monthly review of routing failures.
+Commitments: follow applicable requirements, protect data, document risk controls and improve the AIMS from operational findings. Review monthly and after a material change. Revision history: 01 draft, 02 trial, 03 scoped service copy. Formal approval status is recorded separately.

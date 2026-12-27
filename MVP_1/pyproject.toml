@@ -46,6 +46,8 @@ governance = [
 scenarios = [
   "clause04/*.json",
   "clause04/evidence/**/*.txt",
+  "clause05/*.json",
+  "clause05/evidence/**/*.txt",
 ]
 
 [tool.pytest.ini_options]

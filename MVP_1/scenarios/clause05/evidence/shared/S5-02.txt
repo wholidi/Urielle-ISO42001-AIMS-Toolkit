@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Release review record | SYN-REL-02 | 2030-01-04
+SYN-ROLE-RELEASE applied SYN-POL-01 to fictional routing release SYN-ROUTE-02. The release checklist includes exception routing, human escalation and an AIMS review before deployment.
+The team held the change for a missing escalation link, verified the corrected link using synthetic examples, and recorded the release decision in the routing change queue.

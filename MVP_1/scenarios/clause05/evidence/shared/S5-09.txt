@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+External availability record | SYN-AVAIL-09 | 2030-01-09
+The fictional service scope includes a commitment to make the revision 03 policy available through the external policy request channel.
+SYN-ROLE-AIMS placed the controlled public copy in the mock external policy portal and verified it could be retrieved under the public-reader role. The retrieval record points to revision 03 in the synthetic publication log.

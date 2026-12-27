@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Policy approval routing record | SYN-PROPOSAL-06 | 2030-01-10
+Revision 03 was submitted for proposed approval. Workflow status: ROUTED FOR REVIEW. Formal approval decision: NOT RECORDED. Approval date: blank.
+The routing record identifies the requested action and expected approver only.

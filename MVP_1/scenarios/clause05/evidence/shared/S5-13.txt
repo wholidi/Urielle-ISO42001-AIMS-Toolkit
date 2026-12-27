@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Organization chart record | SYN-ORG-13 | revision 02
+The service organization places SYN-ROLE-AIMS, SYN-ROLE-OPS and SYN-ROLE-RELEASE under SYN-ROLE-EXEC for the scoped AIMS. SYN-ROLE-AIMS reports service performance to SYN-ROLE-EXEC, with SYN-ROLE-OPS as reporting delegate.
+The chart uses the same assignments as SYN-RACI-10, SYN-ROLES-11 and SYN-APPT-12.

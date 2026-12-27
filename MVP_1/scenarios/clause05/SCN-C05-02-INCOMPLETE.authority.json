@@ -1,0 +1,3706 @@
+{
+  "approvals": {
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-A": {
+      "authorization_digest": "b825176d85107cec820bcc09144c29a6e452047ab9c718e4de0e5340b10016fc",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-001-A",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.1-001",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register assigns overall AIMS accountability to SYN-ROLE-EXEC.",
+        "replacement": null,
+        "target_id": "MAP-CBA1E0112A184A2EFF8DF7202005E307FE44FEA2A7F051CE6684FCE35BC6979C"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "7fca44c41121f581352d0665cfcc023e9c23a031148e42c4436d93fbbe33eaaa",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-A",
+        "subject_id": "MAP-CBA1E0112A184A2EFF8DF7202005E307FE44FEA2A7F051CE6684FCE35BC6979C",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-B": {
+      "authorization_digest": "b7b2e123ff5c0812cea436b0cc69f2865c9643fe59542e205446fd38613993d7",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-001-B",
+          "S5-12",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.1-001",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The appointment record confirms and acknowledges that accountability.",
+        "replacement": null,
+        "target_id": "MAP-5D2F81CD8B92B214B6F7D35ED88A065E453EF65507BC9541DBD61C8F7F250B96"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "0c10cb773b37fec43a969c1cbcb08928a81012dd42a1586302f0300a16b5059f",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-001-B",
+        "subject_id": "MAP-5D2F81CD8B92B214B6F7D35ED88A065E453EF65507BC9541DBD61C8F7F250B96",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-A": {
+      "authorization_digest": "baa47db03fd06d7135f942a6b7e5199d0b3003e97334f109d16435cc496bd366",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-002-A",
+          "S5-01",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.1-002",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The controlled policy links dependable routing and human appeal to explicit AIMS objectives.",
+        "replacement": null,
+        "target_id": "MAP-29E49A1761666FBF656D4C6D17A1C43AC6DA8C2E957EAA86A498AB24AE7FEB60"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "bd49a5a72d95299f33aa97f62dd8c398ff6b408363a11531a225f07b9b53414e",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-A",
+        "subject_id": "MAP-29E49A1761666FBF656D4C6D17A1C43AC6DA8C2E957EAA86A498AB24AE7FEB60",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-B": {
+      "authorization_digest": "49ba7a5dd8f9aa4cd12ecb0ee0a7d04e6aeccd208bcd7b9658494738f7d25e1e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-002-B",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-002",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. Leadership reviewed those objectives against the fictional service direction.",
+        "replacement": null,
+        "target_id": "MAP-FD899D3D98D52FB7D48DE2419803C38E3B19304B1305BC49CB7D7490F3F27C26"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "cbb9c8f62994c74f1f145d8525bf981eb336ebc3f3f441dc1416699d7629ab08",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-002-B",
+        "subject_id": "MAP-FD899D3D98D52FB7D48DE2419803C38E3B19304B1305BC49CB7D7490F3F27C26",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-A": {
+      "authorization_digest": "3a72d5cdf8c3d673d40177499540dc0516e99d3b62a7f823f9e7a8eb7a8954a6",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-A",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. Leadership put an AIMS check into the release intake process.",
+        "replacement": null,
+        "target_id": "MAP-36E980745DAC2CD9AA2AC2EF103FFA1F2AE1296E284C3184CBC03C0D8A128821"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "833ecabd6c445f9657bcc22008f3bbe941def45100575d86b93d4276557c3d2b",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-A",
+        "subject_id": "MAP-36E980745DAC2CD9AA2AC2EF103FFA1F2AE1296E284C3184CBC03C0D8A128821",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-B": {
+      "authorization_digest": "d49be9d1a005f113708be717ada033cdf658b41324ca98cc1579347e293e26f3",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-B",
+          "S5-02",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-02",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "62d4f0e238f13b17e22ed80421b01911fe32cb7b62dbd87ee5fa46bf3aaeb739"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The release decision records application of the AIMS checklist in routine release review.",
+        "replacement": null,
+        "target_id": "MAP-89B128DEE0963C8D0AE4FBC03534169631D58128D1EE1A5B6E14B9C218F57CD8"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c312e8a5a1262b0a94c2705bcb7e6eb6fe3b3c85a8082c568b94a1139a9e88b8",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-B",
+        "subject_id": "MAP-89B128DEE0963C8D0AE4FBC03534169631D58128D1EE1A5B6E14B9C218F57CD8",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-C": {
+      "authorization_digest": "f515721da3ebaf34e87b14b57667da25df7c67fa8c16652f127e9946b68bbb14",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-C",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-C",
+          "S5-03",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-03",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "8d3c2b3b99a38a2f6650e4f50e029ce6393d6adf474529879c157f0f6053ab7b"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The risk decision applies the AIMS risk review in the ordinary change workflow.",
+        "replacement": null,
+        "target_id": "MAP-D9D50B239779963C86F544DE0F5D74E6FC558634C7A81428DF216BDA10C5960A"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "16e5e8e0d3fc0b87fc6c90cc393ab9ed0dcdbe151fd57e6557bd926b2a8e0a00",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-C",
+        "subject_id": "MAP-D9D50B239779963C86F544DE0F5D74E6FC558634C7A81428DF216BDA10C5960A",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-D": {
+      "authorization_digest": "87945de3b3f298663749c4e5670f75905f938d85f0153a5a12d0ceef958e18bc",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-D",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-D",
+          "S5-04",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-04",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "9215f57ceb56e55e53030d336e39b70fbd23796e6a456a1e1c47cda351292a4c"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The change board applied the policy checks during normal operational change review.",
+        "replacement": null,
+        "target_id": "MAP-2885764CB24B4693EA03C42E2D74A36EB67EA2AD0871FF5C9FC55D0253D4051E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "25b753c72ea892363c04fa23adda7c21a9141a081585025c9cb9b2e9c866ffb7",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-003-D",
+        "subject_id": "MAP-2885764CB24B4693EA03C42E2D74A36EB67EA2AD0871FF5C9FC55D0253D4051E",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-A": {
+      "authorization_digest": "7d55132ff9218f487928dc429bf9dcf7bf7a89fea9311540f437428476601b63",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-004-A",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-004",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The minutes corroborate the leadership decision and reference the allocation record.",
+        "replacement": null,
+        "target_id": "MAP-9EED88E98998C4CBD78681545629DDB4DDF81A8B3E53EC33957AD8D07EF02F85"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5c9b61253b072c3a49305e0368a2fcd68b6ca47cd23fc4af040fcf223254edec",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-A",
+        "subject_id": "MAP-9EED88E98998C4CBD78681545629DDB4DDF81A8B3E53EC33957AD8D07EF02F85",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-B": {
+      "authorization_digest": "8a84fcbddb84c81d8b6049811f967c6821de4f74aafe87788105d327dedc0b89",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-004-B",
+          "S5-15",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-15",
+          "question_id": "Q-C05-5.1-004",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c6e2af4feec5e22e91a7922ccc24f51b49fefb50990a943a3c8d134c9e7b6ff"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The completed allocation records the decision maker, resources, scope and follow-up.",
+        "replacement": null,
+        "target_id": "MAP-B4EE6CFF81C0B589DE2E8EFE631424EBFD28D6906A1D49B95D043924D1379BAC"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "3e21a6de33170af331d7279ace523f8f97102e005c66f3501ef4cb522ef49b81",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-004-B",
+        "subject_id": "MAP-B4EE6CFF81C0B589DE2E8EFE631424EBFD28D6906A1D49B95D043924D1379BAC",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-A": {
+      "authorization_digest": "83a2ad08236371c269ef302ef4b2e84774d97b38793e8784278119dbd2dcc189",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-A",
+          "S5-07",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The communication log shows personnel received policy guidance and the support route.",
+        "replacement": null,
+        "target_id": "MAP-497D54D7B6603FE5C5B50CC049E163BAE0A10C28AD0C47C4E089D41C4E2982B7"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "a6042721d47742aa0df4aef163042a29b071f19e3577ce2ae73949de08a13c6d",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-A",
+        "subject_id": "MAP-497D54D7B6603FE5C5B50CC049E163BAE0A10C28AD0C47C4E089D41C4E2982B7",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-B": {
+      "authorization_digest": "64561ccb8ae64e685bda16ae766fef7f216f99e8b416fa7a764633092603f7b2",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-B",
+          "S5-08",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-08",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "e7956fa495593a59f5a8e712a5b5f170e85e367a0fc47076c3b60087dbe3aab6"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The training log records a facilitator and an open support session.",
+        "replacement": null,
+        "target_id": "MAP-A2AC4F02ADE609F22F30CDA608C1434428E3EF3475C93B7B2232245DB19F5970"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "0bfd1642668f92f8d11201d73ecc77ea19c982513416190de4eb8e42141f8e88",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-B",
+        "subject_id": "MAP-A2AC4F02ADE609F22F30CDA608C1434428E3EF3475C93B7B2232245DB19F5970",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-C": {
+      "authorization_digest": "5b92cc4bcfb9818f986193f22337e858647c16fca7fc29b6cea44d8aa679866f",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-C",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-C",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The minutes record leadership communication and a support allocation.",
+        "replacement": null,
+        "target_id": "MAP-F9F7BE4A7E62E608357807B7DA13354D9629743BD24B97B437EFE5241AD0CA7E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "97f01b7a9f8c53c03276b16eeb3f62aab0370c88a25da0fdc4e4457543acfd47",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-005-C",
+        "subject_id": "MAP-F9F7BE4A7E62E608357807B7DA13354D9629743BD24B97B437EFE5241AD0CA7E",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-A": {
+      "authorization_digest": "8f1407d9ea616e8cb4ac39dd955b8bddbd8892f6102e709447587c563779fd49",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-006-A",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-006",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. Leadership assigned follow-up on routing failures and changed release intake.",
+        "replacement": null,
+        "target_id": "MAP-394DC9DFB7CB7977210EE4B0B3562182D107D2D5BE0729CE88C29FA7EC61DD0B"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5056f189ce42947132bc2526b2cfa92e7a7404420f0de1969ce33ddc2d1a6ae3",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-A",
+        "subject_id": "MAP-394DC9DFB7CB7977210EE4B0B3562182D107D2D5BE0729CE88C29FA7EC61DD0B",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-B": {
+      "authorization_digest": "1b66f52600632a161716e378ef9480e0eb8bfb61f0120715ae41cb0596ab4041",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-006-B",
+          "S5-01",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.1-006",
+          "requirement_ref": "5.1",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The policy connects failure reviews and escalation to improvement of routing outcomes.",
+        "replacement": null,
+        "target_id": "MAP-CC82E5287470EDB09B1A76C37CE2F4653728288992F75AE25F9793E6752B2162"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5f4dcdc4a29390ca5c498d6a47d7eaa2ac2e6107e3a71f73e2686f3c264c19c5",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.1-006-B",
+        "subject_id": "MAP-CC82E5287470EDB09B1A76C37CE2F4653728288992F75AE25F9793E6752B2162",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-001-A": {
+      "authorization_digest": "95032f8dffdec1e7b7ce806b1ae2d8253dd2a44021d608a8b3cd5a254bd90eba",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-001-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-001-A",
+          "S5-01",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-001",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The policy gives its revision, effective date, maintained copy and review triggers.",
+        "replacement": null,
+        "target_id": "MAP-26F8257EFDF9192ECFEF39F324A61388083845482DB235429B1DD326D9FA587E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "d6409af98711f38f69ee2596d098ceb4ead3769da5acd47128d89549129ad6f5",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-001-A",
+        "subject_id": "MAP-26F8257EFDF9192ECFEF39F324A61388083845482DB235429B1DD326D9FA587E",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-A": {
+      "authorization_digest": "685dc59f8469000a51a8766f9add6ce399eafddce4dd6c3bd189ed1577c63888",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-003-A",
+          "S5-01",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-003",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The policy revision identifies the controlled text to which the approval claim refers.",
+        "replacement": null,
+        "target_id": "MAP-C1C3EF6AE5CF7BFD341A34F0CA271C6FA24E0FD4636093CF961779388D154E5E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "526417c850ec0a2286efc9d222d7c7e43fdbdb7750e7063da4de59d0caea38f5",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-A",
+        "subject_id": "MAP-C1C3EF6AE5CF7BFD341A34F0CA271C6FA24E0FD4636093CF961779388D154E5E",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-B": {
+      "authorization_digest": "ce4e60f86bcd58718fbd4df32bb1f37b1328472fd11c49a76df0b5f9875a6f0b",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-003-B",
+          "S5-06",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B"
+        ],
+        "outcome": "REJECTED",
+        "payload": {
+          "evidence_id": "EVD-S5-06",
+          "question_id": "Q-C05-5.2-003",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "85fbcb5929aeadbd3441bd0809f595aa711688abfac04ea40298cfe887e529bb"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Reject this artifact as proof of formal approval. The routing record shows a proposal with no recorded formal approval decision.",
+        "replacement": null,
+        "target_id": "MAP-183445003F75CAC84603B4DA571A80D60CCD84578643C7ACEB3FF52727AB71C6"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "df7c4dfedc02c40306de2ea8665254e6ca632a11c3aa69d81d264d8bd68b4aca",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-003-B",
+        "subject_id": "MAP-183445003F75CAC84603B4DA571A80D60CCD84578643C7ACEB3FF52727AB71C6",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-004-A": {
+      "authorization_digest": "ecb4409d2adf6756c5093cecbbab4202dc9c927a7834373657ffd3aedb787525",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-004-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-004-A",
+          "S5-07",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.2-004",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The communication log records distribution of revision 03 to the scoped internal roles.",
+        "replacement": null,
+        "target_id": "MAP-9A8F20F51A039D6D366C47B18C1DF7742EAC8330D4E55128CBFA8C7F957ADD29"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "2ee3ad275f34743404976a8bc4b01f89672118c0d561dec37703aeb2e66deef3",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-004-A",
+        "subject_id": "MAP-9A8F20F51A039D6D366C47B18C1DF7742EAC8330D4E55128CBFA8C7F957ADD29",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-A": {
+      "authorization_digest": "428e55c8dc3be4b2cc82f469c1b558f076cdaf0b12910149d1c6f30abfdef40f",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-005-A",
+          "S5-07",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.2-005",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The log records acknowledgements from the operations and release role holders.",
+        "replacement": null,
+        "target_id": "MAP-A4E394C738E00932521043DE9C4F786B69C3D4273B8D50F06FF07C25420F32CF"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "3c7f0c6efc0e30c56038f254809378ee126655ca28afbfe9f4af7d9d1438775f",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-A",
+        "subject_id": "MAP-A4E394C738E00932521043DE9C4F786B69C3D4273B8D50F06FF07C25420F32CF",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-B": {
+      "authorization_digest": "ddca42a6a99ae107da8aefdeee619b65f21fa9079740f5edb0e0112e8bf36be8",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-005-B",
+          "S5-08",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-08",
+          "question_id": "Q-C05-5.2-005",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "e7956fa495593a59f5a8e712a5b5f170e85e367a0fc47076c3b60087dbe3aab6"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The training record documents completed rehearsal and policy acknowledgement.",
+        "replacement": null,
+        "target_id": "MAP-85B93547C402C365405DEB044FCB1676B4AD96D43E95D0BD83118068B70AF562"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "44dd3569ee7b5bd004beb82406fc294a6abf82c0da3be98490bd9edaa1e565ac",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-005-B",
+        "subject_id": "MAP-85B93547C402C365405DEB044FCB1676B4AD96D43E95D0BD83118068B70AF562",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-A": {
+      "authorization_digest": "a76704df5414800be4d3bdee4e747f6c71c6b1cdf1ef03a504ba612682ad3232",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-007-A",
+          "S5-01",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-007",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The controlled policy defines maintenance ownership and periodic review.",
+        "replacement": null,
+        "target_id": "MAP-33BB52F355A5A955D0C9D70BD0330B7E2396F3AD32DAE988455FA74B664C25D0"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "57ab4caf4f073c883a28cc42827aac81710b20d623093e4fe21203403e8e616a",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-A",
+        "subject_id": "MAP-33BB52F355A5A955D0C9D70BD0330B7E2396F3AD32DAE988455FA74B664C25D0",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-B": {
+      "authorization_digest": "ea310769888af358015e5237e7d1166dc32f158f27681b59373c0794a7bb9161",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-007-B",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.2-007",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The leadership minutes record a completed review of the current policy.",
+        "replacement": null,
+        "target_id": "MAP-ECB124CECFDCBFE25350D426A844CDA9737DA82E7E5E3D28AD41D78E5B5AF39A"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5e312e1bce546bbb5fc2ffd98c3c6726bc576a9a5913357ec95e9362c533b6ac",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-007-B",
+        "subject_id": "MAP-ECB124CECFDCBFE25350D426A844CDA9737DA82E7E5E3D28AD41D78E5B5AF39A",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-A": {
+      "authorization_digest": "1bbdd795abd819206077ec2fbd8d6885759f4f5a331f8f0e5c7c6dd3a82333f9",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-A",
+          "S5-02",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-02",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "62d4f0e238f13b17e22ed80421b01911fe32cb7b62dbd87ee5fa46bf3aaeb739"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The release review shows escalation checks affected a completed release decision.",
+        "replacement": null,
+        "target_id": "MAP-D78A5827A8C59F30BEEE1F4C94580A3623C0A83869F0EB0A314A34D6EBC090D6"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "f9f22f6fa3abbe221abace2eb704caf7e3cf141f5e3535000f3cbf03afbb9282",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-A",
+        "subject_id": "MAP-D78A5827A8C59F30BEEE1F4C94580A3623C0A83869F0EB0A314A34D6EBC090D6",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-B": {
+      "authorization_digest": "84678ba2e211ebcd5aaca4fb225a152640a7bb7b2d2da032436a9a5eb629ab1c",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-B",
+          "S5-03",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-03",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "8d3c2b3b99a38a2f6650e4f50e029ce6393d6adf474529879c157f0f6053ab7b"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The risk record documents a specific manual-confirmation decision.",
+        "replacement": null,
+        "target_id": "MAP-AB7DCB30A4FD2EBE4864773B477CBEC1DC033556A0A6A8A1DB1A0EF39047B7A0"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "1b96952597f32153a55379d135150e2e304e5cf0dc978f82d7d2357726296080",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-B",
+        "subject_id": "MAP-AB7DCB30A4FD2EBE4864773B477CBEC1DC033556A0A6A8A1DB1A0EF39047B7A0",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-C": {
+      "authorization_digest": "518b077877b6fc1b9d74759cb06ab52d4229e9e90e43e050bae3d2fc55bef249",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-C",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-C",
+          "S5-04",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-04",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "9215f57ceb56e55e53030d336e39b70fbd23796e6a456a1e1c47cda351292a4c"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The board recorded a decision to retain the prior operational threshold under the policy.",
+        "replacement": null,
+        "target_id": "MAP-FE64CCAB18F4B61104FDB967BF199815993F6FE95EEDB5F906DC44177DE6A6D7"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "8b2936af74d4c78cd11e6a3b8433004de7bc616c153bd00c3a627fde5a30cc90",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-C",
+        "subject_id": "MAP-FE64CCAB18F4B61104FDB967BF199815993F6FE95EEDB5F906DC44177DE6A6D7",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-D": {
+      "authorization_digest": "e15c453f51af467d73d9c44798426939419ffa680863b6c2548d3e0eb5277d9b",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-D",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-D",
+          "S5-05",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The minutes show the policy informed a release intake change and a follow-up.",
+        "replacement": null,
+        "target_id": "MAP-D84084F6217DA31341036834E147C7F02C3D6597BA42C39B98E5A2FB6E6089BD"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "45ffa28a4e471c7f680dd8dbec6d86da8187eb4fd413888522cf7443f4efbce6",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.2-008-D",
+        "subject_id": "MAP-D84084F6217DA31341036834E147C7F02C3D6597BA42C39B98E5A2FB6E6089BD",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-A": {
+      "authorization_digest": "408b92a750cc6539e93c4bea54ae5171e1abccf9bbf933dc884a4877f41e82bd",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-001-A",
+          "S5-10",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-10",
+          "question_id": "Q-C05-5.3-001",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "98a7420b41d3ec770624b2929ec5b7daa5c70ca75b8682833f93aa38ef2e587e"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The matrix assigns AIMS work to the identified accountable roles.",
+        "replacement": null,
+        "target_id": "MAP-341FAE5C81286A08DD58265E0AFE8B18337961EBA705D83EF654DCF9CADF8D52"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "1f18498292babfd8e26a672beda480d77016674dec46473e4f7b2b01f10201a4",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-A",
+        "subject_id": "MAP-341FAE5C81286A08DD58265E0AFE8B18337961EBA705D83EF654DCF9CADF8D52",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-B": {
+      "authorization_digest": "bb9a48c23d7ca7e23fd421dfc3fd321f8250a469b25fe84d8ac2ec2a7047814b",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-001-B",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-001",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register identifies the roles that own and carry out the listed duties.",
+        "replacement": null,
+        "target_id": "MAP-75E98B623C570FCE74ECE684F148FD2D0BBA303A79B7EAAB5651472A54D9C1C9"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "65b38eeff45f5fac6b44d1b6e56a056c4a75d6f5c808fd620fd10b27250fe6cc",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-001-B",
+        "subject_id": "MAP-75E98B623C570FCE74ECE684F148FD2D0BBA303A79B7EAAB5651472A54D9C1C9",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-A": {
+      "authorization_digest": "e0b8fb2d014a8da2436d5cf341f2137ec2f759adbbc1d116ba0d6cf9ae6ea72b",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-002-A",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-002",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register states who can allocate resources, decide escalation and require review.",
+        "replacement": null,
+        "target_id": "MAP-01431EB4B8DE9B4129BB8701F884582C70B3237B86A1EA735D745CC3DD54D6D2"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "2fb4d89857c428fc1d82f537e1a886076f2a3ccc90fdfa7bae5baa0264ab967c",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-A",
+        "subject_id": "MAP-01431EB4B8DE9B4129BB8701F884582C70B3237B86A1EA735D745CC3DD54D6D2",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-B": {
+      "authorization_digest": "d14772cc9b82c766aa1261379490302f240b95abfe851305abbde87cb2d55779",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-002-B",
+          "S5-12",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-002",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The appointments record the delegated decision limits of the scoped roles.",
+        "replacement": null,
+        "target_id": "MAP-79B6DBE7DB86FB762A16932C64F4BEE797A8E13F72577B29048F208F98167FE3"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "4fe6f108ba5e7f757ff462ac5249a1333f95ce888001c90c4f9280f5d508e3f6",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-002-B",
+        "subject_id": "MAP-79B6DBE7DB86FB762A16932C64F4BEE797A8E13F72577B29048F208F98167FE3",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-A": {
+      "authorization_digest": "e6db1912adc69ea135bdef769e0cd9e47bbb3bf020561817292063fa179dfbe1",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-003-A",
+          "S5-12",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-003",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The appointment record captures both assignments and role-holder acknowledgement.",
+        "replacement": null,
+        "target_id": "MAP-182B0A745A47F2325C806BA11039981CB7DBEF53D01D83B4C5478A9D78D4F138"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "f11eb746de80196e866b6f319bb3ea086216960e671260374289d9aac2ed2790",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-A",
+        "subject_id": "MAP-182B0A745A47F2325C806BA11039981CB7DBEF53D01D83B4C5478A9D78D4F138",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-B": {
+      "authorization_digest": "cc2e551dd5a975d3f05c12e89378fcd9608d36bc1933f1af6e7b120954d0afe2",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-003-B",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-003",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register links the assigned duties to the acknowledged appointments.",
+        "replacement": null,
+        "target_id": "MAP-02E5C62CC28D109B22BE633459F9D68A0BE7EC8CC470968E4A4736ED55FBF238"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "af7e971df08edb7bfef1cf71be11c8c6028cae74913057c938d3e895e111e9f4",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-003-B",
+        "subject_id": "MAP-02E5C62CC28D109B22BE633459F9D68A0BE7EC8CC470968E4A4736ED55FBF238",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-A": {
+      "authorization_digest": "7fc31a884f35c2c9310bf861ae54ca1ee4353de1b69040c3140cdb233f366d86",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-A",
+          "S5-10",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-10",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "98a7420b41d3ec770624b2929ec5b7daa5c70ca75b8682833f93aa38ef2e587e"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The matrix roles and duties agree with the register, appointments and chart.",
+        "replacement": null,
+        "target_id": "MAP-1FA9BFCCA01A58701ECD9C9293C7ADCF9A95C95EF33A9DCDE8C562D5E91FF19E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c282e396e7cdc52a38557bd9024274dc2e54c074745b2bdb87f11a7be0dbbd9a",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-A",
+        "subject_id": "MAP-1FA9BFCCA01A58701ECD9C9293C7ADCF9A95C95EF33A9DCDE8C562D5E91FF19E",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-B": {
+      "authorization_digest": "5baaa4e250329333ac33a913cefee15a0f2b33e8c610548d1e1bcdbf2e4c2627",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-B",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register ties the same role identifiers to the related assignment records.",
+        "replacement": null,
+        "target_id": "MAP-1D60B8BC5C5BEE7ECC9A5D350F8D252AB68BEF7F5CC04AD3C92D612763B01397"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "a3250b904e9617d6c69f90c16442a655eeb92657bd3824ebc32955e232c91639",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-B",
+        "subject_id": "MAP-1D60B8BC5C5BEE7ECC9A5D350F8D252AB68BEF7F5CC04AD3C92D612763B01397",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-C": {
+      "authorization_digest": "4ab1d614ecb32423ab3923e4eff9527a990bbb293899a9366f2097d3ac68cf09",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-C",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-C",
+          "S5-12",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The appointment and acknowledgement record agrees with the assignment matrix.",
+        "replacement": null,
+        "target_id": "MAP-AA35EB630390AFC44178088B2253CE5ABEE71B86BAE86982059B22C764BCE035"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "1bec26bf27ad55990b4cbc77e5b46699376ca938310f727d23920f5cafb73537",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-C",
+        "subject_id": "MAP-AA35EB630390AFC44178088B2253CE5ABEE71B86BAE86982059B22C764BCE035",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-D": {
+      "authorization_digest": "30a76f0fad1f7bcd630084a749f35faef338e95ab59197c9277b8a07333d210a",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-D",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-D",
+          "S5-13",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-13",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "259b2969256a8c86fcbd36310028b53645410813c162405bb24dd47ad68c20b3"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The chart places the same roles in the stated reporting relationships.",
+        "replacement": null,
+        "target_id": "MAP-A0AB785B01151AA52D5EAB11A5604719683156100CEE3C49202DFDEB98DD0CD8"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "05ac78b1701173623c3ce7481b1bbdb9f03da790af2bb202233a96db41f15f02",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-004-D",
+        "subject_id": "MAP-A0AB785B01151AA52D5EAB11A5604719683156100CEE3C49202DFDEB98DD0CD8",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-A": {
+      "authorization_digest": "b3c7bfda591f61aeb99c70b909e16873155c77b2efbca8c24a5eff0a3aea745e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-005-A",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-005",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register assigns performance reporting to SYN-ROLE-AIMS.",
+        "replacement": null,
+        "target_id": "MAP-8B3286ED11811E9755268EDB9FD4887DD047FA1B8F2C05FEEDD089F53D247138"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c55f6970319afb401deec2a1d52b0dd26b5b0bc10c796624d0c9c35f09f6c21e",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-A",
+        "subject_id": "MAP-8B3286ED11811E9755268EDB9FD4887DD047FA1B8F2C05FEEDD089F53D247138",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-B": {
+      "authorization_digest": "82913dffcc57910e5210b5e63a823323d10659cb1df5d671ab0ab0e895439827",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-005-B",
+          "S5-14",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-005",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The reporting schedule names the owner and the recipient of the periodic report.",
+        "replacement": null,
+        "target_id": "MAP-BEB6E218ECC0AD76DBD701B924BB7907CCEDFB3A51D29C7F72C9FF81CC0C27A1"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "36db66fae882e1ea51bf7f456df843c4539666474a7482efa3e954ec1eb4b023",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-005-B",
+        "subject_id": "MAP-BEB6E218ECC0AD76DBD701B924BB7907CCEDFB3A51D29C7F72C9FF81CC0C27A1",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-A": {
+      "authorization_digest": "2c17574dc47549fdd0ecfba44ed7e6f8a02069e5d5daa1a23fb71d486f473071",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-006-A",
+          "S5-14",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-006",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The schedule establishes the expected audience and reporting cadence.",
+        "replacement": null,
+        "target_id": "MAP-904F9B80F7A0B216E32ADA779D28E6A7B9EBE38BCEFF23375CED76F3D3159462"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "3d04bf540b673177670e11ee1130334c7ca4d8109d525d886cd52e3b9718335e",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-A",
+        "subject_id": "MAP-904F9B80F7A0B216E32ADA779D28E6A7B9EBE38BCEFF23375CED76F3D3159462",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-C": {
+      "authorization_digest": "0ef22b3911166472748aea4953665e4e1523fd890f47c79740a689e19c05ca07",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-C",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-006-C",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-006",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The register establishes the reporter's designated authority for the claim.",
+        "replacement": null,
+        "target_id": "MAP-F1534EE82090CB4B9FC0D81C8D91D3D360E508A46E415672F600E430E2792C6C"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5e8a3248d7ecf98eb399844ed9a3a94fc997e355a7a71795eca369c479e62ddf",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-006-C",
+        "subject_id": "MAP-F1534EE82090CB4B9FC0D81C8D91D3D360E508A46E415672F600E430E2792C6C",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-A": {
+      "authorization_digest": "96507398f0893a573409d28852a6757f266523d03dc3a42d9c7dcc33651498b3",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-A",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-007-A",
+          "S5-14",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-007",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The schedule names the alternate reporter and defines the handover items.",
+        "replacement": null,
+        "target_id": "MAP-D676E38B4C024113543DCA40EE0FCF2C871795D7D77A34C2CB12589C03C0EBA5"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c2493c69716099121b45a2432e868137eccbdae49a92cd47f5ee96afa36dd82b",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-A",
+        "subject_id": "MAP-D676E38B4C024113543DCA40EE0FCF2C871795D7D77A34C2CB12589C03C0EBA5",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-B": {
+      "authorization_digest": "9cee3b7c83c71e086c68693626c9320b33489df514b6b382089baec5ee0b8ceb",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-B",
+      "content_reviewer_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "actor": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:30:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-007-B",
+          "S5-11",
+          "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-007",
+          "requirement_ref": "5.3",
+          "review_authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B",
+          "review_revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B",
+          "reviewer": "HUM-SYN-C05-CONTENT-REVIEWER",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept this artifact for its role in this question. The role register confirms the designated reporting delegate.",
+        "replacement": null,
+        "target_id": "MAP-BAF60A45C7F48CADF8358AEC75C61F6E3FBDE7848EC64AE800D68EE28B2ACDB9"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "8a3d4f001e2fefd28423597a37cd9577f7079af78629d6d63d61729f32e0ad73",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-ACCEPT-C05MAP-5.3-007-B",
+        "subject_id": "MAP-BAF60A45C7F48CADF8358AEC75C61F6E3FBDE7848EC64AE800D68EE28B2ACDB9",
+        "subject_type": "EVIDENCE_ACCEPTANCE"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-DISPOSITION-5.2-003": {
+      "authorization_digest": "0cb377b301af45d42f0075e9e261badc27d63f8f245821af7980f6becd895a56",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-DISPOSITION-5.2-003",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "ACCEPT_ASSESSMENT_FINDING",
+        "actor": "HUM-SYN-C05-FINDING-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T12:00:00.000000Z",
+        "basis_refs": [
+          "S5-06",
+          "SYN-PROPOSAL-06"
+        ],
+        "outcome": "ACCEPTED",
+        "payload": {
+          "condition": "Requirement assessment outcome is UNSUPPORTED.",
+          "created_at": "2030-01-15T12:00:00.000000Z",
+          "criteria": "Requirement 5.2 requires a resolved, question-specific assessment basis.",
+          "outcome": "UNSUPPORTED",
+          "question_id": "Q-C05-5.2-003",
+          "requirement_assessment_id": "REQ-AA2A53E24B0C49F99617E33512FA6860F77C09215D9D0258993288626F193B5A"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Accept the finding because the reviewed routing record contains a proposed approval and lacks a recorded formal decision.",
+        "replacement": null,
+        "target_id": "FND-99EB1385D7F657015DB08DAEB4B4DAD53E33B458692F912708523816561FC351"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "ACCEPT_ASSESSMENT_FINDING",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "7a463fdd7f051e3ea78ca132f3814c3c736692ba120ed49758a96183d38259d3",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-DISPOSITION-5.2-003",
+        "subject_id": "FND-99EB1385D7F657015DB08DAEB4B4DAD53E33B458692F912708523816561FC351",
+        "subject_type": "FINDING_DISPOSITION"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-PLAN": {
+      "authorization_digest": "c6bb3acf57a54e7b188ca9328a47311aa16f96720e64257c8b37cd43c4cd4b4e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-PLAN",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": null,
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "APPROVE_ASSESSMENT_PLAN",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "0e42dbb42c4aecd622c3311507180f3328f5b563d1205f22610d48482c24a59c",
+        "revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "subject_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "subject_type": "ASSESSMENT_PLAN"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A": {
+      "authorization_digest": "b05d818c2d59aba79e932344db45313dbb4755a119da90cdda195b2c580206a7",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-001-A",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.1-001",
+          "requirement_ref": "5.1",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register assigns overall AIMS accountability to SYN-ROLE-EXEC.",
+        "replacement": null,
+        "target_id": "MAP-CBA1E0112A184A2EFF8DF7202005E307FE44FEA2A7F051CE6684FCE35BC6979C"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "ee1634d947b57c55b1ca48e4bc06a361a70ff456ba5ed8819402adf6c4c5e87a",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-A",
+        "subject_id": "MAP-CBA1E0112A184A2EFF8DF7202005E307FE44FEA2A7F051CE6684FCE35BC6979C",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B": {
+      "authorization_digest": "0e22249286bd4bc3266a9141a6ce75492ef63d774efc09794d09726da168e3de",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-001-B",
+          "S5-12"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.1-001",
+          "requirement_ref": "5.1",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The appointment record confirms and acknowledges that accountability.",
+        "replacement": null,
+        "target_id": "MAP-5D2F81CD8B92B214B6F7D35ED88A065E453EF65507BC9541DBD61C8F7F250B96"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "aa9e65e954a5d8d0d6d88e916a87519f54e739cacd40db99af297c2eb25ffa69",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-001-B",
+        "subject_id": "MAP-5D2F81CD8B92B214B6F7D35ED88A065E453EF65507BC9541DBD61C8F7F250B96",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A": {
+      "authorization_digest": "ff5446ee330431469e33542b4436c9fda2b117c63cfc3040bfc677f561b87c92",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-002-A",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.1-002",
+          "requirement_ref": "5.1",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The controlled policy links dependable routing and human appeal to explicit AIMS objectives.",
+        "replacement": null,
+        "target_id": "MAP-29E49A1761666FBF656D4C6D17A1C43AC6DA8C2E957EAA86A498AB24AE7FEB60"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "9edc36e17174162e743e81e6a1847b61bc4e061bb0d0909790533e95e74ac8bb",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-A",
+        "subject_id": "MAP-29E49A1761666FBF656D4C6D17A1C43AC6DA8C2E957EAA86A498AB24AE7FEB60",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B": {
+      "authorization_digest": "c41a0900714c9ea9535eb5e55827a499f79d9d13b7eb3d9b0f2482e119611c10",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-002-B",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-002",
+          "requirement_ref": "5.1",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Leadership reviewed those objectives against the fictional service direction.",
+        "replacement": null,
+        "target_id": "MAP-FD899D3D98D52FB7D48DE2419803C38E3B19304B1305BC49CB7D7490F3F27C26"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "b4e6b61b0f33c04f71a3290cd1206720450b8086e61704351b428a4d98c3fced",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-002-B",
+        "subject_id": "MAP-FD899D3D98D52FB7D48DE2419803C38E3B19304B1305BC49CB7D7490F3F27C26",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A": {
+      "authorization_digest": "7a09462570cc1be0d3b08a8543c49222a8b0a7b14bbe68da10853a1a66d1fcfc",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-A",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Leadership put an AIMS check into the release intake process.",
+        "replacement": null,
+        "target_id": "MAP-36E980745DAC2CD9AA2AC2EF103FFA1F2AE1296E284C3184CBC03C0D8A128821"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "1677d338f62d54eec306a50a314db492d2abb16c6f40531c515b289a089b7c12",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-A",
+        "subject_id": "MAP-36E980745DAC2CD9AA2AC2EF103FFA1F2AE1296E284C3184CBC03C0D8A128821",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B": {
+      "authorization_digest": "cc600b2c421c2fc7bb42409a276369659434efa5ad22c74f23db215d66e651ac",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-B",
+          "S5-02"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-02",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "sha256": "62d4f0e238f13b17e22ed80421b01911fe32cb7b62dbd87ee5fa46bf3aaeb739"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The release decision records application of the AIMS checklist in routine release review.",
+        "replacement": null,
+        "target_id": "MAP-89B128DEE0963C8D0AE4FBC03534169631D58128D1EE1A5B6E14B9C218F57CD8"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "6ded416e6382bde65eadb1b144ca39e043419e9a16779d52823063fa76b29f54",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-B",
+        "subject_id": "MAP-89B128DEE0963C8D0AE4FBC03534169631D58128D1EE1A5B6E14B9C218F57CD8",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C": {
+      "authorization_digest": "06d18d159053823010c18bdfc7e818ce0c092261c73ccd22aa042f6c9926b287",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-C",
+          "S5-03"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-03",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "sha256": "8d3c2b3b99a38a2f6650e4f50e029ce6393d6adf474529879c157f0f6053ab7b"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The risk decision applies the AIMS risk review in the ordinary change workflow.",
+        "replacement": null,
+        "target_id": "MAP-D9D50B239779963C86F544DE0F5D74E6FC558634C7A81428DF216BDA10C5960A"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "b92fb27ba41bc4d5d1aebe54cbabb8fdc8470cdea07afd4e98be9f5de07078f6",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-C",
+        "subject_id": "MAP-D9D50B239779963C86F544DE0F5D74E6FC558634C7A81428DF216BDA10C5960A",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D": {
+      "authorization_digest": "238285a7e9d2e93b090705ea6cc386810f4769a09d30e6709afc4e8611d4d79f",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-003-D",
+          "S5-04"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-04",
+          "question_id": "Q-C05-5.1-003",
+          "requirement_ref": "5.1",
+          "sha256": "9215f57ceb56e55e53030d336e39b70fbd23796e6a456a1e1c47cda351292a4c"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The change board applied the policy checks during normal operational change review.",
+        "replacement": null,
+        "target_id": "MAP-2885764CB24B4693EA03C42E2D74A36EB67EA2AD0871FF5C9FC55D0253D4051E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "118a70298afedc56010bc9c64628122e1dcce48c90cced2fb4686bf6940861e0",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-003-D",
+        "subject_id": "MAP-2885764CB24B4693EA03C42E2D74A36EB67EA2AD0871FF5C9FC55D0253D4051E",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A": {
+      "authorization_digest": "b5e990ac4d7edd38988afadc1894633fb41dc9bc3b033ee59f312e26d77ae03a",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-004-A",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-004",
+          "requirement_ref": "5.1",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The minutes corroborate the leadership decision and reference the allocation record.",
+        "replacement": null,
+        "target_id": "MAP-9EED88E98998C4CBD78681545629DDB4DDF81A8B3E53EC33957AD8D07EF02F85"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "9c982f4c0e1eb040ce2f632d18652f50eea8c5f6e13745c6c52e79bc92c841f3",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-A",
+        "subject_id": "MAP-9EED88E98998C4CBD78681545629DDB4DDF81A8B3E53EC33957AD8D07EF02F85",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B": {
+      "authorization_digest": "e0f3b0f12a0536da53eba049932193a02ed13020c68e739040897bdd94ff57bb",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-004-B",
+          "S5-15"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-15",
+          "question_id": "Q-C05-5.1-004",
+          "requirement_ref": "5.1",
+          "sha256": "1c6e2af4feec5e22e91a7922ccc24f51b49fefb50990a943a3c8d134c9e7b6ff"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The completed allocation records the decision maker, resources, scope and follow-up.",
+        "replacement": null,
+        "target_id": "MAP-B4EE6CFF81C0B589DE2E8EFE631424EBFD28D6906A1D49B95D043924D1379BAC"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "fc61ab009a2b330f6d980063e910f4634ad477ee84cfcda044e63673efcc4095",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-004-B",
+        "subject_id": "MAP-B4EE6CFF81C0B589DE2E8EFE631424EBFD28D6906A1D49B95D043924D1379BAC",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A": {
+      "authorization_digest": "b2380d261c945b810f8e48f63a09c4e33bf49b454f3f4fe3e7674cca1b6d1ded",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-A",
+          "S5-07"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The communication log shows personnel received policy guidance and the support route.",
+        "replacement": null,
+        "target_id": "MAP-497D54D7B6603FE5C5B50CC049E163BAE0A10C28AD0C47C4E089D41C4E2982B7"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c909ce8f8a5f716141a150b3d8bc12cd2fbf5df73cfa9ac89eff9ba02fbc0656",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-A",
+        "subject_id": "MAP-497D54D7B6603FE5C5B50CC049E163BAE0A10C28AD0C47C4E089D41C4E2982B7",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B": {
+      "authorization_digest": "989f86f0a11de7eeadb6b3c9a9143fad81fefc1d748f5623079c66ac8b1df1da",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-B",
+          "S5-08"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-08",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "sha256": "e7956fa495593a59f5a8e712a5b5f170e85e367a0fc47076c3b60087dbe3aab6"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The training log records a facilitator and an open support session.",
+        "replacement": null,
+        "target_id": "MAP-A2AC4F02ADE609F22F30CDA608C1434428E3EF3475C93B7B2232245DB19F5970"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "a6b66f267c31fb99b94b83cf51a9e4f484f8bc71c767ccbcfa8b73356edcc58f",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-B",
+        "subject_id": "MAP-A2AC4F02ADE609F22F30CDA608C1434428E3EF3475C93B7B2232245DB19F5970",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C": {
+      "authorization_digest": "b87296937c6cb6f19b8031382ad20972930629fb5344a7dbbcddba74d1310217",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-005-C",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-005",
+          "requirement_ref": "5.1",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The minutes record leadership communication and a support allocation.",
+        "replacement": null,
+        "target_id": "MAP-F9F7BE4A7E62E608357807B7DA13354D9629743BD24B97B437EFE5241AD0CA7E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "994a18a73a0e71125fe888b02f327224bb1e6989707a635c0b01a70a1c7553e7",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-005-C",
+        "subject_id": "MAP-F9F7BE4A7E62E608357807B7DA13354D9629743BD24B97B437EFE5241AD0CA7E",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A": {
+      "authorization_digest": "72418593778330cfacc4b05f27b3fa40c065a1822ff4790a2990449381f70b70",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-006-A",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.1-006",
+          "requirement_ref": "5.1",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "Leadership assigned follow-up on routing failures and changed release intake.",
+        "replacement": null,
+        "target_id": "MAP-394DC9DFB7CB7977210EE4B0B3562182D107D2D5BE0729CE88C29FA7EC61DD0B"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "aa72f728ff68cf6b3cc89fc130a335d27889458df06059a640f54f5d560fc370",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-A",
+        "subject_id": "MAP-394DC9DFB7CB7977210EE4B0B3562182D107D2D5BE0729CE88C29FA7EC61DD0B",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B": {
+      "authorization_digest": "bc2738e1d7acaf836e91f909d943b292b53b08d1781254af628619f0e39faa59",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.1-006-B",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.1-006",
+          "requirement_ref": "5.1",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The policy connects failure reviews and escalation to improvement of routing outcomes.",
+        "replacement": null,
+        "target_id": "MAP-CC82E5287470EDB09B1A76C37CE2F4653728288992F75AE25F9793E6752B2162"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "88a181161a0aa0932cfdc1d678cf8941ba00ad58db448fabe696c6bec1ca7d30",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.1-006-B",
+        "subject_id": "MAP-CC82E5287470EDB09B1A76C37CE2F4653728288992F75AE25F9793E6752B2162",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A": {
+      "authorization_digest": "7256a639c94a3ea3487b71b4fdd2b7286835a08690e8367762d5a359a051e43e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-001-A",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-001",
+          "requirement_ref": "5.2",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The policy gives its revision, effective date, maintained copy and review triggers.",
+        "replacement": null,
+        "target_id": "MAP-26F8257EFDF9192ECFEF39F324A61388083845482DB235429B1DD326D9FA587E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "da9742e372347bc7bf0e980abbdd516edc95b540025d67457daf560e9eb3797d",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-001-A",
+        "subject_id": "MAP-26F8257EFDF9192ECFEF39F324A61388083845482DB235429B1DD326D9FA587E",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-002-A": {
+      "authorization_digest": "69d2046528a34c540f556989a32f5288ef4275b215a972b3f60208708f9348ed",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-002-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-002-A",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-002",
+          "requirement_ref": "5.2",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The scoped policy states the objective framework, obligations and improvement commitments.",
+        "replacement": null,
+        "target_id": "MAP-C8B4A6B4108674D7368E601FE1B1B1753FF74C32BAA8B6AA4D18B905B560B637"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "54df1a27f9761d9c1c88e1001b0507630841dbefd4da908db5a681ed5fb3eec3",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-002-A",
+        "subject_id": "MAP-C8B4A6B4108674D7368E601FE1B1B1753FF74C32BAA8B6AA4D18B905B560B637",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A": {
+      "authorization_digest": "8b9268e87b338773a368bbc384b976f6980e10b075b002e17ae48dbc2b5abea9",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-003-A",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-003",
+          "requirement_ref": "5.2",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The policy revision identifies the controlled text to which the approval claim refers.",
+        "replacement": null,
+        "target_id": "MAP-C1C3EF6AE5CF7BFD341A34F0CA271C6FA24E0FD4636093CF961779388D154E5E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "12aa2a3e8c0c76e39ad980fb45414423e0ce0dc96e2802b7d52acb18321bb703",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-A",
+        "subject_id": "MAP-C1C3EF6AE5CF7BFD341A34F0CA271C6FA24E0FD4636093CF961779388D154E5E",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B": {
+      "authorization_digest": "fd9849447588cd8c4be50d4ca29fa1b1b0861a1abf74755c0c735f702f6f326a",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-003-B",
+          "S5-06"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-06",
+          "question_id": "Q-C05-5.2-003",
+          "requirement_ref": "5.2",
+          "sha256": "85fbcb5929aeadbd3441bd0809f595aa711688abfac04ea40298cfe887e529bb"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The routing record shows a proposal with no recorded formal approval decision.",
+        "replacement": null,
+        "target_id": "MAP-183445003F75CAC84603B4DA571A80D60CCD84578643C7ACEB3FF52727AB71C6"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "215690b919cc6a26b18b83340576b9e5c6e2d0104bf1a2b40bf8bac926bed9f0",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-003-B",
+        "subject_id": "MAP-183445003F75CAC84603B4DA571A80D60CCD84578643C7ACEB3FF52727AB71C6",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A": {
+      "authorization_digest": "40a96a9e1a68bb5d7fb4e1f3f242cb72800d53814bff10ad659f261972df726d",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-004-A",
+          "S5-07"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.2-004",
+          "requirement_ref": "5.2",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The communication log records distribution of revision 03 to the scoped internal roles.",
+        "replacement": null,
+        "target_id": "MAP-9A8F20F51A039D6D366C47B18C1DF7742EAC8330D4E55128CBFA8C7F957ADD29"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "83408db7eab5b82fdfac3e5eb37b9f3891ae91cbba68503949fc315107a2e4dc",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-004-A",
+        "subject_id": "MAP-9A8F20F51A039D6D366C47B18C1DF7742EAC8330D4E55128CBFA8C7F957ADD29",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A": {
+      "authorization_digest": "8dd91ff6a2988f6abd52de78daa9bd010b3b3425aeeace41a6b81645b0bd933a",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-005-A",
+          "S5-07"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-07",
+          "question_id": "Q-C05-5.2-005",
+          "requirement_ref": "5.2",
+          "sha256": "739a4eb4e4c9effe103f3a28f8e267a63506c2d9a79c5fb8e6cc66a1da323155"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The log records acknowledgements from the operations and release role holders.",
+        "replacement": null,
+        "target_id": "MAP-A4E394C738E00932521043DE9C4F786B69C3D4273B8D50F06FF07C25420F32CF"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "b4984f07336914e6772ca8a104b2f7a7d382837d5218654a95ba9cd0e41d4b30",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-A",
+        "subject_id": "MAP-A4E394C738E00932521043DE9C4F786B69C3D4273B8D50F06FF07C25420F32CF",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B": {
+      "authorization_digest": "43323b5c8cc562820ab120bae28e328cf339369b2bce430cb5cff69bd69e4334",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-005-B",
+          "S5-08"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-08",
+          "question_id": "Q-C05-5.2-005",
+          "requirement_ref": "5.2",
+          "sha256": "e7956fa495593a59f5a8e712a5b5f170e85e367a0fc47076c3b60087dbe3aab6"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The training record documents completed rehearsal and policy acknowledgement.",
+        "replacement": null,
+        "target_id": "MAP-85B93547C402C365405DEB044FCB1676B4AD96D43E95D0BD83118068B70AF562"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "648a00595aae8f4b508f51d71468155fc8a2d0b7c63a29b22140c570c4fd3cb6",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-005-B",
+        "subject_id": "MAP-85B93547C402C365405DEB044FCB1676B4AD96D43E95D0BD83118068B70AF562",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A": {
+      "authorization_digest": "544b62453254fe73a0e7f504d75f47707998dafc130568b13cc00b916de4950e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-007-A",
+          "S5-01"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-01",
+          "question_id": "Q-C05-5.2-007",
+          "requirement_ref": "5.2",
+          "sha256": "1c88ba0234d02aeac998ec18ac054aa5c7c8c2a4507d6d6a306bdb7bf342a37d"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The controlled policy defines maintenance ownership and periodic review.",
+        "replacement": null,
+        "target_id": "MAP-33BB52F355A5A955D0C9D70BD0330B7E2396F3AD32DAE988455FA74B664C25D0"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "16d551d32fd6fa448ba59ca8932364e714b345343d77eda4644d413eab9110ac",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-A",
+        "subject_id": "MAP-33BB52F355A5A955D0C9D70BD0330B7E2396F3AD32DAE988455FA74B664C25D0",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B": {
+      "authorization_digest": "bd890a1409a7bfbe6b0a15d41fac99fa0e2ddcc83f4879c7a34074613c7ebc41",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-007-B",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.2-007",
+          "requirement_ref": "5.2",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The leadership minutes record a completed review of the current policy.",
+        "replacement": null,
+        "target_id": "MAP-ECB124CECFDCBFE25350D426A844CDA9737DA82E7E5E3D28AD41D78E5B5AF39A"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "7fab12613dd1e5caf2e33a3c6a96a73b1e68b7aed933ee38122f8861fd209600",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-007-B",
+        "subject_id": "MAP-ECB124CECFDCBFE25350D426A844CDA9737DA82E7E5E3D28AD41D78E5B5AF39A",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A": {
+      "authorization_digest": "8c54fe546ea6f09d0fe2893771c7adb1144463f7b8e6b86dcfc253b76b74a21f",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-A",
+          "S5-02"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-02",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "sha256": "62d4f0e238f13b17e22ed80421b01911fe32cb7b62dbd87ee5fa46bf3aaeb739"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The release review shows escalation checks affected a completed release decision.",
+        "replacement": null,
+        "target_id": "MAP-D78A5827A8C59F30BEEE1F4C94580A3623C0A83869F0EB0A314A34D6EBC090D6"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c25a179a0d24a3e0c92d2c3b82f02b58d68f95de6b43833e493be9143828d153",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-A",
+        "subject_id": "MAP-D78A5827A8C59F30BEEE1F4C94580A3623C0A83869F0EB0A314A34D6EBC090D6",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B": {
+      "authorization_digest": "fd32759d15a1af60ec9a20e8b8af6c51b9861e96cf8317ba779bd63b2599d19f",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-B",
+          "S5-03"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-03",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "sha256": "8d3c2b3b99a38a2f6650e4f50e029ce6393d6adf474529879c157f0f6053ab7b"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The risk record documents a specific manual-confirmation decision.",
+        "replacement": null,
+        "target_id": "MAP-AB7DCB30A4FD2EBE4864773B477CBEC1DC033556A0A6A8A1DB1A0EF39047B7A0"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "643b77c12beba8f88cdb15f3d40e489b38913ab58a6306ae8c68d19298a0ee25",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-B",
+        "subject_id": "MAP-AB7DCB30A4FD2EBE4864773B477CBEC1DC033556A0A6A8A1DB1A0EF39047B7A0",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C": {
+      "authorization_digest": "7046917ada09eff172df9cb979a6998d1c4b7eb2b54fb9376cc4b2e7b9ec1a54",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-C",
+          "S5-04"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-04",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "sha256": "9215f57ceb56e55e53030d336e39b70fbd23796e6a456a1e1c47cda351292a4c"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The board recorded a decision to retain the prior operational threshold under the policy.",
+        "replacement": null,
+        "target_id": "MAP-FE64CCAB18F4B61104FDB967BF199815993F6FE95EEDB5F906DC44177DE6A6D7"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "f917e6807db7e5e2470ca4a37664a6cd78e4b388995857f13a1b1b6b689deb11",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-C",
+        "subject_id": "MAP-FE64CCAB18F4B61104FDB967BF199815993F6FE95EEDB5F906DC44177DE6A6D7",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D": {
+      "authorization_digest": "8f41bb0722888c397f21d5ecddb016a6a69ecea1bd3925ea9292892a0c79dcca",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.2-008-D",
+          "S5-05"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-05",
+          "question_id": "Q-C05-5.2-008",
+          "requirement_ref": "5.2",
+          "sha256": "3d96488325fd2a5c26b1324be9d121f529854ad83e6fa8002452cfcdae4ed897"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The minutes show the policy informed a release intake change and a follow-up.",
+        "replacement": null,
+        "target_id": "MAP-D84084F6217DA31341036834E147C7F02C3D6597BA42C39B98E5A2FB6E6089BD"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "108a65177560320142fcfc6376e77fa4e225fea3873be79dedfde3b4c3b61901",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.2-008-D",
+        "subject_id": "MAP-D84084F6217DA31341036834E147C7F02C3D6597BA42C39B98E5A2FB6E6089BD",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A": {
+      "authorization_digest": "2ba884bb35ff560e3f936b7c4000f02af8f6663f9633a725e3a1aba04b14fd7e",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-001-A",
+          "S5-10"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-10",
+          "question_id": "Q-C05-5.3-001",
+          "requirement_ref": "5.3",
+          "sha256": "98a7420b41d3ec770624b2929ec5b7daa5c70ca75b8682833f93aa38ef2e587e"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The matrix assigns AIMS work to the identified accountable roles.",
+        "replacement": null,
+        "target_id": "MAP-341FAE5C81286A08DD58265E0AFE8B18337961EBA705D83EF654DCF9CADF8D52"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "066559a17add28a8bc4b25b8a6596663e28547cede4862b07b027751bb2e82ae",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-A",
+        "subject_id": "MAP-341FAE5C81286A08DD58265E0AFE8B18337961EBA705D83EF654DCF9CADF8D52",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B": {
+      "authorization_digest": "01832c0442bc0f7a079e4751bc6e603b020b0b2b26765949bb779107591a667a",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-001-B",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-001",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register identifies the roles that own and carry out the listed duties.",
+        "replacement": null,
+        "target_id": "MAP-75E98B623C570FCE74ECE684F148FD2D0BBA303A79B7EAAB5651472A54D9C1C9"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "59e4a5486d328ded405fe599b49512494cffeeff117ff97a1bb5a144ac17a7ff",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-001-B",
+        "subject_id": "MAP-75E98B623C570FCE74ECE684F148FD2D0BBA303A79B7EAAB5651472A54D9C1C9",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A": {
+      "authorization_digest": "ad1dd6b2821b0a557cee2772a97e5a605c25d1b9e172f342cac26080e67e6db2",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-002-A",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-002",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register states who can allocate resources, decide escalation and require review.",
+        "replacement": null,
+        "target_id": "MAP-01431EB4B8DE9B4129BB8701F884582C70B3237B86A1EA735D745CC3DD54D6D2"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "bbd8405d6fe76ce98d7d4d35f2bc543e4de14e4564d9dce1d96e17529e5fd8a7",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-A",
+        "subject_id": "MAP-01431EB4B8DE9B4129BB8701F884582C70B3237B86A1EA735D745CC3DD54D6D2",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B": {
+      "authorization_digest": "abdce06e82e9b408b59188a49cc6cab64593a38ef2da58afc195a3199cc468f2",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-002-B",
+          "S5-12"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-002",
+          "requirement_ref": "5.3",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The appointments record the delegated decision limits of the scoped roles.",
+        "replacement": null,
+        "target_id": "MAP-79B6DBE7DB86FB762A16932C64F4BEE797A8E13F72577B29048F208F98167FE3"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "1bb6e75c469ea44688d6ded5ce8e80c3b3ff49423f4b91447229b485c6102561",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-002-B",
+        "subject_id": "MAP-79B6DBE7DB86FB762A16932C64F4BEE797A8E13F72577B29048F208F98167FE3",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A": {
+      "authorization_digest": "f6d7416b206751ecd82fe9784f6a4448ef7504a7d680043d8e69809fd8abd815",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-003-A",
+          "S5-12"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-003",
+          "requirement_ref": "5.3",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The appointment record captures both assignments and role-holder acknowledgement.",
+        "replacement": null,
+        "target_id": "MAP-182B0A745A47F2325C806BA11039981CB7DBEF53D01D83B4C5478A9D78D4F138"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "4473d964774596395f81efc5e5f0651cfeca755fcc9ebe1995ff8ef9d3a78e07",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-A",
+        "subject_id": "MAP-182B0A745A47F2325C806BA11039981CB7DBEF53D01D83B4C5478A9D78D4F138",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B": {
+      "authorization_digest": "108c9086d1e23b23aada4607c7c95815ae4eb256d2e70e35d311a1d8a1655754",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-003-B",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-003",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register links the assigned duties to the acknowledged appointments.",
+        "replacement": null,
+        "target_id": "MAP-02E5C62CC28D109B22BE633459F9D68A0BE7EC8CC470968E4A4736ED55FBF238"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "a83ce153c78b0800d83582ecb4c843b2d1afdec92180f3a94f0dcf4e9cd8203a",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-003-B",
+        "subject_id": "MAP-02E5C62CC28D109B22BE633459F9D68A0BE7EC8CC470968E4A4736ED55FBF238",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A": {
+      "authorization_digest": "19e1ed8ef8b12d6dc4dc57c3b06989a77da20758f2204723b083387fb33f3673",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-A",
+          "S5-10"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-10",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "sha256": "98a7420b41d3ec770624b2929ec5b7daa5c70ca75b8682833f93aa38ef2e587e"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The matrix roles and duties agree with the register, appointments and chart.",
+        "replacement": null,
+        "target_id": "MAP-1FA9BFCCA01A58701ECD9C9293C7ADCF9A95C95EF33A9DCDE8C562D5E91FF19E"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "aa9beffedd6cfe2cd7d32e8c4d64157bc502de81a339598b48935fb50a8b1890",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-A",
+        "subject_id": "MAP-1FA9BFCCA01A58701ECD9C9293C7ADCF9A95C95EF33A9DCDE8C562D5E91FF19E",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B": {
+      "authorization_digest": "7d84bc494275a40257ea84022c7c1a730a727c4a488061152d37f90cb402e714",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-B",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register ties the same role identifiers to the related assignment records.",
+        "replacement": null,
+        "target_id": "MAP-1D60B8BC5C5BEE7ECC9A5D350F8D252AB68BEF7F5CC04AD3C92D612763B01397"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "fcd4fdf12a17efd328635af04a22b247a09b9bb8c8df8a48686606ae045992fd",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-B",
+        "subject_id": "MAP-1D60B8BC5C5BEE7ECC9A5D350F8D252AB68BEF7F5CC04AD3C92D612763B01397",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C": {
+      "authorization_digest": "8ca96a45009a6224f84cd038f877299f8118aa0d0b10c2f0672258b5107ce888",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-C",
+          "S5-12"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-12",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "sha256": "fdb8600905e8a572504c799f775a1acd32ba96d7da3e1d31a3125331eb8ad6e8"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The appointment and acknowledgement record agrees with the assignment matrix.",
+        "replacement": null,
+        "target_id": "MAP-AA35EB630390AFC44178088B2253CE5ABEE71B86BAE86982059B22C764BCE035"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "c24c23aca022b346b4b860f6a4f6593b05dd0057427acf0875c4b85ee87c220e",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-C",
+        "subject_id": "MAP-AA35EB630390AFC44178088B2253CE5ABEE71B86BAE86982059B22C764BCE035",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D": {
+      "authorization_digest": "44df43734815bd2634c2f45c7862a3444babbb54cf6543bfacb414d7a9ae0512",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-004-D",
+          "S5-13"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-13",
+          "question_id": "Q-C05-5.3-004",
+          "requirement_ref": "5.3",
+          "sha256": "259b2969256a8c86fcbd36310028b53645410813c162405bb24dd47ad68c20b3"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The chart places the same roles in the stated reporting relationships.",
+        "replacement": null,
+        "target_id": "MAP-A0AB785B01151AA52D5EAB11A5604719683156100CEE3C49202DFDEB98DD0CD8"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "34b965a6e581b108f4e6156959f0ffa1037dcdfe109b4fcf79e23dd0843d1b2a",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-004-D",
+        "subject_id": "MAP-A0AB785B01151AA52D5EAB11A5604719683156100CEE3C49202DFDEB98DD0CD8",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A": {
+      "authorization_digest": "5e92982704c8cf50af3f4bbf7cac3832c5d8abd967a98f1365b0e1b383b67092",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-005-A",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-005",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register assigns performance reporting to SYN-ROLE-AIMS.",
+        "replacement": null,
+        "target_id": "MAP-8B3286ED11811E9755268EDB9FD4887DD047FA1B8F2C05FEEDD089F53D247138"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "06fd46a710ed6735ba281521e95a49028c974b2985ee18934447e1f44692d787",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-A",
+        "subject_id": "MAP-8B3286ED11811E9755268EDB9FD4887DD047FA1B8F2C05FEEDD089F53D247138",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B": {
+      "authorization_digest": "efb3a434ab7e682227d46041be54d1215d5878daf84d8be20c39d8fadf10ab03",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-005-B",
+          "S5-14"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-005",
+          "requirement_ref": "5.3",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The reporting schedule names the owner and the recipient of the periodic report.",
+        "replacement": null,
+        "target_id": "MAP-BEB6E218ECC0AD76DBD701B924BB7907CCEDFB3A51D29C7F72C9FF81CC0C27A1"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "3dc1c0f6aaeadeaeea89f0a10b0c771a16498f1008bab611590491a02207735c",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-005-B",
+        "subject_id": "MAP-BEB6E218ECC0AD76DBD701B924BB7907CCEDFB3A51D29C7F72C9FF81CC0C27A1",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A": {
+      "authorization_digest": "f410800f42351d6d5747c06ad5684c69534495adca60fa67526ab545d66bae70",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-006-A",
+          "S5-14"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-006",
+          "requirement_ref": "5.3",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The schedule establishes the expected audience and reporting cadence.",
+        "replacement": null,
+        "target_id": "MAP-904F9B80F7A0B216E32ADA779D28E6A7B9EBE38BCEFF23375CED76F3D3159462"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "be3b872587f86cd420f9a6e89b74b4d2539304be258ed1c426f88c69bab6bd3c",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-A",
+        "subject_id": "MAP-904F9B80F7A0B216E32ADA779D28E6A7B9EBE38BCEFF23375CED76F3D3159462",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C": {
+      "authorization_digest": "a5ef1ea4fbdfcdd22d5892fa74bf731d01fe44e811068dd0afc509a1f6d1fdf3",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-006-C",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-006",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The register establishes the reporter's designated authority for the claim.",
+        "replacement": null,
+        "target_id": "MAP-F1534EE82090CB4B9FC0D81C8D91D3D360E508A46E415672F600E430E2792C6C"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "ba082ca26cc744e6122d78737df2ccae783de80fc0e40347510398e187e8aad2",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-006-C",
+        "subject_id": "MAP-F1534EE82090CB4B9FC0D81C8D91D3D360E508A46E415672F600E430E2792C6C",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A": {
+      "authorization_digest": "69e37a9599230ca63b18a1a4167dfc9546f850f3f0f32d58d3f4d41af6fd7bf5",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-007-A",
+          "S5-14"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-14",
+          "question_id": "Q-C05-5.3-007",
+          "requirement_ref": "5.3",
+          "sha256": "4ae4ff8aa734eb65507cd975629695f04ca7557995d9ef9d8a500a2758d3d62a"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The schedule names the alternate reporter and defines the handover items.",
+        "replacement": null,
+        "target_id": "MAP-D676E38B4C024113543DCA40EE0FCF2C871795D7D77A34C2CB12589C03C0EBA5"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "5dfc5739ab27b4979e8a9db9c4b72a3b937bf2ed7c9ea86d83db194569f8cd20",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-A",
+        "subject_id": "MAP-D676E38B4C024113543DCA40EE0FCF2C871795D7D77A34C2CB12589C03C0EBA5",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    },
+    "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B": {
+      "authorization_digest": "66c10faa54c6fa53812e964b577177cda3d266660213d4e597c335194d3d6542",
+      "authorization_id": "SYN-AUTH-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B",
+      "content_reviewer_id": null,
+      "deterministic_subject": false,
+      "evidence_acceptor_id": null,
+      "operation": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "actor": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "at": "2030-01-15T11:15:00.000000Z",
+        "basis_refs": [
+          "C05MAP-5.3-007-B",
+          "S5-11"
+        ],
+        "outcome": "REVIEWED",
+        "payload": {
+          "evidence_id": "EVD-S5-11",
+          "question_id": "Q-C05-5.3-007",
+          "requirement_ref": "5.3",
+          "sha256": "fd9712549d58eaf89917de66526ec7556f68e85ca2a80a27731f4ab9aa513a2f"
+        },
+        "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+        "rationale": "The role register confirms the designated reporting delegate.",
+        "replacement": null,
+        "target_id": "MAP-BAF60A45C7F48CADF8358AEC75C61F6E3FBDE7848EC64AE800D68EE28B2ACDB9"
+      },
+      "originator_id": "HUM-SYN-C05-ORIGINATOR",
+      "provider_id": "CLAUSE05",
+      "subject": {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "digest": "2799157fab912395fc774854f4f57e70d497c0df5d0042ba99b37b9697443d09",
+        "revision_id": "SYN-SUBJECT-02-INCOMPLETE-REVIEW-C05MAP-5.3-007-B",
+        "subject_id": "MAP-BAF60A45C7F48CADF8358AEC75C61F6E3FBDE7848EC64AE800D68EE28B2ACDB9",
+        "subject_type": "EVIDENCE_CONTENT_REVIEW"
+      }
+    }
+  },
+  "authority_pin": {
+    "registry_id": "SYN-AUTHORITY-REGISTRY-C05",
+    "revision": 1,
+    "snapshot_digest": "cf0a592c667ef655e7f32228f06e2ebe89e96bc33d07dc093a14a34a37fb9c46",
+    "snapshot_id": "SYN-WC06-C05-02-INCOMPLETE"
+  },
+  "context": {
+    "context_revision_id": "SYN-CTX-C05-02-INCOMPLETE-1",
+    "evidence_snapshot": "SYN-REVIEW-SCHEDULE-ONLY",
+    "external_policy_commitment": "Controlled policy is available through a fictional external policy request channel.",
+    "organisation": "SYNTHETIC ORG C05-NEBULA-NULL",
+    "scope": "Service routing, release, risk review, escalation and AIMS performance reporting",
+    "service": "Fictional AI-enabled service request routing SaaS"
+  },
+  "destination": {
+    "approved_plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+    "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+    "destination_id": "SYN-DEST-C05-02-INCOMPLETE",
+    "relative_directory": "SCN-C05-02-INCOMPLETE",
+    "run_id": "RUN-SYN-C05-02-INCOMPLETE",
+    "schema_version": "1.0.0"
+  },
+  "external_dependencies": [],
+  "finalization_record_id": "SYN-FIN-C05-02-INCOMPLETE",
+  "now": "2030-01-15T12:00:00.000000Z",
+  "policy_digest": "c2bd9022c23087d3406e4b0aa01a433cce370fb97e997e5b11458ff092fed954",
+  "policy_profile": "S56",
+  "provider_descriptor_digest": "70f73e6c9071099c7065cabf1df1281af9a5edd7727ea3ff0157752ed189bfe3",
+  "scenario_id": "SCN-C05-02-INCOMPLETE",
+  "schema_version": "1.0.0",
+  "scope": {
+    "applicability_heads": [],
+    "assessment_id": "ASM-SYN-C05-02-INCOMPLETE",
+    "context_digest": "16cf4be65605b1f55efe5d9f9aa3e12f2cc21b39161cf4142058dd9dace4b3b9",
+    "context_revision_id": "SYN-CTX-C05-02-INCOMPLETE-1",
+    "plan_revision_id": "REV-e28c7815b25422acd76697d4c0bc71cebed3f692849630d1c5c96dca3d9cafa4",
+    "provider_id": "CLAUSE05",
+    "provider_revision": "PHASE04-1"
+  },
+  "snapshot": {
+    "assurance_classification": "CONTROLLED_DEMONSTRATION",
+    "authority_registry_id": "SYN-AUTHORITY-REGISTRY-C05",
+    "authority_snapshot_id": "SYN-WC06-C05-02-INCOMPLETE",
+    "effective_from": "2030-01-15T10:30:00.000000Z",
+    "effective_until": null,
+    "independence_rules": [
+      {
+        "action": "APPROVE_ASSESSMENT_PLAN",
+        "distinct_approvers_required": true,
+        "distinct_from_content_reviewer": false,
+        "distinct_from_evidence_acceptor": false,
+        "distinct_from_originator": true,
+        "rule_id": "SYN-INDEP-HAR-007"
+      },
+      {
+        "action": "CONFIRM_APPLICABLE",
+        "distinct_approvers_required": true,
+        "distinct_from_content_reviewer": false,
+        "distinct_from_evidence_acceptor": false,
+        "distinct_from_originator": true,
+        "rule_id": "SYN-INDEP-HAR-008"
+      },
+      {
+        "action": "RECORD_EVIDENCE_CONTENT_REVIEW",
+        "distinct_approvers_required": true,
+        "distinct_from_content_reviewer": false,
+        "distinct_from_evidence_acceptor": false,
+        "distinct_from_originator": true,
+        "rule_id": "SYN-INDEP-HAR-010"
+      },
+      {
+        "action": "APPROVE_EVIDENCE_DECISION",
+        "distinct_approvers_required": true,
+        "distinct_from_content_reviewer": true,
+        "distinct_from_evidence_acceptor": false,
+        "distinct_from_originator": true,
+        "rule_id": "SYN-INDEP-HAR-005"
+      },
+      {
+        "action": "ACCEPT_ASSESSMENT_FINDING",
+        "distinct_approvers_required": true,
+        "distinct_from_content_reviewer": false,
+        "distinct_from_evidence_acceptor": false,
+        "distinct_from_originator": true,
+        "rule_id": "SYN-INDEP-HAR-001"
+      }
+    ],
+    "issued_at": "2030-01-15T10:30:00.000000Z",
+    "principals": [
+      {
+        "external_identity_ref": "SYN-IDENTITY-HUM-SYN-C05-ORIGINATOR",
+        "principal_id": "HUM-SYN-C05-ORIGINATOR",
+        "principal_type": "HUMAN",
+        "status": "ACTIVE"
+      },
+      {
+        "external_identity_ref": "SYN-IDENTITY-HUM-SYN-C05-PLAN-OWNER",
+        "principal_id": "HUM-SYN-C05-PLAN-OWNER",
+        "principal_type": "HUMAN",
+        "status": "ACTIVE"
+      },
+      {
+        "external_identity_ref": "SYN-IDENTITY-HUM-SYN-C05-CONTENT-REVIEWER",
+        "principal_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "principal_type": "HUMAN",
+        "status": "ACTIVE"
+      },
+      {
+        "external_identity_ref": "SYN-IDENTITY-HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "principal_id": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "principal_type": "HUMAN",
+        "status": "ACTIVE"
+      },
+      {
+        "external_identity_ref": "SYN-IDENTITY-HUM-SYN-C05-FINDING-REVIEWER",
+        "principal_id": "HUM-SYN-C05-FINDING-REVIEWER",
+        "principal_type": "HUMAN",
+        "status": "ACTIVE"
+      }
+    ],
+    "revision": 1,
+    "revocations": [],
+    "role_assignments": [
+      {
+        "assignment_id": "ASSIGN-HUM-SYN-C05-PLAN-OWNER",
+        "effective_from": "2030-01-15T10:30:00.000000Z",
+        "effective_until": null,
+        "principal_id": "HUM-SYN-C05-PLAN-OWNER",
+        "role": "AIMS_OWNER",
+        "scope_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "scope_type": "ASSESSMENT"
+      },
+      {
+        "assignment_id": "ASSIGN-HUM-SYN-C05-CONTENT-REVIEWER",
+        "effective_from": "2030-01-15T10:30:00.000000Z",
+        "effective_until": null,
+        "principal_id": "HUM-SYN-C05-CONTENT-REVIEWER",
+        "role": "EVIDENCE_OWNER",
+        "scope_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "scope_type": "ASSESSMENT"
+      },
+      {
+        "assignment_id": "ASSIGN-HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "effective_from": "2030-01-15T10:30:00.000000Z",
+        "effective_until": null,
+        "principal_id": "HUM-SYN-C05-EVIDENCE-ACCEPTOR",
+        "role": "EVIDENCE_OWNER",
+        "scope_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "scope_type": "ASSESSMENT"
+      },
+      {
+        "assignment_id": "ASSIGN-HUM-SYN-C05-FINDING-REVIEWER",
+        "effective_from": "2030-01-15T10:30:00.000000Z",
+        "effective_until": null,
+        "principal_id": "HUM-SYN-C05-FINDING-REVIEWER",
+        "role": "INDEPENDENT_REVIEWER",
+        "scope_id": "ASM-SYN-C05-02-INCOMPLETE",
+        "scope_type": "ASSESSMENT"
+      }
+    ],
+    "schema_version": "1.0.0",
+    "snapshot_digest": "cf0a592c667ef655e7f32228f06e2ebe89e96bc33d07dc093a14a34a37fb9c46",
+    "source_reference": "SYNTHETIC PHASE 06 AUTHORITY FIXTURE",
+    "supersedes_snapshot_id": null
+  },
+  "snapshot_encoding": "json"
+}

@@ -1,0 +1,5 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Operational change record | SYN-CHANGE-04 | 2030-01-06
+The routine change board applied the AI policy review to a routing threshold change. SYN-ROLE-RELEASE retained the existing threshold until human escalation checks were complete and entered the resulting decision and its basis in the change log.
