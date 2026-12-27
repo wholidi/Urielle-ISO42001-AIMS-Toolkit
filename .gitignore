@@ -16,3 +16,8 @@ testing/**/.venv/
 **/__pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Clause 05 portfolio runtime outputs
+/MVP_1/reports/portfolio/clause05/_runs/
+/MVP_1/reports/portfolio/clause05/**/.urielle-receipt-*/
+/MVP_1/reports/portfolio/clause05/**/.urielle-stage-*/
