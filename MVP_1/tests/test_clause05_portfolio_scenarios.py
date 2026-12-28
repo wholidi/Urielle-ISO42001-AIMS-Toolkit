@@ -312,6 +312,35 @@ def test_fixture_f_missing_applicability_stays_in_coverage(tmp_path):
     assert question not in result.report["applicability"]
 
 
+def test_fixture_f_only_missing_applicability_is_unresolved(tmp_path, copied_scenarios, monkeypatch):
+    question = "Q-C05-5.2-006"
+    evidence = "EVD-S5-09"
+    request, authority = _read_pack(copied_scenarios, COMPLETE)
+    decision, = [row for row in request["applicability"] if row["question_id"] == question]
+    request["applicability"].remove(decision)
+    authorization_id = decision["authorization_record_id"]
+    del request["authorizations"][authorization_id]
+    del authority["approvals"][authorization_id]
+    authority["scope"]["applicability_heads"].remove([question, decision["decision_revision_id"]])
+    manifest = request["manifest"]["evidence_items"]
+    source, = [row for row in manifest if row["evidence_id"] == evidence]
+    manifest.remove(source)
+    for collection in ("reviews", "acceptances"):
+        _omit_intent(request, authority, collection, question_id=question, evidence_id=evidence)
+    _write_pack(copied_scenarios, COMPLETE, request, authority)
+
+    result = _observe_variant(monkeypatch, copied_scenarios, COMPLETE, tmp_path, "unexpected_scenario_outcome")
+    _assert_draft(result, {
+        "FG05": "invalid_applicability", "FG08": "unresolved_mandatory_questions",
+        "FG11": "finding_dispositions_missing",
+    })
+    atomic = result.report["atomic"]
+    assert len(atomic) == 21
+    assert {row["question_id"] for row in atomic} == request["expected"]["question_outcomes"].keys()
+    assert {row["question_id"] for row in atomic if row["outcome"] == "UNRESOLVED"} == {question}
+    assert question not in result.report["applicability"]
+
+
 def test_fixture_g_change_s5_06_bytes_after_declaration(tmp_path, copied_scenarios, monkeypatch):
     source = copied_scenarios / "evidence" / "shared" / "S5-06.txt"
     source.write_bytes(source.read_bytes() + b"Synthetic byte change.\n")
