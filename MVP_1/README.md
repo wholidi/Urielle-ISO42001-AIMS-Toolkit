@@ -56,7 +56,7 @@ The deterministic Clause 05 provider contains 21 mandatory questions,
 and [Section 5 evidence templates](../Evidence_Repository/Section_5/) provide
 manual toolkit material.
 
-### Toolkit Release 0.2: phases 01–06
+### Toolkit Release 0.2: phases 01–07
 
 | Phase | Function | Implementation record |
 |---|---|---|
@@ -66,6 +66,7 @@ manual toolkit material.
 | 04 — Deterministic assessment layer | Apply explicit ALL_OF, ANY_OF and conditional evidence rules and aggregate Clause 05 requirements. | [Deterministic layer](docs/implementation/toolkit_release_0_2_phase_4_clause05_deterministic.md) |
 | 05 — Governed assessment workflow | Orchestrate independent authorization, applicability, evidence review, acceptance, finding disposition and controlled publication. | [Phase 05 closure](docs/implementation/toolkit_release_0_2_phase_5_closure.md) |
 | 06 — Portfolio scenarios and validation | Replay two Clause 05 scenarios using synthetic records from one common source and verify their reproducible results. | [Phase 06 validation](docs/implementation/toolkit_release_0_2_phase_6_validation.md) |
+| 07 — Understanding and closure | Explain the Clause 05 assessment and record the owner's release decision, evidence, and open exception. | [Release 0.2 closure record](docs/implementation/toolkit_release_0_2_closure.md) |
 
 ### Governed workflow (high level)
 
@@ -123,6 +124,14 @@ See the [Phase 06 validation record](docs/implementation/toolkit_release_0_2_pha
 Python package version remains `0.4.0`; the roadmap release label and package
 version are separate. See the [Phase 05 approved design](docs/implementation/toolkit_release_0_2_phase_5_approved_design.md)
 and [closure record](docs/implementation/toolkit_release_0_2_phase_5_closure.md).
+
+### 2026-12-28 Phase 07 acceptance and release decision
+
+The owner accepted Phase 07 on 2026-12-28. Independent review: none recorded.
+M0 and overall Toolkit Release 0.2 were approved with a recorded exception
+by the owner on 2026-12-28. Approval takes effect on merge with GitHub Actions
+green on Python 3.11, 3.12 and 3.13.
+See the [Release 0.2 closure record](docs/implementation/toolkit_release_0_2_closure.md).
 
 ## Requirements
 

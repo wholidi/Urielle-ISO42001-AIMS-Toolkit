@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-28 Phase 07 acceptance and release decision
+
+- The owner accepted Phase 07 on 2026-12-28. Independent review: none recorded.
+- M0 and overall Toolkit Release 0.2 were approved with a recorded exception
+  by the owner on 2026-12-28. Approval takes effect on merge with GitHub Actions
+  green on Python 3.11, 3.12 and 3.13.
+- Added the Clause 05 understanding guide and the
+  [Release 0.2 closure record](docs/implementation/toolkit_release_0_2_closure.md).
+
 ## 2026-12-28 Phase 06 acceptance
 
 - Added two synthetic Clause 05 portfolio scenarios, a governed runner,

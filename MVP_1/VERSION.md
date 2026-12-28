@@ -18,12 +18,20 @@ Current Evidence Integrity Milestone: Phase 4
 Evidence Integrity Status: Complete; local regression and Python 3.11–3.13 CI passed
 
 Current Toolkit Roadmap Milestone: Toolkit Release 0.2 — Clause 05 Leadership
-Toolkit Release Status: Phases 01–06 approved. Phase 07 and overall Release 0.2 approval outstanding.
+Toolkit Release Status: Phase 07 accepted. Toolkit Release 0.2 approved with a recorded exception, effective on a merge with GitHub Actions green on Python 3.11, 3.12 and 3.13.
 
 Python Package Version: 0.4.0
 
 The Toolkit Release 0.2 roadmap label is separate from the Python package
 version. It does not downgrade or replace package version 0.4.0.
+
+## 2026-12-28 Phase 07 acceptance and release decision
+
+The owner accepted Phase 07 on 2026-12-28. Independent review: none recorded.
+M0 and overall Toolkit Release 0.2 were approved with a recorded exception
+by the owner on 2026-12-28. The
+[Release 0.2 closure record](docs/implementation/toolkit_release_0_2_closure.md)
+documents the open exception and the merge condition.
 
 ## 2026-12-28 Phase 06 acceptance
 
