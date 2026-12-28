@@ -11,6 +11,9 @@ $scenarioOutput = Join-Path $env:TEMP "urielle-phase06-clause05"
 python -m scripts.run_clause05_portfolio_scenarios --output-root "$scenarioOutput" --verify-portfolio
 ```
 
+`--verify-portfolio` requires a repository checkout because the summaries are
+absent from the wheel. Run an installed package with an explicit `--output-root`.
+
 The summaries include atomic outcomes and accepted source and mapping IDs,
 clause outcomes, findings and their dispositions, pending and unresolved
 record IDs, finalization gates, and ordered event types and subjects.
