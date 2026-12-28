@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Performance reporting schedule and delegation | SYN-SCHED-14 | revision 01
+SYN-ROLE-AIMS prepares and delivers a monthly AIMS performance report to SYN-ROLE-EXEC. Reports are backed by the routing exception and escalation logs. SYN-ROLE-OPS is the delegate during absence and receives the reporting checklist and open action list at handover.
+This schedule assigns ownership and timing. Completed briefings are entered in the leadership review minutes.

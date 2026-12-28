@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Completed resource allocation record | SYN-ALLOC-15 | 2030-01-12
+SYN-ROLE-EXEC allocated a fictional four-hour trial support block and one synthetic test environment to routing escalation review. SYN-ROLE-AIMS owns the follow-up. Scope: the next trial cycle, with remaining needs reviewed at the subsequent leadership review.
+Decision entry: allocation recorded for the scoped AIMS trial. SYN-MIN-05 links the completed record.

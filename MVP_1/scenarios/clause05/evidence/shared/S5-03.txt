@@ -1,0 +1,5 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Service risk decision | SYN-RISK-03 | 2030-01-05
+SYN-ROLE-AIMS used the policy risk review in the routine routing change workflow. When two synthetic requests were assigned the wrong priority, the team required manual confirmation for the affected class and recorded a follow-up in the risk register.

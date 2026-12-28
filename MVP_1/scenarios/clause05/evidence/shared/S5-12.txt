@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Role appointment and acknowledgement record | SYN-APPT-12 | 2030-01-03
+The fictional appointing authority assigned overall AIMS accountability to SYN-ROLE-EXEC and AIMS operations and performance reporting to SYN-ROLE-AIMS. The record delegates release review initiation to SYN-ROLE-AIMS and resource and escalation decisions to SYN-ROLE-EXEC.
+Fictional role holders recorded acknowledgement of their responsibilities and decision limits. The fictional operations and release role holders acknowledged their listed assignments under SYN-ROLES-11.

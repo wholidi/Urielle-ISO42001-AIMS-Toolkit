@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+AIMS role and authority register | SYN-ROLES-11 | revision 02
+SYN-ROLE-EXEC owns the AIMS and may allocate AIMS resources and decide escalation. SYN-ROLE-AIMS manages the AIMS, may require a release review and reports performance to SYN-ROLE-EXEC. SYN-ROLE-OPS maintains incident records and is the designated reporting delegate during absence. SYN-ROLE-RELEASE records release reviews and decisions.
+The assignments are acknowledged under SYN-APPT-12. Activity and authority match SYN-RACI-10 and SYN-ORG-13.

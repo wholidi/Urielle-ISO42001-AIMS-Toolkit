@@ -1,0 +1,6 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C05-NEBULA-NULL
+
+Responsibility assignment matrix | SYN-RACI-10 | revision 02
+SYN-ROLE-EXEC is accountable for the AIMS. SYN-ROLE-AIMS operates the AIMS and reports performance. SYN-ROLE-OPS maintains incident and escalation records. SYN-ROLE-RELEASE manages the release review.
+These role identifiers match the register SYN-ROLES-11, appointments SYN-APPT-12 and chart SYN-ORG-13.
