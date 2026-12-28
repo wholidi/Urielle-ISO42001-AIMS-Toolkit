@@ -47,7 +47,7 @@ Three rules explain how the toolkit combines evidence for a question.
 | Rule | What it means | Example from the question bank and evidence map |
 | --- | --- | --- |
 | `ALL_OF` | Every required evidence link needs its own acceptance. | For leadership resource allocation (`Q-C05-5.1-004`), the rule requires both the allocation record and corroborating leadership minutes. |
-| `ANY_OF` | One accepted alternative can be sufficient. | For integration into ordinary business processes (`Q-C05-5.1-003`), an accepted release-review record such as S5-02 can show how an AIMS check operates in practice. The map includes other alternatives. |
+| `ANY_OF` | One accepted alternative can be sufficient. | For integration into ordinary business processes (`Q-C05-5.1-003`), the accepted S5-05 leadership minutes record that release intake now requires an AIMS check. This is one of the alternatives in the map. |
 | `CONDITIONAL` | An explicit applicability decision determines whether the evidence requirement is in scope. If it applies, the evidence still needs acceptance for the question. | For external policy availability (`Q-C05-5.2-006`), COMPLETE records that a fictional external policy request channel makes the question applicable. Its accepted S5-09 record shows the policy was retrievable. INCOMPLETE leaves applicability undecided, so the question stays unresolved. |
 
 The software also combines the individual outcomes for each subclause.
@@ -228,7 +228,15 @@ templates for S5-02 through S5-05.
 | S5-04 | Resource-approval record | Third-party model risk assessment |
 | S5-05 | Leadership-communication record | Internal-audit review record with management-review material |
 
-For a real submission, identify the actual record, read its contents, and
-use the configured evidence link for the specific claim. The synthetic
-examples use their own declared files. The discrepancy in the source
-inventory remains recorded.
+The synthetic packs use S5-02 for a release review, S5-03 for a service
+risk decision, and S5-04 for a change record. The repository templates
+for those identifiers are an AI risk register, an impact assessment
+(DPIA), and a third-party model risk assessment, respectively. Both
+scenarios accept the S5-05 leadership minutes for the two questions that
+use these records, so their `ANY_OF` outcomes can be supported by S5-05
+alone. The scenario record-type mismatch remains a limitation for
+correction in a later release.
+
+A real submission should use the record type named by the identifier.
+Review its contents and use the configured evidence link for the specific
+claim. The discrepancy in the source inventory remains recorded.
