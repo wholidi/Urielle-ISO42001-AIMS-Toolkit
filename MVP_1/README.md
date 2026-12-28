@@ -39,6 +39,8 @@ under the approved design, including
 
 ## Clause 05 — Leadership governed assessment
 
+Start with the [Clause 05 understanding guide](docs/understanding/toolkit_release_0_2_clause05_understanding.md).
+
 ISO/IEC 42001:2023 defines requirements for an Artificial Intelligence
 Management System (AIMS). Clause 05 addresses leadership and accountability:
 

@@ -61,6 +61,7 @@ System (AIMS). Clause 5 addresses leadership and organizational accountability.
 - [Leadership register](05_Leadership/5_Leadership_Clause_Register.xlsx)
 - [Section 5 evidence templates](Evidence_Repository/Section_5/)
 - [Executable Clause 05 workflow and implementation guide](MVP_1/README.md#clause-05--leadership-governed-assessment)
+- [Clause 05 understanding guide](MVP_1/docs/understanding/toolkit_release_0_2_clause05_understanding.md)
 
 The governed Clause 05 workflow covers 21 atomic questions, 46 evidence
 mappings and 15 source artifacts. The owner accepted Phases 05 and 06.
