@@ -63,8 +63,8 @@ System (AIMS). Clause 5 addresses leadership and organizational accountability.
 - [Executable Clause 05 workflow and implementation guide](MVP_1/README.md#clause-05--leadership-governed-assessment)
 
 The governed Clause 05 workflow covers 21 atomic questions, 46 evidence
-mappings and 15 source artifacts. Phase 05 is owner-accepted and closed;
-Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+mappings and 15 source artifacts. The owner accepted Phases 05 and 06.
+Phase 07 and overall Toolkit Release 0.2 approval remain outstanding.
 
 ---
 
@@ -147,7 +147,7 @@ MVP_1/
 
 Alongside the template-based AIMS framework above, `MVP_1/` is a separate, executable pilot showing how a governed agentic assessment workflow can be layered on top of the frozen deterministic ISO/IEC 42001 Clause 04 implementation without replacing its scoring authority.
 
-### Toolkit Release 0.2 — Clause 05 phases 01–05
+### Toolkit Release 0.2 — Clause 05 phases 01–06
 
 | Phase | Delivered capability |
 |---|---|
@@ -156,6 +156,7 @@ Alongside the template-based AIMS framework above, `MVP_1/` is a separate, execu
 | 03 — Shared governed kernel | Verify linked records and evidence lifecycle; derive deterministic outcomes and findings. |
 | 04 — Deterministic Clause 05 assessment | Evaluate 21 questions across 5.1–5.3 with explicit evidence rules and aggregation. |
 | 05 — Governed assessment workflow | Orchestrate independently authorized decisions, evidence integrity, traceability, 14 finalization gates and verified publication. |
+| 06 — Portfolio scenarios and validation | Replay two Clause 05 scenarios using synthetic records from one common source and verify their reproducible results. |
 
 Phase 05 was merged through [PR #25](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit/pull/25)
 on 23 December 2026 and accepted and closed by the owner on 27 December 2026.
@@ -166,11 +167,16 @@ on Python 3.11, 3.12 and 3.13.
 The workflow is a controlled demonstration. Production trust deployment,
 durable cross-process authorization consumption and cross-platform publication
 are not established. A FINAL report indicates governed assessment completion,
-not conformity or certification. Phases 06 and 07 and overall Toolkit Release
-0.2 approval remain outstanding; Python package version remains `0.4.0`.
+not conformity or certification. Python package version remains `0.4.0`.
 
 See the [Phase 05 closure record](MVP_1/docs/implementation/toolkit_release_0_2_phase_5_closure.md)
 and [MVP_1 README](MVP_1/README.md) for implementation details.
+
+### 2026-12-28 Phase 06 acceptance
+
+The owner accepted Phase 06 on 2026-12-28. Independent review: none recorded.
+Phase 07 and overall Toolkit Release 0.2 approval remain outstanding.
+See the [Phase 06 validation record](MVP_1/docs/implementation/toolkit_release_0_2_phase_6_validation.md).
 
 ### Historical Toolkit Release 0.2 checkpoint (8 December 2026)
 
@@ -289,9 +295,10 @@ Clean-clone installation, test, and acceptance-demo commands are documented in
 - [x] Acceptance evidence generation
 - [x] Clause 05 deterministic assessment (Toolkit Release 0.2 Phase 04)
 - [x] Governed Clause 05 workflow (Toolkit Release 0.2 Phase 05)
+- [x] Clause 05 portfolio scenarios and validation (Toolkit Release 0.2 Phase 06)
 
 Next:
-- Complete Phases 06 and 07 and seek overall Release 0.2 approval.
+- Complete Phase 07 and seek overall Release 0.2 approval.
 
 ### Version 0.1
 - Clause 4 Context Toolkit

@@ -106,6 +106,25 @@ document held outside the repository.
 The common rules separately require the generic JSON-pack provider. It was
 merged in PR #26 at `7c42d1a` and is outside the W1C gate.
 
+## 2026-12-28 owner acceptance
+
+Phase 06 accepted by the owner on 2026-12-28.
+Phase 06 independent review: none recorded.
+
+PR #29 was merged as `672c316`. As shown by the owner, all six GitHub Actions
+checks passed across push and pull request runs on Python 3.11, 3.12, and
+3.13. The commit hashes from before the squash merge are on branch
+`feature/toolkit-0.2-phase-06-scenarios`.
+
+Changes since the S4 M0 record:
+
+- "all existing and new tests and CI green": met for PR #29.
+- G0 approved by the owner on 2026-12-28. The master plan placed G0 before
+  W1. This approval was given after the W1 work (Phases 05 and 06) was done.
+  Independent check of the F01-F04 closure: none made. The owner confirmed
+  on 2026-12-28 that the only person named for it helped build or owns the
+  toolkit. Independent finding closure stays OPEN.
+
 ## Scope and limitations
 
 - The request and authority records are synthetic, come from one common

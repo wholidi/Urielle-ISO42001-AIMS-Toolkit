@@ -1,11 +1,11 @@
 # Changelog
 
-## Phase 06 candidate
+## 2026-12-28 Phase 06 acceptance
 
 - Added two synthetic Clause 05 portfolio scenarios, a governed runner,
   reproducible summaries, and validation fixtures.
-- Owner acceptance of Phase 06 is pending. Phase 07 and overall Toolkit Release
-  0.2 approval remain outstanding.
+- The owner accepted Phase 06 on 2026-12-28. Independent review: none recorded.
+- Phase 07 and overall Toolkit Release 0.2 approval remain outstanding.
 
 ## 2026-12-27 Phase 05 acceptance
 

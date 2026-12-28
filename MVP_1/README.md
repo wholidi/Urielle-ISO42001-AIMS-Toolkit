@@ -54,7 +54,7 @@ The deterministic Clause 05 provider contains 21 mandatory questions,
 and [Section 5 evidence templates](../Evidence_Repository/Section_5/) provide
 manual toolkit material.
 
-### Toolkit Release 0.2: phases 01–05
+### Toolkit Release 0.2: phases 01–06
 
 | Phase | Function | Implementation record |
 |---|---|---|
@@ -63,6 +63,7 @@ manual toolkit material.
 | 03 — Shared governed kernel | Validate evidence integrity/lifecycle and linked acceptance; derive deterministic requirements, findings and report states. | [Shared kernel](docs/implementation/toolkit_release_0_2_phase_3_shared_kernel.md) |
 | 04 — Deterministic assessment layer | Apply explicit ALL_OF, ANY_OF and conditional evidence rules and aggregate Clause 05 requirements. | [Deterministic layer](docs/implementation/toolkit_release_0_2_phase_4_clause05_deterministic.md) |
 | 05 — Governed assessment workflow | Orchestrate independent authorization, applicability, evidence review, acceptance, finding disposition and controlled publication. | [Phase 05 closure](docs/implementation/toolkit_release_0_2_phase_5_closure.md) |
+| 06 — Portfolio scenarios and validation | Replay two Clause 05 scenarios using synthetic records from one common source and verify their reproducible results. | [Phase 06 validation](docs/implementation/toolkit_release_0_2_phase_6_validation.md) |
 
 ### Governed workflow (high level)
 
@@ -111,7 +112,12 @@ deployment, durable cross-process authorization consumption and cross-platform
 publication are not established. A FINAL report means workflow completion
 (WORKFLOW_STATE_ONLY), not conformity, certification or independent audit assurance.
 
-Phases 06 and 07 and overall Toolkit Release 0.2 approval remain outstanding.
+### 2026-12-28 Phase 06 acceptance
+
+The owner accepted Phase 06 on 2026-12-28. Independent review: none recorded.
+Phase 07 and overall Toolkit Release 0.2 approval remain outstanding.
+See the [Phase 06 validation record](docs/implementation/toolkit_release_0_2_phase_6_validation.md).
+
 Python package version remains `0.4.0`; the roadmap release label and package
 version are separate. See the [Phase 05 approved design](docs/implementation/toolkit_release_0_2_phase_5_approved_design.md)
 and [closure record](docs/implementation/toolkit_release_0_2_phase_5_closure.md).
@@ -170,8 +176,13 @@ Run the governed Clause 04 acceptance demonstration:
 python -m scripts.run_agentic_clause04_demo
 ```
 
-The demonstration writes its report, execution-event log, and acceptance
-summary to `MVP_1/reports/evidence/agentic_clause04/`.
+A fresh run produces DRAFT with four pending findings. The tracked FINAL report
+is historical and dates to 2026-08-26. Evidence integrity was added on
+2026-09-09 in `5fe8aa0`. The demo supplies no evidence manifest or reviews, so
+its references cannot establish accepted evidence. Running the demo rewrites
+the tracked execution-event log and acceptance summary and creates a DRAFT
+report under `MVP_1/reports/evidence/agentic_clause04/`. Use a scratch copy
+to preserve those tracked files in your checkout.
 
 ## Portfolio scenarios
 
