@@ -31,6 +31,17 @@ RESERVED = {
     "clause10": ((4, 8, 12),),
 }
 
+# Only the owner approves entries in this table.
+SHARED = {
+    "clause06": {
+        "S5-02": "clause05",
+        "S5-05": "clause05",
+        "S5-10": "clause05",
+        "S5-11": "clause05",
+        "S5-15": "clause05",
+    },
+}
+
 
 def _read_json(path):
     try:
@@ -129,19 +140,30 @@ def _check_packs(assessment_root, evidence_root):
         if match and path.is_file() and path.resolve().is_relative_to(evidence_root.resolve()):
             artifacts.add(match[1])
 
+    blocks = {
+        key: {f"S{section}-{index:02}" for section, first, last in ranges
+              for index in range(first, last + 1)}
+        for key, ranges in RESERVED.items()
+    }
     owners = {}
     registrations = []
     for key, directory in packs.items():
         rules, catalog, mapped = _read_pack(key, directory)
-        for evidence_id in sorted(catalog):
+        shared = SHARED.get(key, {})
+        for evidence_id, owner in shared.items():
+            assert owner != key and evidence_id in blocks.get(owner, ()), (
+                f"{key}: shared evidence ID {evidence_id} must be in the reserved block "
+                f"of a different pack, but names {owner}"
+            )
+        owned_catalog = catalog - shared.keys()
+        for evidence_id in sorted(owned_catalog):
             assert evidence_id not in owners, (
                 f"{evidence_id}: appears in both {owners.get(evidence_id)} and {key}"
             )
             owners[evidence_id] = key
-        assert key in RESERVED, f"{key}: no reserved evidence block in 00_Common_Rules.md section 7"
-        block = {f"S{section}-{index:02}" for section, first, last in RESERVED[key]
-                 for index in range(first, last + 1)}
-        assert catalog <= block, f"{key}: IDs outside its reserved block: {sorted(catalog - block)}"
+        assert key in blocks, f"{key}: no reserved evidence block in 00_Common_Rules.md section 7"
+        block = blocks[key]
+        assert owned_catalog <= block, f"{key}: IDs outside its reserved block: {sorted(owned_catalog - block)}"
         assert mapped <= artifacts, f"{key}: mapped IDs with no evidence file: {sorted(mapped - artifacts)}"
         unused = (catalog | (artifacts & block)) - mapped
         assert not unused, f"{key}: evidence IDs with no mapping: {sorted(unused)}"
@@ -218,4 +240,29 @@ def test_pack_inventory_rejects_invalid_content(synthetic_inventory, change, mes
         new_id = "S5-28" if change == "outside_block" else "S5-01"
         path.write_text(path.read_text(encoding="utf-8").replace("S5-16", new_id), encoding="utf-8")
     with pytest.raises(AssertionError, match=message):
+        _check_packs(assessment, evidence)
+
+
+@pytest.mark.parametrize("evidence_id", ["S5-02", "S5-03"])
+def test_pack_reuse_requires_owner_approval(synthetic_inventory, evidence_id):
+    assessment, pack, evidence = synthetic_inventory
+    path = pack / "evidence_map.json"
+    evidence_map = json.loads(path.read_text(encoding="utf-8"))
+    evidence_map["artifact_catalog"].append(evidence_id)
+    evidence_map["mappings"].append(dict(
+        evidence_map["mappings"][0], mapping_id="C06MAP-6.1.2-001-B", evidence_id=evidence_id,
+    ))
+    path.write_text(json.dumps(evidence_map), encoding="utf-8")
+
+    if evidence_id == "S5-02":
+        assert _check_packs(assessment, evidence) == ("clause05", "clause06")
+    else:
+        with pytest.raises(AssertionError, match="appears in both clause05 and clause06"):
+            _check_packs(assessment, evidence)
+
+
+def test_shared_evidence_id_must_be_in_owner_block(synthetic_inventory, monkeypatch):
+    assessment, _, evidence = synthetic_inventory
+    monkeypatch.setitem(SHARED, "clause06", {**SHARED["clause06"], "S5-16": "clause05"})
+    with pytest.raises(AssertionError, match="clause06: shared evidence ID S5-16 .* clause05"):
         _check_packs(assessment, evidence)
