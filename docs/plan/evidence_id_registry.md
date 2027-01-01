@@ -16,15 +16,15 @@ File status describes the repository entry. Completed evidence requires explicit
 | S5-03 | [S5-03_Impact_Assessment_DPIA_Template.docx](../../Evidence_Repository/Section_5/S5-03_Impact_Assessment_DPIA_Template.docx) | 05 | Contains reference content |
 | S5-04 | [S5-04_Third_Party_Model_Risk_Assessment_Template.docx](../../Evidence_Repository/Section_5/S5-04_Third_Party_Model_Risk_Assessment_Template.docx) | 05 | Contains reference content |
 | S5-05 | [S5-05_Internal_Audit_Review_Record_Template.docx](../../Evidence_Repository/Section_5/S5-05_Internal_Audit_Review_Record_Template.docx) | 05 | Contains reference content |
-| S5-06 | [S5-06_AI_Policy_Approval_Record_Template.docx](../../Evidence_Repository/Section_5/S5-06_AI_Policy_Approval_Record_Template.docx) | 05 | Existing file |
-| S5-07 | [S5-07_AI_Policy_Communication_Record_Template.docx](../../Evidence_Repository/Section_5/S5-07_AI_Policy_Communication_Record_Template.docx) | 05 | Existing file |
-| S5-08 | [S5-08_AI_Policy_Training_Acknowledgement_Record_Template.xlsx](../../Evidence_Repository/Section_5/S5-08_AI_Policy_Training_Acknowledgement_Record_Template.xlsx) | 05 | Existing file |
-| S5-09 | [S5-09_External_AI_Policy_Publication_Record_Template.docx](../../Evidence_Repository/Section_5/S5-09_External_AI_Policy_Publication_Record_Template.docx) | 05 | Existing file |
-| S5-10 | [S5-10_AIMS_RACI_Matrix_Template.xlsx](../../Evidence_Repository/Section_5/S5-10_AIMS_RACI_Matrix_Template.xlsx) | 05 | Existing file |
-| S5-11 | [S5-11_AIMS_Role_and_Accountability_Register_Template.xlsx](../../Evidence_Repository/Section_5/S5-11_AIMS_Role_and_Accountability_Register_Template.xlsx) | 05 | Existing file |
-| S5-12 | [S5-12_AIMS_Appointment_Letter_Template.docx](../../Evidence_Repository/Section_5/S5-12_AIMS_Appointment_Letter_Template.docx) | 05 | Existing file |
-| S5-13 | [S5-13_AIMS_Organisation_Chart_Template.pptx](../../Evidence_Repository/Section_5/S5-13_AIMS_Organisation_Chart_Template.pptx) | 05 | Existing file |
-| S5-14 | [S5-14_AIMS_Reporting_and_Delegation_Record_Template.docx](../../Evidence_Repository/Section_5/S5-14_AIMS_Reporting_and_Delegation_Record_Template.docx) | 05 | Existing file |
+| S5-06 | [S5-06_AI_Policy_Approval_Record_Template.docx](../../Evidence_Repository/Section_5/S5-06_AI_Policy_Approval_Record_Template.docx) | 05 | Contains reference content |
+| S5-07 | [S5-07_AI_Policy_Communication_Record_Template.docx](../../Evidence_Repository/Section_5/S5-07_AI_Policy_Communication_Record_Template.docx) | 05 | Contains reference content |
+| S5-08 | [S5-08_AI_Policy_Training_Acknowledgement_Record_Template.xlsx](../../Evidence_Repository/Section_5/S5-08_AI_Policy_Training_Acknowledgement_Record_Template.xlsx) | 05 | Contains reference content |
+| S5-09 | [S5-09_External_AI_Policy_Publication_Record_Template.docx](../../Evidence_Repository/Section_5/S5-09_External_AI_Policy_Publication_Record_Template.docx) | 05 | Contains reference content |
+| S5-10 | [S5-10_AIMS_RACI_Matrix_Template.xlsx](../../Evidence_Repository/Section_5/S5-10_AIMS_RACI_Matrix_Template.xlsx) | 05 | Contains reference content |
+| S5-11 | [S5-11_AIMS_Role_and_Accountability_Register_Template.xlsx](../../Evidence_Repository/Section_5/S5-11_AIMS_Role_and_Accountability_Register_Template.xlsx) | 05 | Contains reference content |
+| S5-12 | [S5-12_AIMS_Appointment_Letter_Template.docx](../../Evidence_Repository/Section_5/S5-12_AIMS_Appointment_Letter_Template.docx) | 05 | Contains reference content |
+| S5-13 | [S5-13_AIMS_Organisation_Chart_Template.pptx](../../Evidence_Repository/Section_5/S5-13_AIMS_Organisation_Chart_Template.pptx) | 05 | Contains reference content |
+| S5-14 | [S5-14_AIMS_Reporting_and_Delegation_Record_Template.docx](../../Evidence_Repository/Section_5/S5-14_AIMS_Reporting_and_Delegation_Record_Template.docx) | 05 | Contains reference content |
 | S5-15 | [S5-15_AIMS_Resource_Allocation_Decision_Record_Template.docx](../../Evidence_Repository/Section_5/S5-15_AIMS_Resource_Allocation_Decision_Record_Template.docx) | 05 | Blank template |
 | S5-16 | [S5-16_AIMS_Risk_and_Opportunity_Procedure_Template.docx](../../Evidence_Repository/Section_5/S5-16_AIMS_Risk_and_Opportunity_Procedure_Template.docx) | 06 | Blank template |
 | S5-17 | [S5-17_AIMS_Risk_and_Opportunity_Action_Plan_Record_Template.docx](../../Evidence_Repository/Section_5/S5-17_AIMS_Risk_and_Opportunity_Action_Plan_Record_Template.docx) | 06 | Blank template |
