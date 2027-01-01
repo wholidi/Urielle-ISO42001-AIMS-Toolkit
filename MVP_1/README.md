@@ -133,6 +133,14 @@ by the owner on 2026-12-28. Approval takes effect on merge with GitHub Actions
 green on Python 3.11, 3.12 and 3.13.
 See the [Release 0.2 closure record](docs/implementation/toolkit_release_0_2_closure.md).
 
+## Clause 06 — Planning pack
+
+The Clause 06 JSON pack in `agentic_assessment/packs/clause06/` provides 58
+questions and 81 evidence mappings. The pack is unpinned and has no governed
+run or scenario yet. The [planning register](../06_Planning/6_Planning_Clause_Register.xlsx)
+and [Section 5 evidence templates](../Evidence_Repository/Section_5/) provide
+manual toolkit material. See the [statement-to-question traceability table](../requirements/clause06_traceability.md).
+
 ## Requirements
 
 - Python 3.11 or newer

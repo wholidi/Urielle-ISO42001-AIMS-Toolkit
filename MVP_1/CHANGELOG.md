@@ -1,5 +1,11 @@
 # Changelog
 
+## Clause 06 Planning pack
+
+- Added the Clause 06 planning register and deterministic pack tests for human
+  acceptance, assessment scope, evidence combinations, and traceability.
+- The Clause 06 pack is unpinned and has no governed run or scenario yet.
+
 ## 2026-12-28 Phase 07 acceptance and release decision
 
 - The owner accepted Phase 07 on 2026-12-28. Independent review: none recorded.

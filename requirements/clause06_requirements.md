@@ -8,6 +8,8 @@ Requirement statements for the Clause 06 (Planning) pack, in plain English. They
 - The owner marked "Agree" on all 62 draft rows on 2026-12-30. The sheet asked the owner to compare each row with their copy of ISO/IEC 42001.
 - Independent review: none recorded.
 
+The owner has not yet compared the statements with the standard. This is to be done before merge.
+
 54 statements were kept. 8 topics were dropped because the owner agreed that they are not separate requirements in Clause 6.
 
 ## 6.1.1 Risks and opportunities
