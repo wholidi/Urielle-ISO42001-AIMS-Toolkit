@@ -1,0 +1,12 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS role and accountability register | SYN-AI-01 | v1 | 2030-01-06
+
+Person | Role | Function and level | Assigned authority or responsibility
+SYN-PERSON-01 | SYN-ROLE-EXEC | AIMS management, management level | Approve SYN-AI-01 treatment plans, accept Low remaining risk for SYN-RISK-01 and SYN-RISK-02, and own SYN-OBJ-02
+SYN-PERSON-02 | SYN-ROLE-OPS | Support operations, operational level | Own SYN-OBJ-01 and run queue changes and training
+SYN-PERSON-03 | SYN-ROLE-RISK | AIMS risk, advisory level | Maintain risk and impact records and run language-stratified sampling
+SYN-PERSON-04 | SYN-ROLE-REVIEW | AIMS review, advisory level | Review objective progress and repeat sample scoring
+
+Support operations and AIMS management carry service objectives. AIMS risk
+and AIMS review provide advisory and review support to those functions.

@@ -1,0 +1,21 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI risk treatment plan and remaining-risk record | SYN-TP-01 | SYN-AI-01
+Input: SYN-RA-01 results recorded in S5-02.
+
+SYN-RISK-01: Critical calls for mitigation before queue release.
+Control SYN-CTL-01. Add an urgent-ticket override reminder in SYN-PROC-QUEUE.
+Owner SYN-ROLE-OPS. Resources: queue staging access and agent time.
+Due 2030-01-10. Reminder installed 2030-01-09, retested 2030-01-10, complete.
+Remaining Low risk: an agent can recover a misroute before service is affected.
+SYN-PERSON-01 (SYN-ROLE-EXEC) accepted it on 2030-01-10, SYN-RES-01.
+
+SYN-RISK-02: High calls for expanding language-stratified sampling.
+Control SYN-CTL-02. Add language queue cases in SYN-PROC-SAMPLE.
+Owner SYN-ROLE-RISK. Resources: language case set and analyst time.
+Due 2030-01-10. Expanded sample run and retested 2030-01-10, complete.
+Remaining Low risk: agents can reroute an isolated language variant promptly.
+SYN-PERSON-01 (SYN-ROLE-EXEC) accepted it on 2030-01-10, SYN-RES-02.
+
+Plan approval granted without open conditions by SYN-PERSON-01
+(SYN-ROLE-EXEC) on 2030-01-08, reference SYN-APR-22.

@@ -1,0 +1,11 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS change record | SYN-CNG-01 | SYN-AI-01
+Change: add the urgent-ticket override reminder to the queue release
+checklist (SYN-PROC-QUEUE) to address SYN-RISK-01 with SYN-CTL-01.
+Plan recorded 2030-01-08. Owner SYN-ROLE-OPS. Resources: staging access and
+agent time. Prepare on staging, verify the console override still works,
+and remove the reminder if it obscures the override. Planned change 2030-01-09.
+Synthetic approval granted by SYN-PERSON-01 on 2030-01-08, SYN-APR-27.
+Implemented 2030-01-09. Retested on 2030-01-10 with a staged urgent ticket.
+The agent rerouted the ticket promptly and retained console override access.

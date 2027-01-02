@@ -1,0 +1,9 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+SYN-AI-01 AIMS RACI matrix | v1 | 2030-01-06
+Activities below are assigned for the current engagement.
+
+Activity | Responsible | Accountable | Consulted | Informed
+SYN-PROC-QUEUE, install urgent-ticket override reminder | SYN-ROLE-OPS | SYN-ROLE-EXEC | SYN-ROLE-RISK | SYN-ROLE-REVIEW
+SYN-PROC-SAMPLE, expand language-stratified queue sampling | SYN-ROLE-RISK | SYN-ROLE-EXEC | SYN-ROLE-OPS | SYN-ROLE-REVIEW
+SYN-PROC-TRAIN, give agents a reroute rehearsal | SYN-ROLE-OPS | SYN-ROLE-EXEC | SYN-ROLE-REVIEW | SYN-ROLE-RISK

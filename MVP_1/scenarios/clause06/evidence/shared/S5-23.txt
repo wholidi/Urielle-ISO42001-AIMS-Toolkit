@@ -1,0 +1,12 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI system impact assessment procedure | SYN-PROC-IMPACT | v1
+Synthetic approval: SYN-PERSON-01, SYN-ROLE-EXEC, 2030-01-06, SYN-APR-23.
+
+For one AI system at a time, describe intended use and technical and social
+settings. Walk through ordinary queue cases and foreseeable misuse.
+Record consequences to individuals, groups and society, including why a
+separate effect was ruled out. Record severity and proposed mitigations,
+link significant findings to the risk assessment, and obtain approval of
+the dated record. The scope owner decides whether to share results with
+interested parties and records the summary, recipients and date when shared.

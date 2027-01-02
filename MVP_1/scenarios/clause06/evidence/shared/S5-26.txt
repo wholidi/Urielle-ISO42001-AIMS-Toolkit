@@ -1,0 +1,10 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS change planning procedure | SYN-PROC-CHANGE | v1
+Synthetic approval: SYN-PERSON-01, SYN-ROLE-EXEC, 2030-01-06, SYN-APR-26.
+
+For each AIMS change, specify what changes, why, the affected processes,
+risks, resources, owner, planned date, pre-change checks, and rollback.
+Obtain a recorded management approval before implementation. Record the
+actual date and verification so the approval and implementation can be
+checked in sequence.

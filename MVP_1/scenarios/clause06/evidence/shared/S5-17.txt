@@ -1,0 +1,31 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS risk and opportunity action record | SYN-AI-01 | 2030-01-06 to 2030-01-12
+Field of use considered: customer support queue triage.
+Intended use considered: propose a queue for each incoming customer support
+ticket while leaving agents able to reroute tickets. SYN-AI-01 is the sole system.
+
+Current context issues (4.1), all used:
+SYN-ISS-01 peak queue backlogs led to the urgent-ticket override reminder.
+SYN-ISS-02 uneven coverage of language variants led to expanded queue sampling.
+Current interested-party requirements (4.2), all used:
+SYN-IP-01 support team needs fast urgent triage, addressed by the override reminder.
+SYN-IP-02 service users need usable language routing, addressed by expanded sampling.
+SYN-IP-03 queue agents need a usable human override, addressed by a reroute rehearsal.
+
+Planning workshop 2030-01-06: SYN-ROLE-OPS and SYN-ROLE-RISK used backlog
+walk-throughs to identify SYN-RISK-01, language queue review to identify
+SYN-RISK-02, and agent feedback to identify SYN-OPP-01 (reroute rehearsal).
+All three need action.
+
+SYN-RISK-01 | SYN-ROLE-OPS | due 2030-01-10 | SYN-PROC-QUEUE
+Add the override reminder to the queue release checklist. Installed 2030-01-09.
+Evaluate with an urgent-ticket queue replay and check for timely human override.
+
+SYN-RISK-02 | SYN-ROLE-RISK | due 2030-01-10 | SYN-PROC-SAMPLE
+Add language-stratified cases to the standing weekly sampling checklist.
+Expanded sample run 2030-01-10. Evaluate via queue assignment review across languages.
+
+SYN-OPP-01 | SYN-ROLE-OPS | due 2030-01-12 | SYN-PROC-TRAIN
+Add a reroute exercise to the agent induction checklist. Ran rehearsal 2030-01-11.
+Evaluate by observing agents in both language queues reroute a staged ticket.

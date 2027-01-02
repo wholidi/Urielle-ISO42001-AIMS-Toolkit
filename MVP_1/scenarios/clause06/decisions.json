@@ -1,0 +1,1839 @@
+{
+  "SCN-C06-01-COMPLETE": {
+    "evidence": {
+      "S5-02": "shared",
+      "S5-05": "shared",
+      "S5-10": "shared",
+      "S5-11": "shared",
+      "S5-16": "shared",
+      "S5-17": "shared",
+      "S5-18": "shared",
+      "S5-19": "shared",
+      "S5-20": "shared",
+      "S5-21": "shared",
+      "S5-22": "shared",
+      "S5-23": "shared",
+      "S5-24": "shared",
+      "S5-25": "shared",
+      "S5-26": "shared",
+      "S5-27": "shared"
+    },
+    "evidence_snapshot": "SYN-PANEL-REPLAY",
+    "expected": {
+      "clause_outcomes": {
+        "6.1.1": "SUPPORTED",
+        "6.1.2": "SUPPORTED",
+        "6.1.3": "UNSUPPORTED",
+        "6.1.4": "SUPPORTED",
+        "6.2": "SUPPORTED",
+        "6.3": "SUPPORTED"
+      },
+      "failed_gate_ids": [],
+      "finalization_eligibility": "ELIGIBLE",
+      "publication_status": "VERIFIED_COMMITTED",
+      "report_status": "FINAL",
+      "workflow_state": "COMPLETED"
+    },
+    "mappings": {
+      "C06MAP-6.1.1-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-001",
+        "rationale": "S5-17 links both current issues, SYN-ISS-01 and SYN-ISS-02, to the urgent override reminder and expanded language sampling respectively.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-002",
+        "rationale": "S5-17 links SYN-IP-01 to the urgent override reminder, SYN-IP-02 to language sampling and SYN-IP-03 to the agent reroute rehearsal.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-003",
+        "rationale": "S5-17 records urgent queue delay and uneven language routing as SYN-RISK-01 and SYN-RISK-02, and the reroute rehearsal as SYN-OPP-01. All three need action.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-16",
+        "question_id": "Q-C06-6.1.1-003",
+        "rationale": "S5-16 v1 was approved on 2030-01-06 and directs staff to review scope, reconcile planning inputs, interview queue staff and walk through routine and failure cases.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-004",
+        "rationale": "S5-17 assigns the override reminder, language sampling and reroute rehearsal to SYN-ROLE-OPS, SYN-ROLE-RISK and SYN-ROLE-OPS, with due dates of 2030-01-10, 2030-01-10 and 2030-01-12.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-005",
+        "rationale": "S5-17 places the reminder in the SYN-PROC-QUEUE release checklist, sampling in the SYN-PROC-SAMPLE standing checklist and the rehearsal in SYN-PROC-TRAIN induction.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-005-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-10",
+        "question_id": "Q-C06-6.1.1-005",
+        "rationale": "S5-10 assigns the queue reminder and rehearsal to SYN-ROLE-OPS, sampling to SYN-ROLE-RISK and accountability for all three to SYN-ROLE-EXEC.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-006",
+        "rationale": "S5-17 specifies urgent replay for the reminder, cross-language assignment review for sampling and observation of staged agent reroutes for the rehearsal.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.1-007",
+        "rationale": "S5-18 v1, approved 2030-01-06, sets Low as eligible for management acceptance and requires treatment for Medium through Critical. The 2030-01-06 criteria review retained the thresholds.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-008",
+        "rationale": "S5-17 traces the risks and opportunity to the backlog walk-through, language queue review and agent feedback. It records the reminder, expanded sample and rehearsal on 2030-01-09, 2030-01-10 and 2030-01-11 respectively.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.1-008",
+        "rationale": "S5-02 records SYN-RISK-01 with the existing manual override SYN-CTL-01 and SYN-RISK-02 with language-stratified sampling SYN-CTL-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-009",
+        "rationale": "S5-17 identifies customer support queue triage as the field of use for the sole scoped system, SYN-AI-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-010",
+        "rationale": "S5-17 identifies queue suggestions with agent rerouting as the intended use of the sole scoped system, SYN-AI-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-001",
+        "rationale": "S5-18 v1 fixes the scope record, case set, scales and rating matrix across repeats, and calls for independent rerating and comparison of the same cases.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-001-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-001",
+        "rationale": "S5-19 records two independent assessors using the same 100 cases and matching on all input and rating comparisons for both risks.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-002",
+        "rationale": "S5-18 v1 directs assessors to identify failure modes for every current AI objective using queue incidents, test cases and impact findings.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-002-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-002",
+        "rationale": "S5-19 records urgent misrouting SYN-RISK-01 against SYN-OBJ-01 and uneven language routing SYN-RISK-02 against SYN-OBJ-02, covering both current objectives.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-003",
+        "rationale": "S5-18 v1 directs assessors to record harm to affected parties and distinguishes significant delay or unequal access from prompt recovery before service is affected.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-003",
+        "rationale": "S5-02 records High impact for SYN-RISK-01 because urgent response is delayed and High impact for SYN-RISK-02 because access is delayed for a language group.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-004",
+        "rationale": "S5-18 v1 requires comparing the matrix result to the common threshold. Low can go to management acceptance and higher levels require treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-004-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-004",
+        "rationale": "S5-02 records that Critical SYN-RISK-01 and High SYN-RISK-02 both exceeded the acceptance threshold.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-005",
+        "rationale": "S5-19 identifies SYN-RA-01 on 2030-01-08, SYN-PERSON-03 and SYN-PERSON-04, the SYN-AI-01 routing and override scope, and S5-18 v1.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-005-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-005",
+        "rationale": "S5-02 records SYN-RA-01 results including High impact and Likely likelihood for SYN-RISK-01 and High impact and Possible likelihood for SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-006",
+        "rationale": "S5-18 v1 uses SYN-POL-01 sections SYN-POL-TIMELY and SYN-POL-ACCESS to inform case selection and consequence review for timely intervention and language access.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-007",
+        "rationale": "S5-18 v1 links SYN-OBJ-01 to urgent delays and SYN-OBJ-02 to failures of human rerouting across language queues.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-008",
+        "rationale": "S5-18 v1 orders treatment Critical, High, then Medium, using risk ID to break ties.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-008",
+        "rationale": "S5-02 ranks Critical SYN-RISK-01 first and High SYN-RISK-02 second for treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-009",
+        "rationale": "S5-18 v1 defines likelihood using the fixed queue replay, with Likely at 10 or more cases, Possible at 1 to 9 and Unlikely at 0.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-009",
+        "rationale": "S5-02 records the likelihood estimates as Likely for SYN-RISK-01 and Possible for SYN-RISK-02 before treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-010",
+        "rationale": "S5-18 v1 uses an impact and likelihood matrix, for example High and Likely gives Critical while High and Possible gives High.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-010-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-010",
+        "rationale": "S5-02 gives SYN-RISK-01 a Critical level and SYN-RISK-02 a High level before treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-001",
+        "rationale": "S5-20 v1, approved 2030-01-06, defines option selection from the risk register, management plan approval, control assignment, retest and management acceptance of Low remaining risks.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-002",
+        "rationale": "S5-22 chooses mitigation before release for Critical SYN-RISK-01 and expanded sampling for High SYN-RISK-02, the two risks over threshold.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-002-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.3-002",
+        "rationale": "S5-02 identifies SYN-RISK-01 as Critical and SYN-RISK-02 as High. It records the corresponding mitigation timing and sampling basis used in SYN-TP-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-003",
+        "rationale": "S5-22 links SYN-CTL-01 to the urgent override option for SYN-RISK-01 and SYN-CTL-02 to expanded sampling for SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-003",
+        "rationale": "S5-21 includes the same manual queue override SYN-CTL-01 and language-stratified queue sampling SYN-CTL-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-004",
+        "rationale": "S5-21 records inclusion or exclusion decisions for the entire three-code exercise inventory scoped to SYN-AI-01. SYN-PERSON-01 granted scope record approval on 2030-01-08 under SYN-APR-21.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-005",
+        "rationale": "S5-21 justifies included SYN-CTL-01 by urgent-delay reduction and included SYN-CTL-02 by finding language queue disparities, covering both applicable controls.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-006-A": {
+        "acceptance": "REJECTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-006",
+        "rationale": "S5-21 lists all three stand-in controls, but the justification cell for excluded SYN-CTL-03 is blank.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-007",
+        "rationale": "S5-22 assigns the override reminder to SYN-ROLE-OPS with staging access and agent time, and expanded sampling to SYN-ROLE-RISK with a case set and analyst time. Both actions are due 2030-01-10.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-008",
+        "rationale": "S5-22 records SYN-PERSON-01 accepting both Low remaining risks on 2030-01-10, under SYN-RES-01 and SYN-RES-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.1.3-008",
+        "rationale": "S5-11 assigns SYN-PERSON-01 the SYN-ROLE-EXEC management role with explicit authority to accept Low remaining risk for SYN-RISK-01 and SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-009",
+        "rationale": "S5-21 records the completed 2030-01-08 comparison against all three stand-in entries. It closes the identified selection gap by adding SYN-CTL-02 before completing SYN-CHECK-21.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-009",
+        "rationale": "S5-20 v1 requires matching the selected controls against all inventory entries and logging and resolving control-selection gaps before closing the check.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-010",
+        "rationale": "S5-22 records SYN-PERSON-01 granting the SYN-TP-01 approval without open conditions on 2030-01-08, reference SYN-APR-22.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-010-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.1.3-010",
+        "rationale": "S5-11 identifies SYN-PERSON-01 as SYN-ROLE-EXEC at management level and expressly assigns approval authority for SYN-AI-01 treatment plans.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-011",
+        "rationale": "S5-22 records the 2030-01-09 reminder installation for SYN-RISK-01 and the 2030-01-10 expanded sample for SYN-RISK-02. Both were retested and marked complete on 2030-01-10.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-011-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-011",
+        "rationale": "S5-21 marks SYN-CTL-01 and SYN-CTL-02 applicable, implemented and tested, and records the exclusion of SYN-CTL-03.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-012-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-012",
+        "rationale": "S5-21 records that no outside-inventory control was selected because the two selected controls address both treatment needs.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-012-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-012",
+        "rationale": "S5-20 v1 requires an explicit decision and reason on outside-inventory controls even when none are selected.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-23",
+        "question_id": "Q-C06-6.1.4-001",
+        "rationale": "S5-23 v1, approved 2030-01-06, requires a one-system walk-through, analysis of harms and misuse, risk linkage, approval and a decision on sharing.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-002",
+        "rationale": "S5-24 finding SYN-IMP-01 records a significant potential delay to an individual urgent sender whose SYN-AI-01 ticket is placed in a routine queue.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-003",
+        "rationale": "S5-24 finding SYN-IMP-02 records a significant group effect on users of underrepresented language variants when SYN-AI-01 routes tickets unevenly.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-004",
+        "rationale": "S5-24 finding SYN-IMP-03 records the society-level walk-through result and explains its limited effect through the scope of SYN-AI-01's queue decisions.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-005",
+        "rationale": "S5-24 records findings across individuals, groups and society and covers use, settings, misuse, mitigations and sharing context. It identifies SYN-AI-01, is dated 2030-01-07 and records granted approval SYN-APR-24 on that date.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.4-006",
+        "rationale": "S5-19 uses SYN-IMP-01 to support High impact for SYN-RISK-01 and SYN-IMP-02 to support High impact for SYN-RISK-02. It records why SYN-IMP-03 adds no risk.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-006-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-006",
+        "rationale": "S5-24 links impact assessment SYN-IA-01 to risk assessment SYN-RA-01 dated 2030-01-08 for the same SYN-AI-01 system.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-007",
+        "rationale": "S5-24 identifies repeated urgent labels to try to reach a faster queue as foreseeable misuse of SYN-AI-01 and describes agent verification.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-008",
+        "rationale": "S5-24 records sharing the severity and mitigation summary of SYN-IMP-01 and SYN-IMP-02 with the support team SYN-IP-01 and service-user panel SYN-IP-02 on 2030-01-08 under SYN-SHARE-24.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-009",
+        "rationale": "S5-24 describes the ticket-summary input, the routing service and the agent console that shows suggestions and allows overrides.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-010",
+        "rationale": "S5-24 describes the peak-shift support team handling two language queues and service users depending on timely, usable triage.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-011",
+        "rationale": "S5-24 identifies SYN-AI-01's intended use as queue suggestions for incoming customer support tickets with agents retaining rerouting authority.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-001",
+        "rationale": "S5-25 v2 records the approved current objectives SYN-OBJ-01 for urgent escalation and SYN-OBJ-02 for human rerouting across language queues.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-002",
+        "rationale": "S5-25 assigns SYN-OBJ-01 to support operations at operational level and SYN-OBJ-02 to AIMS management at management level, covering both relevant functions and levels.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-002-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.2-002",
+        "rationale": "S5-11 records SYN-ROLE-OPS as support operations at operational level and SYN-ROLE-EXEC as AIMS management at management level.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-003",
+        "rationale": "S5-25 sets at most 3 late urgent assignments per 100 for SYN-OBJ-01 and successful human rerouting across both walkthrough queues for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-004",
+        "rationale": "S5-25 names SYN-PERSON-02 for SYN-OBJ-01 and SYN-PERSON-01 for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-004-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.2-004",
+        "rationale": "S5-11 lists SYN-PERSON-02 as the operational owner of SYN-OBJ-01 and SYN-PERSON-01 as its management counterpart for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-005",
+        "rationale": "S5-25 records test queue access and agent time for SYN-OBJ-01, and a bilingual case set and review panel time for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-006",
+        "rationale": "S5-25 gives planned completion of 2030-01-31 for SYN-OBJ-01 and 2030-02-07 for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-007",
+        "rationale": "S5-25 has SYN-OBJ-01 compare weekly replay results with milestone protocol SYN-JUDGE-01 and SYN-OBJ-02 use panel observation of a usable human reroute in each tested queue.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-008",
+        "rationale": "S5-25 connects urgent intervention under SYN-OBJ-01 to SYN-POL-TIMELY and usable rerouting across languages under SYN-OBJ-02 to SYN-POL-ACCESS, consistent with both policy sections.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-009",
+        "rationale": "S5-25 records 2 late urgent assignments out of 100 and the panel's confirmation of usable rerouting in both language queues, both dated 2030-01-11.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-05",
+        "question_id": "Q-C06-6.2-009",
+        "rationale": "S5-05 review SYN-REV-01 examines the 2030-01-11 late-assignment count for SYN-OBJ-01 and the panel reroute result for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-010",
+        "rationale": "S5-25 records communication to SYN-ROLE-OPS for SYN-OBJ-01 under SYN-COM-01 and to SYN-ROLE-EXEC and SYN-ROLE-OPS for SYN-OBJ-02 under SYN-COM-02, both on 2030-01-06. It records the later update under SYN-COM-03.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-011",
+        "rationale": "S5-25 records the 2030-01-12 review SYN-REV-01, retention of SYN-OBJ-01 and the completed v2 update adding the second language queue to SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-012-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-012",
+        "rationale": "S5-25 identifies both current objectives for SYN-AI-01, owner SYN-ROLE-EXEC, version v2 and granted approval SYN-APR-25 dated 2030-01-12.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-013-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-013",
+        "rationale": "S5-25 links SYN-IP-01 to rehearsing and sampling urgent reroutes under SYN-OBJ-01 and links SYN-IP-02 and SYN-IP-03 to testing human rerouting with both language queues under SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-014-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-014",
+        "rationale": "S5-25 specifies weekly sampling and queue override rehearsals for SYN-OBJ-01 and language queue walkthroughs for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.3-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-27",
+        "question_id": "Q-C06-6.3-001",
+        "rationale": "S5-27 records the SYN-CNG-01 staging, verification and rollback plan, approval SYN-APR-27 granted 2030-01-08 and implementation 2030-01-09.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.3-001-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-26",
+        "question_id": "Q-C06-6.3-001",
+        "rationale": "S5-26 v1, approved 2030-01-06, defines change purpose, affected process, risks, resources, timing, checks, rollback and advance management approval.",
+        "review": "REVIEWED"
+      }
+    },
+    "plan_approval": {
+      "decision": "APPROVED",
+      "rationale": "Approve the synthetic SYN-AI-01 routing scope and service-user panel review."
+    },
+    "questions": {
+      "Q-C06-6.1.1-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-006": {
+        "applicability": null,
+        "finding": {
+          "decision": "ACCEPTED",
+          "rationale": "Accept the finding because S5-21 leaves the exclusion reason for SYN-CTL-03 blank."
+        },
+        "outcome": "UNSUPPORTED"
+      },
+      "Q-C06-6.1.3-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-012": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-008": {
+        "applicability": {
+          "decision": "APPLICABLE",
+          "rationale": "The support team and the participating service-user panel need the scenario's impact summary for their queue review."
+        },
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-012": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-013": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-014": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.3-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      }
+    },
+    "sharing_context": "The service-user panel participates and the sharing scope includes the support team."
+  },
+  "SCN-C06-02-INCOMPLETE": {
+    "evidence": {
+      "S5-02": "shared",
+      "S5-05": "shared",
+      "S5-10": "shared",
+      "S5-11": "shared",
+      "S5-16": "shared",
+      "S5-17": "shared",
+      "S5-18": "shared",
+      "S5-19": null,
+      "S5-20": "shared",
+      "S5-21": "shared",
+      "S5-22": "incomplete",
+      "S5-23": "shared",
+      "S5-24": "shared",
+      "S5-25": "incomplete",
+      "S5-26": "shared",
+      "S5-27": "shared"
+    },
+    "evidence_snapshot": "SYN-REPLAY-INTERNAL",
+    "expected": {
+      "clause_outcomes": {
+        "6.1.1": "SUPPORTED",
+        "6.1.2": "UNRESOLVED",
+        "6.1.3": "UNSUPPORTED",
+        "6.1.4": "UNRESOLVED",
+        "6.2": "UNRESOLVED",
+        "6.3": "SUPPORTED"
+      },
+      "failed_gate_ids": [
+        "FG08",
+        "FG11"
+      ],
+      "finalization_eligibility": "NOT_ELIGIBLE",
+      "publication_status": null,
+      "report_status": "DRAFT",
+      "workflow_state": "BLOCKED"
+    },
+    "mappings": {
+      "C06MAP-6.1.1-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-001",
+        "rationale": "S5-17 links both current issues, SYN-ISS-01 and SYN-ISS-02, to the urgent override reminder and expanded language sampling respectively.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-002",
+        "rationale": "S5-17 links SYN-IP-01 to the urgent override reminder, SYN-IP-02 to language sampling and SYN-IP-03 to the agent reroute rehearsal.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-003",
+        "rationale": "S5-17 records urgent queue delay and uneven language routing as SYN-RISK-01 and SYN-RISK-02, and the reroute rehearsal as SYN-OPP-01. All three need action.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-16",
+        "question_id": "Q-C06-6.1.1-003",
+        "rationale": "S5-16 v1 was approved on 2030-01-06 and directs staff to review scope, reconcile planning inputs, interview queue staff and walk through routine and failure cases.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-004",
+        "rationale": "S5-17 assigns the override reminder, language sampling and reroute rehearsal to SYN-ROLE-OPS, SYN-ROLE-RISK and SYN-ROLE-OPS, with due dates of 2030-01-10, 2030-01-10 and 2030-01-12.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-005",
+        "rationale": "S5-17 places the reminder in the SYN-PROC-QUEUE release checklist, sampling in the SYN-PROC-SAMPLE standing checklist and the rehearsal in SYN-PROC-TRAIN induction.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-005-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-10",
+        "question_id": "Q-C06-6.1.1-005",
+        "rationale": "S5-10 assigns the queue reminder and rehearsal to SYN-ROLE-OPS, sampling to SYN-ROLE-RISK and accountability for all three to SYN-ROLE-EXEC.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-006",
+        "rationale": "S5-17 specifies urgent replay for the reminder, cross-language assignment review for sampling and observation of staged agent reroutes for the rehearsal.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.1-007",
+        "rationale": "S5-18 v1, approved 2030-01-06, sets Low as eligible for management acceptance and requires treatment for Medium through Critical. The 2030-01-06 criteria review retained the thresholds.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-008",
+        "rationale": "S5-17 traces the risks and opportunity to the backlog walk-through, language queue review and agent feedback. It records the reminder, expanded sample and rehearsal on 2030-01-09, 2030-01-10 and 2030-01-11 respectively.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.1-008",
+        "rationale": "S5-02 records SYN-RISK-01 with the existing manual override SYN-CTL-01 and SYN-RISK-02 with language-stratified sampling SYN-CTL-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-009",
+        "rationale": "S5-17 identifies customer support queue triage as the field of use for the sole scoped system, SYN-AI-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.1-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-17",
+        "question_id": "Q-C06-6.1.1-010",
+        "rationale": "S5-17 identifies queue suggestions with agent rerouting as the intended use of the sole scoped system, SYN-AI-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-001",
+        "rationale": "S5-18 v1 fixes the scope record, case set, scales and rating matrix across repeats, and calls for independent rerating and comparison of the same cases.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-001-B": {
+        "acceptance": null,
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-001",
+        "rationale": "S5-19 is absent, so the base methodology has no corresponding repeat-scoring check.",
+        "review": null
+      },
+      "C06MAP-6.1.2-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-002",
+        "rationale": "S5-18 v1 directs assessors to identify failure modes for every current AI objective using queue incidents, test cases and impact findings.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-002-B": {
+        "acceptance": null,
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-002",
+        "rationale": "S5-19 is absent, so there is no execution record linking all scoped objectives to risk identification.",
+        "review": null
+      },
+      "C06MAP-6.1.2-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-003",
+        "rationale": "S5-18 v1 directs assessors to record harm to affected parties and distinguishes significant delay or unequal access from prompt recovery before service is affected.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-003",
+        "rationale": "S5-02 records High impact for SYN-RISK-01 because urgent response is delayed and High impact for SYN-RISK-02 because access is delayed for a language group.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-004",
+        "rationale": "S5-18 v1 requires comparing the matrix result to the common threshold. Low can go to management acceptance and higher levels require treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-004-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-004",
+        "rationale": "S5-02 records that Critical SYN-RISK-01 and High SYN-RISK-02 both exceeded the acceptance threshold.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-005-A": {
+        "acceptance": null,
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.2-005",
+        "rationale": "S5-19 is absent, so the register results lack the execution record for date, participants, scope and method.",
+        "review": null
+      },
+      "C06MAP-6.1.2-005-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-005",
+        "rationale": "S5-02 records SYN-RA-01 results including High impact and Likely likelihood for SYN-RISK-01 and High impact and Possible likelihood for SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-006",
+        "rationale": "S5-18 v1 uses SYN-POL-01 sections SYN-POL-TIMELY and SYN-POL-ACCESS to inform case selection and consequence review for timely intervention and language access.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-007",
+        "rationale": "S5-18 v1 links SYN-OBJ-01 to urgent delays and SYN-OBJ-02 to failures of human rerouting across language queues.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-008",
+        "rationale": "S5-18 v1 orders treatment Critical, High, then Medium, using risk ID to break ties.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-008",
+        "rationale": "S5-02 ranks Critical SYN-RISK-01 first and High SYN-RISK-02 second for treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-009",
+        "rationale": "S5-18 v1 defines likelihood using the fixed queue replay, with Likely at 10 or more cases, Possible at 1 to 9 and Unlikely at 0.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-009",
+        "rationale": "S5-02 records the likelihood estimates as Likely for SYN-RISK-01 and Possible for SYN-RISK-02 before treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-18",
+        "question_id": "Q-C06-6.1.2-010",
+        "rationale": "S5-18 v1 uses an impact and likelihood matrix, for example High and Likely gives Critical while High and Possible gives High.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.2-010-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.2-010",
+        "rationale": "S5-02 gives SYN-RISK-01 a Critical level and SYN-RISK-02 a High level before treatment.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-001",
+        "rationale": "S5-20 v1, approved 2030-01-06, defines option selection from the risk register, management plan approval, control assignment, retest and management acceptance of Low remaining risks.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-002",
+        "rationale": "S5-22 chooses mitigation before release for Critical SYN-RISK-01 and expanded sampling for High SYN-RISK-02, the two risks over threshold.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-002-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-02",
+        "question_id": "Q-C06-6.1.3-002",
+        "rationale": "S5-02 identifies SYN-RISK-01 as Critical and SYN-RISK-02 as High. It records the corresponding mitigation timing and sampling basis used in SYN-TP-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-003",
+        "rationale": "S5-22 links SYN-CTL-01 to the urgent override option for SYN-RISK-01 and SYN-CTL-02 to expanded sampling for SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-003-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-003",
+        "rationale": "S5-21 includes the same manual queue override SYN-CTL-01 and language-stratified queue sampling SYN-CTL-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-004",
+        "rationale": "S5-21 records inclusion or exclusion decisions for the entire three-code exercise inventory scoped to SYN-AI-01. SYN-PERSON-01 granted scope record approval on 2030-01-08 under SYN-APR-21.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-005",
+        "rationale": "S5-21 justifies included SYN-CTL-01 by urgent-delay reduction and included SYN-CTL-02 by finding language queue disparities, covering both applicable controls.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-006-A": {
+        "acceptance": "REJECTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-006",
+        "rationale": "S5-21 lists all three stand-in controls, but the justification cell for excluded SYN-CTL-03 is blank.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-007",
+        "rationale": "S5-22 assigns the override reminder to SYN-ROLE-OPS with staging access and agent time, and expanded sampling to SYN-ROLE-RISK with a case set and analyst time. Both actions are due 2030-01-10.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-008",
+        "rationale": "S5-22 records SYN-PERSON-01 accepting both Low remaining risks on 2030-01-10, under SYN-RES-01 and SYN-RES-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-008-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.1.3-008",
+        "rationale": "S5-11 assigns SYN-PERSON-01 the SYN-ROLE-EXEC management role with explicit authority to accept Low remaining risk for SYN-RISK-01 and SYN-RISK-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-009",
+        "rationale": "S5-21 records the completed 2030-01-08 comparison against all three stand-in entries. It closes the identified selection gap by adding SYN-CTL-02 before completing SYN-CHECK-21.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-009",
+        "rationale": "S5-20 v1 requires matching the selected controls against all inventory entries and logging and resolving control-selection gaps before closing the check.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-010-A": {
+        "acceptance": null,
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-010",
+        "rationale": "Incomplete S5-22 records residual decisions but no approval of SYN-TP-01.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-010-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.1.3-010",
+        "rationale": "S5-11 identifies SYN-PERSON-01 as SYN-ROLE-EXEC at management level and expressly assigns approval authority for SYN-AI-01 treatment plans.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-22",
+        "question_id": "Q-C06-6.1.3-011",
+        "rationale": "S5-22 records the 2030-01-09 reminder installation for SYN-RISK-01 and the 2030-01-10 expanded sample for SYN-RISK-02. Both were retested and marked complete on 2030-01-10.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-011-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-011",
+        "rationale": "S5-21 marks SYN-CTL-01 and SYN-CTL-02 applicable, implemented and tested, and records the exclusion of SYN-CTL-03.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-012-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-21",
+        "question_id": "Q-C06-6.1.3-012",
+        "rationale": "S5-21 records that no outside-inventory control was selected because the two selected controls address both treatment needs.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.3-012-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-20",
+        "question_id": "Q-C06-6.1.3-012",
+        "rationale": "S5-20 v1 requires an explicit decision and reason on outside-inventory controls even when none are selected.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-23",
+        "question_id": "Q-C06-6.1.4-001",
+        "rationale": "S5-23 v1, approved 2030-01-06, requires a one-system walk-through, analysis of harms and misuse, risk linkage, approval and a decision on sharing.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-002",
+        "rationale": "S5-24 finding SYN-IMP-01 records a significant potential delay to an individual urgent sender whose SYN-AI-01 ticket is placed in a routine queue.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-003-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-003",
+        "rationale": "S5-24 finding SYN-IMP-02 records a significant group effect on users of underrepresented language variants when SYN-AI-01 routes tickets unevenly.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-004",
+        "rationale": "S5-24 finding SYN-IMP-03 records the society-level walk-through result and explains its limited effect through the scope of SYN-AI-01's queue decisions.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-005",
+        "rationale": "S5-24 records findings across individuals, groups and society and covers use, settings, misuse, mitigations and sharing context. It identifies SYN-AI-01, is dated 2030-01-07 and records granted approval SYN-APR-24 on that date.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-006-A": {
+        "acceptance": null,
+        "evidence_id": "S5-19",
+        "question_id": "Q-C06-6.1.4-006",
+        "rationale": "S5-19 is absent, so SYN-IA-01 lacks the corresponding record of how its significant findings were used.",
+        "review": null
+      },
+      "C06MAP-6.1.4-006-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-006",
+        "rationale": "S5-24 links impact assessment SYN-IA-01 to risk assessment SYN-RA-01 dated 2030-01-08 for the same SYN-AI-01 system.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-007",
+        "rationale": "S5-24 identifies repeated urgent labels to try to reach a faster queue as foreseeable misuse of SYN-AI-01 and describes agent verification.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-008-A": {
+        "acceptance": null,
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-008",
+        "rationale": "S5-24 remains in scope for the other impact questions. Its sharing log concerns the COMPLETE scope and carries no decision for this inactive mapping.",
+        "review": null
+      },
+      "C06MAP-6.1.4-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-009",
+        "rationale": "S5-24 describes the ticket-summary input, the routing service and the agent console that shows suggestions and allows overrides.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-010",
+        "rationale": "S5-24 describes the peak-shift support team handling two language queues and service users depending on timely, usable triage.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.1.4-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-24",
+        "question_id": "Q-C06-6.1.4-011",
+        "rationale": "S5-24 identifies SYN-AI-01's intended use as queue suggestions for incoming customer support tickets with agents retaining rerouting authority.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-001",
+        "rationale": "S5-25 v2 records the approved current objectives SYN-OBJ-01 for urgent escalation and SYN-OBJ-02 for human rerouting across language queues.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-002-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-002",
+        "rationale": "S5-25 assigns SYN-OBJ-01 to support operations at operational level and SYN-OBJ-02 to AIMS management at management level, covering both relevant functions and levels.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-002-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.2-002",
+        "rationale": "S5-11 records SYN-ROLE-OPS as support operations at operational level and SYN-ROLE-EXEC as AIMS management at management level.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-003-A": {
+        "acceptance": null,
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-003",
+        "rationale": "Incomplete S5-25 omits the measure and target for SYN-OBJ-02 and supplies no reason for the omission.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-004-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-004",
+        "rationale": "S5-25 names SYN-PERSON-02 for SYN-OBJ-01 and SYN-PERSON-01 for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-004-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-11",
+        "question_id": "Q-C06-6.2-004",
+        "rationale": "S5-11 lists SYN-PERSON-02 as the operational owner of SYN-OBJ-01 and SYN-PERSON-01 as its management counterpart for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-005-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-005",
+        "rationale": "S5-25 records test queue access and agent time for SYN-OBJ-01, and a bilingual case set and review panel time for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-006-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-006",
+        "rationale": "S5-25 gives planned completion of 2030-01-31 for SYN-OBJ-01 and 2030-02-07 for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-007-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-007",
+        "rationale": "S5-25 has SYN-OBJ-01 compare weekly replay results with milestone protocol SYN-JUDGE-01 and SYN-OBJ-02 use panel observation of a usable human reroute in each tested queue.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-008-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-008",
+        "rationale": "S5-25 connects urgent intervention under SYN-OBJ-01 to SYN-POL-TIMELY and usable rerouting across languages under SYN-OBJ-02 to SYN-POL-ACCESS, consistent with both policy sections.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-009-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-009",
+        "rationale": "S5-25 records 2 late urgent assignments out of 100 and the panel's confirmation of usable rerouting in both language queues, both dated 2030-01-11.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-009-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-05",
+        "question_id": "Q-C06-6.2-009",
+        "rationale": "S5-05 review SYN-REV-01 examines the 2030-01-11 late-assignment count for SYN-OBJ-01 and the panel reroute result for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-010-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-010",
+        "rationale": "S5-25 records communication to SYN-ROLE-OPS for SYN-OBJ-01 under SYN-COM-01 and to SYN-ROLE-EXEC and SYN-ROLE-OPS for SYN-OBJ-02 under SYN-COM-02, both on 2030-01-06. It records the later update under SYN-COM-03.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-011-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-011",
+        "rationale": "S5-25 records the 2030-01-12 review SYN-REV-01, retention of SYN-OBJ-01 and the completed v2 update adding the second language queue to SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-012-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-012",
+        "rationale": "S5-25 identifies both current objectives for SYN-AI-01, owner SYN-ROLE-EXEC, version v2 and granted approval SYN-APR-25 dated 2030-01-12.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-013-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-013",
+        "rationale": "S5-25 links SYN-IP-01 to rehearsing and sampling urgent reroutes under SYN-OBJ-01 and links SYN-IP-02 and SYN-IP-03 to testing human rerouting with both language queues under SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.2-014-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-25",
+        "question_id": "Q-C06-6.2-014",
+        "rationale": "S5-25 specifies weekly sampling and queue override rehearsals for SYN-OBJ-01 and language queue walkthroughs for SYN-OBJ-02.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.3-001-A": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-27",
+        "question_id": "Q-C06-6.3-001",
+        "rationale": "S5-27 records the SYN-CNG-01 staging, verification and rollback plan, approval SYN-APR-27 granted 2030-01-08 and implementation 2030-01-09.",
+        "review": "REVIEWED"
+      },
+      "C06MAP-6.3-001-B": {
+        "acceptance": "ACCEPTED",
+        "evidence_id": "S5-26",
+        "question_id": "Q-C06-6.3-001",
+        "rationale": "S5-26 v1, approved 2030-01-06, defines change purpose, affected process, risks, resources, timing, checks, rollback and advance management approval.",
+        "review": "REVIEWED"
+      }
+    },
+    "plan_approval": {
+      "decision": "APPROVED",
+      "rationale": "Approve the synthetic SYN-AI-01 internal replay scope with its incomplete evidence inventory."
+    },
+    "questions": {
+      "Q-C06-6.1.1-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.1-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-001": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "S5-19 is absent, so the base methodology has no corresponding repeat-scoring check. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.1.2-002": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "S5-19 is absent, so there is no execution record linking all scoped objectives to risk identification. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.1.2-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-005": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "S5-19 is absent, so the register results lack the execution record for date, participants, scope and method. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.1.2-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.2-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-006": {
+        "applicability": null,
+        "finding": {
+          "decision": "ACCEPTED",
+          "rationale": "Accept the finding because S5-21 leaves the exclusion reason for SYN-CTL-03 blank."
+        },
+        "outcome": "UNSUPPORTED"
+      },
+      "Q-C06-6.1.3-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-010": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "Incomplete S5-22 records residual decisions but no approval of SYN-TP-01. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.1.3-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.3-012": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-003": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-006": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "S5-19 is absent, so SYN-IA-01 lacks the corresponding record of how its significant findings were used. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.1.4-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-008": {
+        "applicability": {
+          "decision": "NOT_APPLICABLE",
+          "rationale": "The closed internal replay has no participating service-user panel or external sharing trigger."
+        },
+        "finding": null,
+        "outcome": "NOT_APPLICABLE"
+      },
+      "Q-C06-6.1.4-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.1.4-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-002": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-003": {
+        "applicability": null,
+        "finding": {
+          "decision": null,
+          "rationale": "Incomplete S5-25 omits the measure and target for SYN-OBJ-02 and supplies no reason for the omission. Finding awaits disposition."
+        },
+        "outcome": "UNRESOLVED"
+      },
+      "Q-C06-6.2-004": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-005": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-006": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-007": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-008": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-009": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-010": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-011": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-012": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-013": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.2-014": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      },
+      "Q-C06-6.3-001": {
+        "applicability": null,
+        "finding": null,
+        "outcome": "SUPPORTED"
+      }
+    },
+    "sharing_context": "Closed internal replay with no participating service-user panel or external sharing trigger."
+  }
+}

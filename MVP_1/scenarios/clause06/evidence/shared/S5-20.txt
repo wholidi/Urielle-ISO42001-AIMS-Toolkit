@@ -1,0 +1,17 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI risk treatment procedure | SYN-PROC-TREAT | v1
+Synthetic approval: SYN-PERSON-01, SYN-ROLE-EXEC, 2030-01-06, SYN-APR-20.
+
+Use the latest risk register and its ratings to select and justify an
+option for every risk above threshold. Specify the controls and put the
+actions, owners, resources and due dates in the plan. The management role
+approves the plan. Record action dates and retest using the original
+methodology. Record named management acceptance of remaining Low risks.
+
+Require a comparison of selected controls against the applicable Annex A
+inventory. Match each inventory entry to a decision, record its reason,
+and log and resolve gaps in control selection before closing the check.
+Also record an explicit decision and reason on whether controls outside
+that inventory are needed, including when none are selected.
+For the synthetic scenario, the inventory is represented by fictional codes.

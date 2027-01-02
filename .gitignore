@@ -21,3 +21,8 @@ testing/**/.venv/
 /MVP_1/reports/portfolio/clause05/_runs/
 /MVP_1/reports/portfolio/clause05/**/.urielle-receipt-*/
 /MVP_1/reports/portfolio/clause05/**/.urielle-stage-*/
+
+# Clause 06 portfolio runtime outputs
+/MVP_1/reports/portfolio/clause06/_runs/
+/MVP_1/reports/portfolio/clause06/**/.urielle-receipt-*/
+/MVP_1/reports/portfolio/clause06/**/.urielle-stage-*/

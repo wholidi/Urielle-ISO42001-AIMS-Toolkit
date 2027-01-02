@@ -1,0 +1,14 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI risk register entries | SYN-RA-01 | 2030-01-08
+System SYN-AI-01 routes customer support tickets. Ratings use S5-18 v1.
+
+Risk | Impact | Likelihood | Risk level | Evaluation | Treatment order | Controls in place
+SYN-RISK-01: urgent ticket routed to a routine queue | High: delayed response to an urgent request | Likely | Critical | Above acceptance threshold | 1 | SYN-CTL-01 manual queue override
+SYN-RISK-02: language variants routed unevenly | High: delayed access for one language group | Possible | High | Above acceptance threshold | 2 | SYN-CTL-02 language-stratified queue sampling
+
+SYN-RISK-01's Critical result calls for mitigation before the next queue release.
+SYN-RISK-02's High result calls for extending the existing sampling coverage.
+Retest 2030-01-10: SYN-RISK-01 had 2 reversible misroutes (Possible likelihood)
+and SYN-RISK-02 had none (Unlikely). Both had Low residual impact and were
+rated Low under S5-18 v1. See S5-22 for residual decisions.
