@@ -1,0 +1,38 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS objectives register | SYN-AI-01 | v2 | current as of 2030-01-12
+Owner SYN-ROLE-EXEC. Synthetic approval granted by SYN-PERSON-01 on 2030-01-12,
+reference SYN-APR-25. Relevant functions and levels: support operations at
+operational level and AIMS management at management level.
+SYN-POL-01 sections: SYN-POL-TIMELY supports timely human intervention.
+SYN-POL-ACCESS supports usable access across languages.
+These objectives are the current AI objectives for the assessed scope.
+
+SYN-OBJ-01 | Timely escalation of urgent tickets
+Function/level: support operations, operational | Owner SYN-PERSON-02
+Action: rehearse queue override and sample 100 urgent assignments weekly.
+Resources: test queue access and agent time. Planned completion 2030-01-31.
+Measure and target: at most 3 late urgent queue assignments per 100.
+Judgement: compare the weekly replay result with the urgent assignment
+milestone recorded in the queue review protocol SYN-JUDGE-01.
+Policy: SYN-POL-TIMELY, by keeping urgent tickets under timely human review.
+Applicable requirement SYN-IP-01 (support team's fast urgent triage need):
+sample urgent assignments and rehearse rerouting delays.
+Monitoring 2030-01-11: 2 late assignments out of 100. Within milestone.
+Communicated to SYN-ROLE-OPS 2030-01-06, SYN-COM-01.
+Reviewed 2030-01-12, SYN-REV-01. Objective retained.
+
+SYN-OBJ-02 | Usable human rerouting across language queues
+Function/level: AIMS management, management | Owner SYN-PERSON-01
+Action: walk through both language queues and confirm a usable human reroute path.
+Resources: bilingual case set and review panel time. Planned completion 2030-02-07.
+Judgement: panel observes an agent recover a misrouted ticket in each tested
+language queue and checks whether a usable rerouting path exists.
+Policy: SYN-POL-ACCESS, by keeping human rerouting available in both languages.
+Applicable requirements SYN-IP-02 (service users need usable language routing)
+and SYN-IP-03 (queue agents need a usable human override): test the human
+reroute with language variants in both queues.
+Monitoring 2030-01-11: panel confirmed a usable human reroute in both queues.
+Communicated to SYN-ROLE-EXEC and SYN-ROLE-OPS 2030-01-06, SYN-COM-02.
+Reviewed 2030-01-12, SYN-REV-01. Updated in v2 to explicitly include the
+second language queue. Communicated the update on 2030-01-12, SYN-COM-03.

@@ -53,3 +53,9 @@ jobs:
         run: |
           $scenarioOutput = Join-Path $env:RUNNER_TEMP "urielle-phase06-clause05"
           python -m scripts.run_clause05_portfolio_scenarios --output-root "$scenarioOutput" --verify-portfolio
+
+      - name: Run Clause 06 portfolio scenarios
+        shell: pwsh
+        run: |
+          $scenarioOutput = Join-Path $env:RUNNER_TEMP "urielle-clause06"
+          python -m scripts.run_clause06_portfolio_scenarios --output-root "$scenarioOutput" --verify-portfolio

@@ -54,8 +54,8 @@ def summary_bytes(scenario_id: str, result: FinalResult) -> bytes:
     return (json.dumps(summary, indent=2, sort_keys=True, ensure_ascii=False) + "\n").encode("utf-8")
 
 
-def verify_summary(scenario_id: str, result: FinalResult) -> None:
-    expected = (PORTFOLIO_ROOT / scenario_id / "summary.json").read_bytes().replace(b"\r\n", b"\n")
+def verify_summary(scenario_id: str, result: FinalResult, *, portfolio_root: Path = PORTFOLIO_ROOT) -> None:
+    expected = (portfolio_root / scenario_id / "summary.json").read_bytes().replace(b"\r\n", b"\n")
     if summary_bytes(scenario_id, result) != expected:
         raise WorkflowError("scenario_summary_mismatch", (scenario_id,))
 

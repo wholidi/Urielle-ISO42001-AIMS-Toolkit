@@ -1,0 +1,19 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+Statement of Applicability | SYN-SOA-01 | v1 | SYN-AI-01 customer support routing
+Synthetic approval granted: SYN-PERSON-01, 2030-01-08, SYN-APR-21.
+SYN-CTL-01 through SYN-CTL-03 are the entire fictional inventory for this
+exercise. These made-up codes stand in for Annex A.
+
+Control | Decision | Justification | State on 2030-01-10
+SYN-CTL-01 manual queue override | Applicable | Reduces urgent-ticket delay for SYN-RISK-01 | Implemented and tested
+SYN-CTL-02 language-stratified queue sampling | Applicable | Finds routing disparities for SYN-RISK-02 | Implemented and tested
+SYN-CTL-03 | Not applicable | | Excluded
+
+Inventory comparison SYN-CHECK-21 completed 2030-01-08. The inventory
+check matched all three entries and confirmed the two selected treatment
+controls were present. An initial selection gap for language-stratified
+sampling was resolved by adding SYN-CTL-02 before closing the comparison.
+The record has a blank exclusion justification for SYN-CTL-03.
+Outside-inventory decision: none selected. The two selected controls cover
+both treatment needs for the scoped ticket routing.

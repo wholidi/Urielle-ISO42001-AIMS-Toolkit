@@ -165,7 +165,7 @@ def _intent(row, outcomes):
     )
 
 
-def _request(data, scope, provider, approvals, now):
+def _request(data, scope, provider, configured, approvals, now):
     verify_identities(PLAN, data["plan"])
     manifest = require_contract("evidence_manifest", data["manifest"])
     if not isinstance(data["applicability"], list) or not isinstance(data["authorizations"], dict):
@@ -180,10 +180,6 @@ def _request(data, scope, provider, approvals, now):
         row["mapping_id"]: (row["question_id"], row["evidence_id"])
         for question in provider.spec.questions
         for row in build_mappings(scope.assessment_id, question, now, active=True)
-    }
-    configured = {
-        row["mapping_id"]: (row["question_id"], source_evidence_id(row["evidence_id"]))
-        for row in load_evidence_map()["mappings"]
     }
     reviews = _indexed(data["reviews"], "mapping_id", _INTENT | _MAPPING)
     acceptances = _indexed(data["acceptances"], "mapping_id", _INTENT | _MAPPING | _REVIEW_LINK)
@@ -338,7 +334,24 @@ def _export_result(target, request, result):
 
 def run_scenario(scenario_id: str, *, output_root: Path, scenario_root: Path = SCENARIO_ROOT) -> FinalResult:
     """Run one known pack at an existing controlled output root and check its result."""
-    if scenario_id not in SCENARIO_IDS:
+    return replay_scenario(
+        scenario_id, scenario_ids=SCENARIO_IDS, output_root=output_root, scenario_root=scenario_root,
+        load_provider=Clause05Provider, load_configured_mappings=_configured_mappings,
+        provider_digest=PROVIDER_DIGEST, policy_digest=POLICY_DIGEST,
+    )
+
+
+def _configured_mappings():
+    return {
+        row["mapping_id"]: (row["question_id"], source_evidence_id(row["evidence_id"]))
+        for row in load_evidence_map()["mappings"]
+    }
+
+
+def replay_scenario(scenario_id, *, scenario_ids, output_root, scenario_root, load_provider,
+                    load_configured_mappings, provider_digest, policy_digest):
+    """Replay and verify the records of a single synthetic portfolio scenario."""
+    if scenario_id not in scenario_ids:
         raise WorkflowError("unknown_scenario", (scenario_id,))
     data = parse_json((scenario_root / f"{scenario_id}.json").read_bytes())
     authority = parse_json((scenario_root / f"{scenario_id}.authority.json").read_bytes())
@@ -348,17 +361,17 @@ def run_scenario(scenario_id: str, *, output_root: Path, scenario_root: Path = S
         if (record["schema_version"], record["scenario_id"]) != ("1.0.0", scenario_id):
             raise WorkflowError("invalid_scenario_identity", (scenario_id,))
     if (authority["policy_profile"], authority["policy_digest"], authority["provider_descriptor_digest"]) != (
-        "S56", POLICY_DIGEST, PROVIDER_DIGEST,
+        "S56", policy_digest, provider_digest,
     ):
         raise WorkflowError("scenario_trust_pin_mismatch")
     if authority["external_dependencies"] != []:
         raise WorkflowError("unsupported_scenario_external_dependencies")
-    provider = Clause05Provider()
-    registry = ProviderRegistry([(provider, PROVIDER_DIGEST)])
+    provider = load_provider()
+    registry = ProviderRegistry([(provider, provider_digest)])
     _validate_expected(data["expected"], provider)
     scope = _scope(authority, data)
     approvals = _approvals(authority)
-    request = _request(data, scope, provider, approvals, authority["now"])
+    request = _request(data, scope, provider, load_configured_mappings(), approvals, authority["now"])
     template = authority["destination"]
     _closed(template, {
         "schema_version", "destination_id", "assessment_id", "approved_plan_revision_id",
@@ -375,7 +388,7 @@ def run_scenario(scenario_id: str, *, output_root: Path, scenario_root: Path = S
     )
     policy = files("governance").joinpath("generic_workflow_policy_s56.yaml").read_bytes()
     gateway = AuthorizationGateway(
-        policy_profile="S56", expected_policy_digest=POLICY_DIGEST, policy_bytes=policy,
+        policy_profile="S56", expected_policy_digest=policy_digest, policy_bytes=policy,
         trust_context=lambda: None,
     )
     engine = FinalWorkflow(

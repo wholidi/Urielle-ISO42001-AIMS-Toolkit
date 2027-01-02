@@ -70,6 +70,15 @@ approved with a recorded exception. Approval takes effect on merge with
 GitHub Actions green on Python 3.11, 3.12 and 3.13.
 See the [Release 0.2 closure record](MVP_1/docs/implementation/toolkit_release_0_2_closure.md).
 
+### Clause 6 — Planning
+
+The Clause 06 pack includes a [planning register](06_Planning/6_Planning_Clause_Register.xlsx),
+evidence templates, a question bank, an evidence map, and
+[two synthetic scenarios](MVP_1/reports/portfolio/clause06/README.md).
+The owner has yet to pin the pack or compare its requirement statements with
+ISO/IEC 42001. FINAL means workflow completion only.
+See the [Clause 06 pack guide](MVP_1/README.md#clause-06--planning-pack).
+
 ---
 
 ## Methodology
@@ -120,14 +129,14 @@ The ERT provides traceability between:
 
 ## Repository Structure
 
-Implemented at the repository root: `04_Context/`, `05_Leadership/`,
-`Evidence_Repository/`, and `MVP_1/`. The following are roadmap directories,
-not directories in this checkout: `06_Planning/` through `10_Improvement/`,
-`Annex_A/` through `Annex_D/`, and `Reference/`.
+The repository root includes `04_Context/`, `05_Leadership/`, `06_Planning/`,
+`Evidence_Repository/`, and `MVP_1/`. Roadmap directories include `07_Support/`
+through `10_Improvement/`, `Annex_A/` through `Annex_D/`, and `Reference/`.
 
 ```text
 04_Context/
 05_Leadership/
+06_Planning/
 Evidence_Repository/
 
 MVP_1/
@@ -142,7 +151,7 @@ MVP_1/
 └── tests/
 ```
 
-`04_Context/` and `05_Leadership/` hold the current manual toolkit material.
+`04_Context/`, `05_Leadership/`, and `06_Planning/` hold the current manual toolkit material.
 `MVP_1/` is the separate executable assessment pilot described below.
 
 ---
@@ -320,7 +329,6 @@ Clean-clone installation, test, and acceptance-demo commands are documented in
 - Roles & Responsibilities
 
 ### Version 0.3
-- Clause 6 Planning
 - AI Risk Register
 - AI Impact Assessment
 - Statement of Applicability

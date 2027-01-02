@@ -1,0 +1,12 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AIMS risk and opportunity procedure | SYN-PROC-PLAN | v1
+Synthetic approval: SYN-PERSON-01, SYN-ROLE-EXEC, 2030-01-06, SYN-APR-16.
+
+At each planning review, enumerate scoped systems, field of use and intended
+use. Reconcile the current context issue and interested-party lists with the
+action record. Interview queue staff and walk through routine and failure
+cases. Record risks from potential harms and opportunities from proposed
+improvements. Link each item to its inputs, decide whether it needs action,
+and record the reason for any omission or decision to take no action.
+Track owner, due date, integration, action taken and evaluation method.

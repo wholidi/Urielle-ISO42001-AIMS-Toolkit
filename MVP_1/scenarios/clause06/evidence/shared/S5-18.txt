@@ -1,0 +1,29 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI risk assessment methodology | S5-18 v1 | SYN-AI-01
+Synthetic approval: SYN-PERSON-01, SYN-ROLE-EXEC, 2030-01-06, SYN-APR-18.
+Acceptance criteria last reviewed 2030-01-06 by SYN-ROLE-EXEC and retained unchanged.
+
+Use the same scope record, case set, objective list, scales and rating
+matrix on each repeat. Identify credible failure modes for each current
+AI objective, using queue incidents, test cases and system impact findings.
+Record each harm and its consequence to affected parties. Rate impact High
+for a significant delay or unequal access, Low where agents promptly recover
+the ticket before service is affected. Estimate likelihood from the same
+100-case queue replay: Likely at 10 or more cases, Possible at 1 to 9,
+Unlikely at 0. Document each basis in the risk register.
+
+Impact | Likely | Possible | Unlikely
+High | Critical | High | Medium
+Low | Medium | Low | Low
+
+Compare each resulting level against the same criteria. Low is eligible
+for documented management acceptance. Medium, High and Critical require
+treatment, ranked Critical first, then High, then Medium, with ties ordered
+by risk ID. Have a second assessor independently rerate the same cases and
+record differences and their resolution.
+
+SYN-POL-01 sections SYN-POL-TIMELY and SYN-POL-ACCESS prioritise timely
+human intervention and access across languages. Use both in case selection
+and consequence review. Assess SYN-OBJ-01 against urgent delays and
+SYN-OBJ-02 against failures of usable human rerouting across language queues.

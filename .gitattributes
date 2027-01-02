@@ -1,3 +1,5 @@
 MVP_1/scenarios/clause04/evidence/**/*.txt text eol=lf
 MVP_1/scenarios/clause05/evidence/**/*.txt text eol=lf
+MVP_1/scenarios/clause06/evidence/**/*.txt text eol=lf
+MVP_1/scenarios/clause06/*.json text eol=lf
 MVP_1/agentic_assessment/schemas/*.json text eol=lf

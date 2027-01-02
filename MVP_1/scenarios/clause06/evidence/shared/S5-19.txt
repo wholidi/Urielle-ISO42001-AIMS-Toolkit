@@ -1,0 +1,20 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI risk assessment execution record | SYN-RA-01 | 2030-01-08
+Scope: SYN-AI-01 customer support ticket routing including human queue override.
+Participants: SYN-PERSON-03 (SYN-ROLE-RISK) and SYN-PERSON-04 (SYN-ROLE-REVIEW).
+Method: S5-18 v1. Same 100 queue cases, rated independently by both participants.
+
+SYN-OBJ-01: SYN-RISK-01, 13 urgent cases delayed in the wrong queue.
+Both assessors rated High impact, Likely likelihood and Critical level.
+SYN-OBJ-02: SYN-RISK-02, 4 language-variant cases delayed across queues.
+Both assessors rated High impact, Possible likelihood and High level.
+The two assessors compared each input and rating. Both matched on both risks.
+The two current objectives and results are also recorded in S5-02.
+
+Impact assessment SYN-IA-01 for SYN-AI-01:
+SYN-IMP-01 showed an individual urgent-ticket delay and supported High
+impact for SYN-RISK-01. SYN-IMP-02 showed uneven queue access across language
+groups and supported High impact for SYN-RISK-02. These were all significant
+findings. SYN-IMP-03 found no separate society-level harm in the scoped queue
+and did not add a risk.
