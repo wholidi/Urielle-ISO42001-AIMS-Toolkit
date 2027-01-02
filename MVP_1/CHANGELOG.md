@@ -4,7 +4,10 @@
 
 - Added the Clause 06 planning register and deterministic pack tests for human
   acceptance, assessment scope, evidence combinations, and traceability.
-- The Clause 06 pack is unpinned and has no governed run or scenario yet.
+- Added two synthetic Clause 06 portfolio scenarios with checked-in summaries,
+  failure tests, wheel package data, and CI verification.
+- The owner has yet to pin the pack or compare its requirement statements with
+  ISO/IEC 42001. FINAL means workflow completion only.
 
 ## 2026-12-28 Phase 07 acceptance and release decision
 

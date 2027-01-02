@@ -73,8 +73,11 @@ See the [Release 0.2 closure record](MVP_1/docs/implementation/toolkit_release_0
 ### Clause 6 — Planning
 
 The Clause 06 pack includes a [planning register](06_Planning/6_Planning_Clause_Register.xlsx),
-evidence templates, a question bank, and an evidence map. The pack is unpinned
-and has no governed run or scenario yet. See the [Clause 06 pack guide](MVP_1/README.md#clause-06--planning-pack).
+evidence templates, a question bank, an evidence map, and
+[two synthetic scenarios](MVP_1/reports/portfolio/clause06/README.md).
+The owner has yet to pin the pack or compare its requirement statements with
+ISO/IEC 42001. FINAL means workflow completion only.
+See the [Clause 06 pack guide](MVP_1/README.md#clause-06--planning-pack).
 
 ---
 

@@ -1,0 +1,28 @@
+SYNTHETIC - NOT REAL EVIDENCE
+SYNTHETIC ORG C06-NEBULA-NULL
+AI system impact assessment record | SYN-IA-01 | 2030-01-07
+System: SYN-AI-01. Intended use: propose queues for incoming customer support
+tickets, with agents retaining authority to reroute them.
+Technical setting: a text routing service takes ticket summaries and writes
+queue suggestions into the agent console. Agents can override suggestions.
+Social setting: an agent team handles two language queues during peak shifts.
+People seeking support depend on timely triage and usable access in both queues.
+
+SYN-IMP-01, individuals: an urgent sender can wait longer if triaged into a
+routine queue. Significant. Keep a visible human override, SYN-CTL-01.
+SYN-IMP-02, groups: people using underrepresented language variants can get
+uneven access to timely service. Significant. Sample both language queues,
+SYN-CTL-02, and include human recovery in the check.
+SYN-IMP-03, society: the system affects one support service's queue order.
+The walk-through found no separate significant society-level effect because
+the system makes no decisions on access to services beyond this queue.
+
+Foreseeable misuse: a sender could repeat the urgent label to try to reach
+a faster queue. Agents verify urgency and can reroute that ticket.
+Risk assessment link: SYN-RA-01 assesses SYN-AI-01 on 2030-01-08 and records
+how the two significant findings inform SYN-RISK-01 and SYN-RISK-02.
+Synthetic approval granted: SYN-PERSON-01, 2030-01-07, SYN-APR-24.
+
+Sharing log: No results were shared.
+Scope owner HUM-SYN-PERSON-06 recorded the reason on 2030-01-15.
+This was an internal replay only, and no service users were affected.

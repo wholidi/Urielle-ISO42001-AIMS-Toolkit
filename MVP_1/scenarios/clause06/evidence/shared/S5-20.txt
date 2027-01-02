@@ -14,4 +14,4 @@ inventory. Match each inventory entry to a decision, record its reason,
 and log and resolve gaps in control selection before closing the check.
 Also record an explicit decision and reason on whether controls outside
 that inventory are needed, including when none are selected.
-For the synthetic scenario, the inventory is represented by fictional codes.
+For this synthetic exercise, the inventory is represented by fictional codes.

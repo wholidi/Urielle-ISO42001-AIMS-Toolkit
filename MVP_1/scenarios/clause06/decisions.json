@@ -263,7 +263,7 @@
         "acceptance": "ACCEPTED",
         "evidence_id": "S5-22",
         "question_id": "Q-C06-6.1.3-002",
-        "rationale": "S5-22 chooses mitigation before release for Critical SYN-RISK-01 and expanded sampling for High SYN-RISK-02, the two risks over threshold.",
+        "rationale": "S5-22 selects risk reduction for both risks. Critical SYN-RISK-01 requires mitigation before queue release, and High SYN-RISK-02 requires expanded language-stratified sampling to detect and correct routing errors.",
         "review": "REVIEWED"
       },
       "C06MAP-6.1.3-002-B": {
@@ -277,7 +277,7 @@
         "acceptance": "ACCEPTED",
         "evidence_id": "S5-22",
         "question_id": "Q-C06-6.1.3-003",
-        "rationale": "S5-22 links SYN-CTL-01 to the urgent override option for SYN-RISK-01 and SYN-CTL-02 to expanded sampling for SYN-RISK-02.",
+        "rationale": "S5-22 links the risk reduction option to SYN-CTL-01 (urgent override reminder) for SYN-RISK-01 and SYN-CTL-02 (expanded sampling) for SYN-RISK-02.",
         "review": "REVIEWED"
       },
       "C06MAP-6.1.3-003-B": {
@@ -809,7 +809,7 @@
       "Q-C06-6.1.4-008": {
         "applicability": {
           "decision": "APPLICABLE",
-          "rationale": "The support team and the participating service-user panel need the scenario's impact summary for their queue review."
+          "rationale": "The support team and the participating service-user panel need the impact summary for their queue review."
         },
         "finding": null,
         "outcome": "SUPPORTED"
@@ -921,7 +921,7 @@
       "S5-21": "shared",
       "S5-22": "incomplete",
       "S5-23": "shared",
-      "S5-24": "shared",
+      "S5-24": "incomplete",
       "S5-25": "incomplete",
       "S5-26": "shared",
       "S5-27": "shared"
@@ -1174,7 +1174,7 @@
         "acceptance": "ACCEPTED",
         "evidence_id": "S5-22",
         "question_id": "Q-C06-6.1.3-002",
-        "rationale": "S5-22 chooses mitigation before release for Critical SYN-RISK-01 and expanded sampling for High SYN-RISK-02, the two risks over threshold.",
+        "rationale": "S5-22 selects risk reduction for both risks. Critical SYN-RISK-01 requires mitigation before queue release, and High SYN-RISK-02 requires expanded language-stratified sampling to detect and correct routing errors.",
         "review": "REVIEWED"
       },
       "C06MAP-6.1.3-002-B": {
@@ -1188,7 +1188,7 @@
         "acceptance": "ACCEPTED",
         "evidence_id": "S5-22",
         "question_id": "Q-C06-6.1.3-003",
-        "rationale": "S5-22 links SYN-CTL-01 to the urgent override option for SYN-RISK-01 and SYN-CTL-02 to expanded sampling for SYN-RISK-02.",
+        "rationale": "S5-22 links the risk reduction option to SYN-CTL-01 (urgent override reminder) for SYN-RISK-01 and SYN-CTL-02 (expanded sampling) for SYN-RISK-02.",
         "review": "REVIEWED"
       },
       "C06MAP-6.1.3-003-B": {
@@ -1356,7 +1356,7 @@
         "acceptance": null,
         "evidence_id": "S5-24",
         "question_id": "Q-C06-6.1.4-008",
-        "rationale": "S5-24 remains in scope for the other impact questions. Its sharing log concerns the COMPLETE scope and carries no decision for this inactive mapping.",
+        "rationale": "S5-24 records that no results were shared and gives the scope owner's reason dated 2030-01-15. There is no decision for this inactive mapping.",
         "review": null
       },
       "C06MAP-6.1.4-009-A": {
@@ -1735,7 +1735,7 @@
       "Q-C06-6.1.4-008": {
         "applicability": {
           "decision": "NOT_APPLICABLE",
-          "rationale": "The closed internal replay has no participating service-user panel or external sharing trigger."
+          "rationale": "The assessment was for internal replay only and no service users were affected."
         },
         "finding": null,
         "outcome": "NOT_APPLICABLE"

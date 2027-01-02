@@ -136,8 +136,13 @@ See the [Release 0.2 closure record](docs/implementation/toolkit_release_0_2_clo
 ## Clause 06 — Planning pack
 
 The Clause 06 JSON pack in `agentic_assessment/packs/clause06/` provides 58
-questions and 81 evidence mappings. The pack is unpinned and has no governed
-run or scenario yet. The [planning register](../06_Planning/6_Planning_Clause_Register.xlsx)
+questions and 81 evidence mappings. The
+[two synthetic scenarios](scenarios/clause06/README.md) exercise the governed
+workflow and have [checked-in results](reports/portfolio/clause06/README.md).
+The owner has yet to pin the pack or compare its requirement statements with
+ISO/IEC 42001. FINAL means workflow completion only.
+
+The [planning register](../06_Planning/6_Planning_Clause_Register.xlsx)
 and [Section 5 evidence templates](../Evidence_Repository/Section_5/) provide
 manual toolkit material. See the [statement-to-question traceability table](../requirements/clause06_traceability.md).
 

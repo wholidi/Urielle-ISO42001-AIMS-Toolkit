@@ -1,0 +1,1890 @@
+{
+  "atomic": {
+    "Q-C06-6.1.1-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-1411FE0FBBEBC0B4F1233719178F03D616849589A0F27025E5CA67EDCF0E1A8A",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-002": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-322567290FF363B4E70F82023C58CB1E94AE1DCA803B9510217728139C81662D",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-003": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-B1A14CCF33EC01710405F080727DF0155D52D41AE78743D0832C89C8613CA9EC",
+          "source_id": "S5-16"
+        },
+        {
+          "mapping_id": "MAP-50D8526849276ECC9DAEA89E7761898D8DBF488AD6D4D44D7861817FCE5F7D60",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-004": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-EED80EA4341BB9861F60AAE1E48A304EF0814EB27EC4FF83BB681F7ECFFB9B93",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-005": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-61FED94769A64D24C45F709DEEB2E83C71A4F394477195414FCCC05304235457",
+          "source_id": "S5-10"
+        },
+        {
+          "mapping_id": "MAP-9043361FF8506E3DED9D813CE615C85A7A8A46764EA06E71695FCD6A6FFC91BD",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-006": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-381F089C7BE86F095F3F2FEF0437F7F4F59FA0E9BF0F0A3387D35381859221B0",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-007": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-5496346F668D99DBF5F1F31EF963361D8B5DC78667B25AAA7E135ADDFFAC8BD1",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-008": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-5BB650B474EAFE29EDD4688D5AF08AEE191DD031361FCDCC189D8F0A2153C6DA",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-0063D362E9CDDD682A0D2BB7C8DB1AB097CD85EBE2363EF0C5F44A065C49A783",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-009": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-B1BD542B201295E5C089BA24C2BFCDC9A8DF5F2E8AA9D3A4B778FDBEF78782C0",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.1-010": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-7F5524FAA2F42590BF6B08CFD1C57E6961A910A87301D8C77AAA56FE7FFCC178",
+          "source_id": "S5-17"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-9ECE73E216CFD63A8866EBD27EB3C0CEF7357D3D2BCFC466BF32B7DCBF53009E",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.1.2-002": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-776E153C7881972033C7906374362D3A275A34DDA897A42105ECBF77BD5745CF",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.1.2-003": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-232C716335D8753DFABEEC29ED520DCEBCFE0A5CC1D5C72E14A4AEFBEA5C9FD6",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-D8E7405E15FD99788BF40D677A1B84B8F581CAB775F89842C7F6F452E4EC2277",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-004": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-C20CCCC104C23D43B43F9D2CA7A6828EF621F5C78DF4B10F76CF4908096E514C",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-113F274786AE7BBA684E60080149D16E5A90833EFF6334D75F7D4785B1527A72",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-005": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-742D2D66E51C6C651F57E061F4B92E72019C9E1FED631E11837A87CE74FB9C5C",
+          "source_id": "S5-02"
+        }
+      ],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.1.2-006": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-F5D3953475BD9A9A5D060795B9FE84C992F493C53DFABD0A838463185C95E080",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-007": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-560F58E3500D2A74AAA4EC85DF75FA5CD1388545B15A32CF6E6E85458716B234",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-008": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-7FF6D192FFD54C867DEFF392FC2822EA786963E5F7A2F304B57898DA78622286",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-9F14609DF291A87BD1DFA23325CB384E0E663CE934A23D76A49ECECD417D6E1C",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-009": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-CC4C0888CC57BB58FE1E0B30D4C181044928FCC875E18159CC15C6474A0A453A",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-E8856CFFCBEB4E7E5F4D3EB8055058352DDFF0F9664D38B6139785E12B6E7338",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.2-010": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-3E08DC7242AF361D82E715AAAEE2A3372AFC41C295979B6803AF82F28E93D33C",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-2FDC79048A0E9760CD7714442F91A4E9B18514594DF76710868ADE1E8D6D93FB",
+          "source_id": "S5-18"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-5B780A85A6BE75F95041BED87245FB85FADAAD7B91FB2CCFCDE0251DA0CE9D6D",
+          "source_id": "S5-20"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-002": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-18351652A14D33CE653D14D6C8AA6A8748DC611C50483D60574C219DE6FA4772",
+          "source_id": "S5-02"
+        },
+        {
+          "mapping_id": "MAP-F82ED15DF087AD0D1FE1BAE4BF4C1C2FBC99E5D43F1230FB436CE621DC910D28",
+          "source_id": "S5-22"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-003": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-5E13DE38210EBA1739969D10AADF466515E36F561308DE1E8BE84F81740D5853",
+          "source_id": "S5-21"
+        },
+        {
+          "mapping_id": "MAP-0AF47092B509208954872AA6356B813610446C6269AE6704C3DBA0FADD6496CC",
+          "source_id": "S5-22"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-004": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-DF1280F2976764E7803FD4AF2CF72FCABE5AAFF82598AF7D52E01CEB63F74A7B",
+          "source_id": "S5-21"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-005": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-E8F96E0D01CF5DB4BDF001CE21EF422F861C72B8A548CB7104D04C033D6BCACA",
+          "source_id": "S5-21"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-006": {
+      "accepted_mappings": [],
+      "outcome": "UNSUPPORTED"
+    },
+    "Q-C06-6.1.3-007": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-FF14F74A8AA8517C701EE1F6CF8EB41312E91283555A66FCD9400E338F080DA1",
+          "source_id": "S5-22"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-008": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-956DFD9BF83536923D375EB10BD2542C1304B0F6569EA5EDA3CF73AAAF6B3250",
+          "source_id": "S5-11"
+        },
+        {
+          "mapping_id": "MAP-87DF7117C60E207F747673FDA7CFBCD84A794DAC96972CC5A9FCF5305F55B0C4",
+          "source_id": "S5-22"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-009": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-4376DD336B002B6C03AB6132B77E004A1A4152852669FFF3BD5B13D833738C61",
+          "source_id": "S5-20"
+        },
+        {
+          "mapping_id": "MAP-21878E1DB1B7339F822A9D39529627268C842414EE09CBF92F8B25AC8BFD83B9",
+          "source_id": "S5-21"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-010": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-8A43514B1FBA2E99B9CA318EFB9725C64A9FC7C37BBA0443CF883E6441C2A119",
+          "source_id": "S5-11"
+        }
+      ],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.1.3-011": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-58C6BF5F9D3F503F8B2B4AC8504D8A01E0822F456E93D9E047A19F1AD467E7E1",
+          "source_id": "S5-21"
+        },
+        {
+          "mapping_id": "MAP-FDD9FC08145A8456769D85660A567F22FF61A019FEA9F0E6AF92BD514D8ABC60",
+          "source_id": "S5-22"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.3-012": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-579E4249981390B1521D7AFB492F0A947EA7D3271E33FB5B47EB3E79BCD2C0E3",
+          "source_id": "S5-20"
+        },
+        {
+          "mapping_id": "MAP-1AC684E2960A6BD3321B0931C0645CB9805F2754CC7D4B8D6B212452AA991455",
+          "source_id": "S5-21"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-6815BA0E1FFB830189A262DD2D7E7E4B595CBD79B6C8B6B2D77D96932999C16B",
+          "source_id": "S5-23"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-002": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-8DA48EC3F7B07EDA309450AFBE2782AAFA104E200ED086CF869DF1FAA4D75FFA",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-003": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-13EF2D0CF74059223E13A79DBED44DE2AA12E8C6D411CA64977A2A5A628C21C5",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-004": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-AE4ECD480D618DFEAF431627FE7C74A940EC32CF14CDB44ABF96414222C6FE2F",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-005": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-46B50E93EDB9BAC7D50011F36774D7437D8E8C183CE346C6E6AB8917F0FDDE18",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-006": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-7CD9FBE7F3BF5148D008857466283B189323B3B5FBA677A5B9834A043A3005D8",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.1.4-007": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-B36B49D2209D163990B2B9D6E479F3E72C5B806FFC9A16BE99274A750D1D6166",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-008": {
+      "accepted_mappings": [],
+      "outcome": "NOT_APPLICABLE"
+    },
+    "Q-C06-6.1.4-009": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-AB751B5DFFAB9C1C6006087429D7A8ABEBDEADF2275A09709950A6E006D8E593",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-010": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-CC8749D719F231D7AF7DF9C7443589560D2F76435C919EBDFD6721383BC334C2",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.1.4-011": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-D972FB632A9651603BD330E0BE403EC60A101709A01E416CAF250098C3986AF7",
+          "source_id": "S5-24"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-28481FAAA9A8BE61C9359ABDCB4A3E47560C0D1EDA70DCE26C31FC5C63545B9C",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-002": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-F927A5E79C63B5796DB9C87808A1EFBA1FCFC8D1C5ED7EB5578CCFBE642DF4BE",
+          "source_id": "S5-11"
+        },
+        {
+          "mapping_id": "MAP-D7E00985DA1CE748230BD61604ECC88BE1457D17315F76043D70F6297C93DAF4",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-003": {
+      "accepted_mappings": [],
+      "outcome": "UNRESOLVED"
+    },
+    "Q-C06-6.2-004": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-09B0436EB4E717052EF033BA4EE8D5CE36D2A003BFD5DD6C5E3B8D7A52EFB962",
+          "source_id": "S5-11"
+        },
+        {
+          "mapping_id": "MAP-61C6B179CD5E75F32F4AE527D6295222CB4D91E99CDDF6C0B39B46D9B96768E4",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-005": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-61B9E02AA9A7175AE9BBED2DC4D1296D2C1DAFB5B7C71621DDF346D862052EE1",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-006": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-7123AA3A3480EAA319E9C257E71835FD8EF013585C5F75FF1174A08327902001",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-007": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-834DBF86EE6EBC2995092C2135B21BFA8F4C120D855BE93A634C548388890CAE",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-008": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-B48FF7FD73C64A0E3C4854C4D50D962C5B62BA10B964AD223CEA210D3BEAB302",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-009": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-2AC8761C9DE4E25DECFE1824E8EBA4E33508A9E2329AFEBD0349EE3B22B1138A",
+          "source_id": "S5-05"
+        },
+        {
+          "mapping_id": "MAP-C4ADBA2AF0E51E598BDD6215B0280AB168581ABE4A80D1183E10E03A759D5682",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-010": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-AD2E5BBE7725FF14BD31BAD008C56EEA8E0C30FB7C36A7462BA8800E128C09A0",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-011": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-00BBD75B8D991F62E0A9BD0E5FC7BBEB38215BCF7B5E4D234728C473DC267DCE",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-012": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-D0E165B41363983A29330352CDA238C249329C40B52C118968CFE0F500FD6C30",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-013": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-D3773DF4DAE55F0D552DA03F4A8BBA884DD04C838EEADBABC30F7052E84DB6F9",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.2-014": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-6A414B2811A8513093186B3ED6BF27653C3B5905B1C2A6822F1F33AA6DABD8FD",
+          "source_id": "S5-25"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    },
+    "Q-C06-6.3-001": {
+      "accepted_mappings": [
+        {
+          "mapping_id": "MAP-2606A69344C80447FA8BE8B03DA6A81E19FAEAA6AB66CA11CDE8197C14DD45B7",
+          "source_id": "S5-26"
+        },
+        {
+          "mapping_id": "MAP-441CCB0ADADDED81D01EF09432A5393BC085DCF764F6BC33DA0EC3A93D536D3A",
+          "source_id": "S5-27"
+        }
+      ],
+      "outcome": "SUPPORTED"
+    }
+  },
+  "clause_outcomes": {
+    "6.1.1": "SUPPORTED",
+    "6.1.2": "UNRESOLVED",
+    "6.1.3": "UNSUPPORTED",
+    "6.1.4": "UNRESOLVED",
+    "6.2": "UNRESOLVED",
+    "6.3": "SUPPORTED"
+  },
+  "events": [
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-42BDD7EFB396F11E32680A823A0FEA6EAFD1350F40FC52F1D0644803C4041653"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-A673937B9191F65E059949830B9E7E67D8834B614065A28EFA90171024AEF6CF"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-F59365C4C534504DA570573673DBB523E564E68E10F1C5BF6D484D7DD4EB62C1"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-8E2ABB8AC3CCEFDC1CC155F196BE7B84AE9C11DF6C81D5EFA1C5067A0387EAF4"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-25C19DB3EFAFA16654D59ED07DB43AAB01A17815648F738128266525FE075C20"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-139DC41DFADA94444568EBC3BCC8EE96AED18D8A93E63BFBC4F863A3BDCFF46E"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-5C0D51812324CB34C841405D6ED7D7AC4081F8A060F945B06052B6A0D3223826"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-8F597E4356F6286331E7C9493B940865C3A6EB0FF44E8219EA5B7F2624A1E4E7"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-47DFE3E4B4FD6C9489CD7A04C207C2FCCDF0A930B5C4CDF70FADD9DFBCD37BDD"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-90D471EAD4B9F1239A3C2704A78CAC893D2C043F967C1EFAAD48E5A2D16849B2"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-AA9D1967E15C3939308E2E4E36C1DEAD274659D0EAE34FAD73159397DB9B9B27"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-CB27041593753477740258E1D5798DCC6A8DF503EE4C8D1213E02A95C70197CC"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-6311074B946BC969AA8AD8B7F2AB2AFCD748D405BF40449AD515AE338F852E9E"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-A2A610A0B12E3C2235B959EA61A8D4AD9D6417122F67CACD1078DE039AE9FF7C"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-6F9F576C4A2982C3DE5D4902081B60567A638032C6F2BE303CF8A4954A2D84E9"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-FE3B19F2F1885310D7D24C4ADF009FA936B2B0D86E125CC10B4B8D508B8C4F45"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-405B162527D764DBDCDF1E2815AB4069443D6B3A1DCD6FB4063357C52B3FFBB4"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-51322B4F569AEFB3A85038CAEEAD8297B360B771C48015A0EF2FAA70AF7D5795"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-C572041B3DC06E168229AA6370B147889872E985EC371183B7C51BB1B964CC71"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-C25A4631F62AFBEA812E74847B500B1D6F2CE9734AC75725C8EB169AA30EC812"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-B36D98BC2EB1B28FC6F23A64BB8E7AC9A142B794C7C8A6A510B1E1DAF43FD7FF"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-04A6B73E7EECEFAF59DF5276316C1666BD69CCA21D7F73C7727F6E21BED1395F"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-426EF1EE752D44CF309AF56D70CC4E33B3D64898F4A6F4295E7593B3A8922E61"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-46322EBBB9B04513B7CAFD4CDF5C796AE15E045E06E142C7E92640D59B7CEFC8"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-237144312A15902D38423675545020417289F27924CDF2B8FDFB6F26992BCAB8"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-8074C6B1FC3D7CD5DF95860D08D9A4A890FE0817332CFD021BD4AEA41A8CA00A"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-5BC0793A66BF3D866DC5B6205F22AC8112D64E7D6F510F5F9C888E3A983AC298"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-BE4B452109C52D2A10955BC8280246184CE96703EC134F1F3E9D4859457146F0"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-16589506FC1C1A085348E86DF0C7BF39B44BB9F8379258C43D824F5728DB6140"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-6C4117FD4BBD69E3EA762153190CB3B60D2575A3EC9223E7D0E41508BE453C99"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-CCCA450BC5D3375CF63933CB30CC93EFF1C61DF0C2F0EA488B5FB5B06D64A2D5"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-963109FB39AF48E210CC08B5F6DFEC854394E9D5122692FB5C7EB07768DE7BA2"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-0F42F878734EBF8BD97B9D90D926B73A88E9EA0254302D7A4105A542ACC2194F"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-11610CC47915BDD587A66D8C9616BCA7FD87D11D964E9E27C74F8386B457261D"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-A5B49CB7BF02F2C4A12C3BDBF919E7B78495612680B7D71FC1F9299B73516FB6"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-4AC2FDEEEF255A45AC5CAAB8E44E6F58EC091B73FF2427E068C83B04E9F9F0A5"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-2606CD40A702B47FF56CC5C56A4F7AE9EC08874485D22C0FC8553077CFFCEB89"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-F5AFAA7F7191D7512098D705DAE40958D9631B316B60F1731A7012B5FB80151C"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-3662309CD6FA9507A92CECA177CC6E52750A181CD58420981635DFEF2ABC3612"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-AECE3199C6380D44B4D0831121E90F6350B69A0C31839BDD73DE3D84518FAA93"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-9B610C09234DE0065408755699A18A35F24B5A17B3ABA09048A91754C8A1EC91"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-E579479412969D17537E7D92FE89B17B1960DFA8B9E16D597E49B98D071FAF58"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-A9DA7E90C53393FA8CC658B9A6900CBDF2160EFCEFA479D7932ED4B5F68F629B"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-96962681EBFF3CFA40C10BD65719C4F189282644FA98B5664A32E329B8E2E44A"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-EC2E8BECEEA3301DFF422DB93F16123E5C9E24DD9694580986F4C7D0193B3F7A"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-6C1CCC070FEACF618A97A578A5BEF2B188A146C969F63BDA73F0B50B74761745"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-CA59F02EEC5A1C759E9B433940BE1D375ED589ACBCEB394A70C3296639F64DFE"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-3F40A98ECE10BCA907E91787C135A3D98202A0F7D1A1AB8121B9892DAA59728F"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-300351E708DF889478D1D2FF757E2CC5442C5BD5DFDE26CDEED202446C5111BD"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-198C9A78539CCF18145028ACF7A79B847C9EA312E4DC3CF6CD67891CE56782FF"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-B43CF8B8B5A7277C5914982BC906BBC3D21459CC3CBC1E40C0B56D683C325AAB"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-8F47BC640C754A3D014F269A926D4F2603954D3C11DE14C3145A7FD265A56B55"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-AA47CF67C705B81BE8536837C7F564DD105C26BCB71A99ADD7BB0933E3F6ABE3"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-E9284E6A81A6127075AE944E02B8142FA78F6D5C806568084CF9012C54B94555"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-E4EF22DF74E5A866509376C84711F0A24AAAAF2713CAA94B9B268C6BE0F96799"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-17958C53C5121F6AB9E08285EF9A47A553AA8DE1F62FB792BCBA34ECB913A335"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-D70814907E997A0E77D800D375AAEF69982CFB4C11D393B8048BEA878C05D8C1"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-2EC4629B12BC4D41521A58A151417815F1EF4426459BC1E75FF96E90CAC61CE1"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-C58D5601CF0EEFA2F91469BF1F3F064DB4F8522D6FDE542443D1FE2F677B946B"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-1CA39500BDFD1A6343A6B85BF2A6E5CF7CEDA8D17D4C7AA4524087BEFFBFD56C"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-9E688E42330AE60C7103D288A18B935AC96ADD3060DD762BA3F294860DF8B198"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-22858A041DBE8C56EC030F22258EF177C0D9868F95297B9BED9CE58419E42C75"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-EBA67DDD2FA16BD3F907DD0418B44AFFF73164A4648CDDC4B902E0656B77130D"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-E42D70DA735FA0A76CB92E066AA68FCFAFFB73D9356250129BB1B1451810AE3B"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-B225977F56F659CE828D38E9BECE2AF4FF1DF50326A1259BC727C99854B1BCDA"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-19E805643DA2BB8EBE4FFBA64A7A1BF50CD09B9E1A9DAA0F20735CB71DF731F1"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-7EF983A4299BF41352528BA25A078326C07D4E4CF934FFA30AC2E3BE217D8739"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-154EC6060D8C47C91C78E7E85431A40E585B7CA765C8B4AB3BD6EF8213AF8C6C"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-A17300DBF25D69B4655567557DFEB1A19BBC22A138EF4B6E8E956292D876F3A3"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-AD71632C6BF3AF868151923F68650B2DB329D92F28EEDB7DED5651AC5C38C897"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-55DB6672A3E73A2FE4421F24D331DB101DF2DC8FDBDA273FCC0F14D2614E5D25"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-F9EEFFAF40D695A1D62CAA38AFBF0A29FB35E389C017E2E16E691964EEE9A6D4"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-0674623EB6936FE029EB251B2F4CB950A6E160EDDE4CE8CD201D5B151E937206"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-B903B043080699FCB310B7B182F7435668134ACCE7E72558DB1D80E7A0C3E826"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-643E3F718ED8A33598ED0B33AACED93A67B06B2B78C8CD7CEDE9019EA378E348"
+    },
+    {
+      "event_type": "INTEGRITY_CHECKED",
+      "subject_id": "LCR-6DAA20BF367FFB45A4E4A6A4594B95515DF77A4AAA551D33EE25DDD19EFC6C9F"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-AA9D1967E15C3939308E2E4E36C1DEAD274659D0EAE34FAD73159397DB9B9B27"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-55DB6672A3E73A2FE4421F24D331DB101DF2DC8FDBDA273FCC0F14D2614E5D25"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-22858A041DBE8C56EC030F22258EF177C0D9868F95297B9BED9CE58419E42C75"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-0F42F878734EBF8BD97B9D90D926B73A88E9EA0254302D7A4105A542ACC2194F"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-C572041B3DC06E168229AA6370B147889872E985EC371183B7C51BB1B964CC71"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-198C9A78539CCF18145028ACF7A79B847C9EA312E4DC3CF6CD67891CE56782FF"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-42BDD7EFB396F11E32680A823A0FEA6EAFD1350F40FC52F1D0644803C4041653"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-6C4117FD4BBD69E3EA762153190CB3B60D2575A3EC9223E7D0E41508BE453C99"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-CA59F02EEC5A1C759E9B433940BE1D375ED589ACBCEB394A70C3296639F64DFE"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-9B610C09234DE0065408755699A18A35F24B5A17B3ABA09048A91754C8A1EC91"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-FE3B19F2F1885310D7D24C4ADF009FA936B2B0D86E125CC10B4B8D508B8C4F45"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-643E3F718ED8A33598ED0B33AACED93A67B06B2B78C8CD7CEDE9019EA378E348"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-2EC4629B12BC4D41521A58A151417815F1EF4426459BC1E75FF96E90CAC61CE1"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-154EC6060D8C47C91C78E7E85431A40E585B7CA765C8B4AB3BD6EF8213AF8C6C"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-BE4B452109C52D2A10955BC8280246184CE96703EC134F1F3E9D4859457146F0"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-A673937B9191F65E059949830B9E7E67D8834B614065A28EFA90171024AEF6CF"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-8F597E4356F6286331E7C9493B940865C3A6EB0FF44E8219EA5B7F2624A1E4E7"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-5BC0793A66BF3D866DC5B6205F22AC8112D64E7D6F510F5F9C888E3A983AC298"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-AECE3199C6380D44B4D0831121E90F6350B69A0C31839BDD73DE3D84518FAA93"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-6DAA20BF367FFB45A4E4A6A4594B95515DF77A4AAA551D33EE25DDD19EFC6C9F"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-8F47BC640C754A3D014F269A926D4F2603954D3C11DE14C3145A7FD265A56B55"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-8E2ABB8AC3CCEFDC1CC155F196BE7B84AE9C11DF6C81D5EFA1C5067A0387EAF4"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-47DFE3E4B4FD6C9489CD7A04C207C2FCCDF0A930B5C4CDF70FADD9DFBCD37BDD"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-04A6B73E7EECEFAF59DF5276316C1666BD69CCA21D7F73C7727F6E21BED1395F"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-6C1CCC070FEACF618A97A578A5BEF2B188A146C969F63BDA73F0B50B74761745"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-96962681EBFF3CFA40C10BD65719C4F189282644FA98B5664A32E329B8E2E44A"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-16589506FC1C1A085348E86DF0C7BF39B44BB9F8379258C43D824F5728DB6140"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-90D471EAD4B9F1239A3C2704A78CAC893D2C043F967C1EFAAD48E5A2D16849B2"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-963109FB39AF48E210CC08B5F6DFEC854394E9D5122692FB5C7EB07768DE7BA2"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-E42D70DA735FA0A76CB92E066AA68FCFAFFB73D9356250129BB1B1451810AE3B"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-EBA67DDD2FA16BD3F907DD0418B44AFFF73164A4648CDDC4B902E0656B77130D"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-139DC41DFADA94444568EBC3BCC8EE96AED18D8A93E63BFBC4F863A3BDCFF46E"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-3F40A98ECE10BCA907E91787C135A3D98202A0F7D1A1AB8121B9892DAA59728F"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-B903B043080699FCB310B7B182F7435668134ACCE7E72558DB1D80E7A0C3E826"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-4AC2FDEEEF255A45AC5CAAB8E44E6F58EC091B73FF2427E068C83B04E9F9F0A5"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-B225977F56F659CE828D38E9BECE2AF4FF1DF50326A1259BC727C99854B1BCDA"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-C25A4631F62AFBEA812E74847B500B1D6F2CE9734AC75725C8EB169AA30EC812"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-6F9F576C4A2982C3DE5D4902081B60567A638032C6F2BE303CF8A4954A2D84E9"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-AA47CF67C705B81BE8536837C7F564DD105C26BCB71A99ADD7BB0933E3F6ABE3"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-6311074B946BC969AA8AD8B7F2AB2AFCD748D405BF40449AD515AE338F852E9E"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-426EF1EE752D44CF309AF56D70CC4E33B3D64898F4A6F4295E7593B3A8922E61"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-19E805643DA2BB8EBE4FFBA64A7A1BF50CD09B9E1A9DAA0F20735CB71DF731F1"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-3662309CD6FA9507A92CECA177CC6E52750A181CD58420981635DFEF2ABC3612"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-E579479412969D17537E7D92FE89B17B1960DFA8B9E16D597E49B98D071FAF58"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-300351E708DF889478D1D2FF757E2CC5442C5BD5DFDE26CDEED202446C5111BD"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-5C0D51812324CB34C841405D6ED7D7AC4081F8A060F945B06052B6A0D3223826"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-F5AFAA7F7191D7512098D705DAE40958D9631B316B60F1731A7012B5FB80151C"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-A9DA7E90C53393FA8CC658B9A6900CBDF2160EFCEFA479D7932ED4B5F68F629B"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-A2A610A0B12E3C2235B959EA61A8D4AD9D6417122F67CACD1078DE039AE9FF7C"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-46322EBBB9B04513B7CAFD4CDF5C796AE15E045E06E142C7E92640D59B7CEFC8"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-E4EF22DF74E5A866509376C84711F0A24AAAAF2713CAA94B9B268C6BE0F96799"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-AD71632C6BF3AF868151923F68650B2DB329D92F28EEDB7DED5651AC5C38C897"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-B43CF8B8B5A7277C5914982BC906BBC3D21459CC3CBC1E40C0B56D683C325AAB"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-F59365C4C534504DA570573673DBB523E564E68E10F1C5BF6D484D7DD4EB62C1"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-CB27041593753477740258E1D5798DCC6A8DF503EE4C8D1213E02A95C70197CC"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-E9284E6A81A6127075AE944E02B8142FA78F6D5C806568084CF9012C54B94555"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-7EF983A4299BF41352528BA25A078326C07D4E4CF934FFA30AC2E3BE217D8739"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-51322B4F569AEFB3A85038CAEEAD8297B360B771C48015A0EF2FAA70AF7D5795"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-A17300DBF25D69B4655567557DFEB1A19BBC22A138EF4B6E8E956292D876F3A3"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-237144312A15902D38423675545020417289F27924CDF2B8FDFB6F26992BCAB8"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-17958C53C5121F6AB9E08285EF9A47A553AA8DE1F62FB792BCBA34ECB913A335"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-F9EEFFAF40D695A1D62CAA38AFBF0A29FB35E389C017E2E16E691964EEE9A6D4"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-0674623EB6936FE029EB251B2F4CB950A6E160EDDE4CE8CD201D5B151E937206"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-9E688E42330AE60C7103D288A18B935AC96ADD3060DD762BA3F294860DF8B198"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-1CA39500BDFD1A6343A6B85BF2A6E5CF7CEDA8D17D4C7AA4524087BEFFBFD56C"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-405B162527D764DBDCDF1E2815AB4069443D6B3A1DCD6FB4063357C52B3FFBB4"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-D70814907E997A0E77D800D375AAEF69982CFB4C11D393B8048BEA878C05D8C1"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-11610CC47915BDD587A66D8C9616BCA7FD87D11D964E9E27C74F8386B457261D"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-8074C6B1FC3D7CD5DF95860D08D9A4A890FE0817332CFD021BD4AEA41A8CA00A"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-A5B49CB7BF02F2C4A12C3BDBF919E7B78495612680B7D71FC1F9299B73516FB6"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-25C19DB3EFAFA16654D59ED07DB43AAB01A17815648F738128266525FE075C20"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-B36D98BC2EB1B28FC6F23A64BB8E7AC9A142B794C7C8A6A510B1E1DAF43FD7FF"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-CCCA450BC5D3375CF63933CB30CC93EFF1C61DF0C2F0EA488B5FB5B06D64A2D5"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-C58D5601CF0EEFA2F91469BF1F3F064DB4F8522D6FDE542443D1FE2F677B946B"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-EC2E8BECEEA3301DFF422DB93F16123E5C9E24DD9694580986F4C7D0193B3F7A"
+    },
+    {
+      "event_type": "CONTENT_REVIEW_RECORDED",
+      "subject_id": "LCR-2606CD40A702B47FF56CC5C56A4F7AE9EC08874485D22C0FC8553077CFFCEB89"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-AA9D1967E15C3939308E2E4E36C1DEAD274659D0EAE34FAD73159397DB9B9B27"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-55DB6672A3E73A2FE4421F24D331DB101DF2DC8FDBDA273FCC0F14D2614E5D25"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-22858A041DBE8C56EC030F22258EF177C0D9868F95297B9BED9CE58419E42C75"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-0F42F878734EBF8BD97B9D90D926B73A88E9EA0254302D7A4105A542ACC2194F"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-C572041B3DC06E168229AA6370B147889872E985EC371183B7C51BB1B964CC71"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-198C9A78539CCF18145028ACF7A79B847C9EA312E4DC3CF6CD67891CE56782FF"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-42BDD7EFB396F11E32680A823A0FEA6EAFD1350F40FC52F1D0644803C4041653"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-6C4117FD4BBD69E3EA762153190CB3B60D2575A3EC9223E7D0E41508BE453C99"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-CA59F02EEC5A1C759E9B433940BE1D375ED589ACBCEB394A70C3296639F64DFE"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-9B610C09234DE0065408755699A18A35F24B5A17B3ABA09048A91754C8A1EC91"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-FE3B19F2F1885310D7D24C4ADF009FA936B2B0D86E125CC10B4B8D508B8C4F45"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-643E3F718ED8A33598ED0B33AACED93A67B06B2B78C8CD7CEDE9019EA378E348"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-2EC4629B12BC4D41521A58A151417815F1EF4426459BC1E75FF96E90CAC61CE1"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-154EC6060D8C47C91C78E7E85431A40E585B7CA765C8B4AB3BD6EF8213AF8C6C"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-BE4B452109C52D2A10955BC8280246184CE96703EC134F1F3E9D4859457146F0"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-A673937B9191F65E059949830B9E7E67D8834B614065A28EFA90171024AEF6CF"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-8F597E4356F6286331E7C9493B940865C3A6EB0FF44E8219EA5B7F2624A1E4E7"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-5BC0793A66BF3D866DC5B6205F22AC8112D64E7D6F510F5F9C888E3A983AC298"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-AECE3199C6380D44B4D0831121E90F6350B69A0C31839BDD73DE3D84518FAA93"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-6DAA20BF367FFB45A4E4A6A4594B95515DF77A4AAA551D33EE25DDD19EFC6C9F"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-8F47BC640C754A3D014F269A926D4F2603954D3C11DE14C3145A7FD265A56B55"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-8E2ABB8AC3CCEFDC1CC155F196BE7B84AE9C11DF6C81D5EFA1C5067A0387EAF4"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-47DFE3E4B4FD6C9489CD7A04C207C2FCCDF0A930B5C4CDF70FADD9DFBCD37BDD"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-04A6B73E7EECEFAF59DF5276316C1666BD69CCA21D7F73C7727F6E21BED1395F"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-6C1CCC070FEACF618A97A578A5BEF2B188A146C969F63BDA73F0B50B74761745"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-96962681EBFF3CFA40C10BD65719C4F189282644FA98B5664A32E329B8E2E44A"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-16589506FC1C1A085348E86DF0C7BF39B44BB9F8379258C43D824F5728DB6140"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-90D471EAD4B9F1239A3C2704A78CAC893D2C043F967C1EFAAD48E5A2D16849B2"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-963109FB39AF48E210CC08B5F6DFEC854394E9D5122692FB5C7EB07768DE7BA2"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-E42D70DA735FA0A76CB92E066AA68FCFAFFB73D9356250129BB1B1451810AE3B"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-EBA67DDD2FA16BD3F907DD0418B44AFFF73164A4648CDDC4B902E0656B77130D"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-139DC41DFADA94444568EBC3BCC8EE96AED18D8A93E63BFBC4F863A3BDCFF46E"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-3F40A98ECE10BCA907E91787C135A3D98202A0F7D1A1AB8121B9892DAA59728F"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-B903B043080699FCB310B7B182F7435668134ACCE7E72558DB1D80E7A0C3E826"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-4AC2FDEEEF255A45AC5CAAB8E44E6F58EC091B73FF2427E068C83B04E9F9F0A5"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-B225977F56F659CE828D38E9BECE2AF4FF1DF50326A1259BC727C99854B1BCDA"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-C25A4631F62AFBEA812E74847B500B1D6F2CE9734AC75725C8EB169AA30EC812"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-6F9F576C4A2982C3DE5D4902081B60567A638032C6F2BE303CF8A4954A2D84E9"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-AA47CF67C705B81BE8536837C7F564DD105C26BCB71A99ADD7BB0933E3F6ABE3"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-6311074B946BC969AA8AD8B7F2AB2AFCD748D405BF40449AD515AE338F852E9E"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-426EF1EE752D44CF309AF56D70CC4E33B3D64898F4A6F4295E7593B3A8922E61"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-19E805643DA2BB8EBE4FFBA64A7A1BF50CD09B9E1A9DAA0F20735CB71DF731F1"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-3662309CD6FA9507A92CECA177CC6E52750A181CD58420981635DFEF2ABC3612"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-E579479412969D17537E7D92FE89B17B1960DFA8B9E16D597E49B98D071FAF58"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-300351E708DF889478D1D2FF757E2CC5442C5BD5DFDE26CDEED202446C5111BD"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-5C0D51812324CB34C841405D6ED7D7AC4081F8A060F945B06052B6A0D3223826"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-F5AFAA7F7191D7512098D705DAE40958D9631B316B60F1731A7012B5FB80151C"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-A2A610A0B12E3C2235B959EA61A8D4AD9D6417122F67CACD1078DE039AE9FF7C"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-46322EBBB9B04513B7CAFD4CDF5C796AE15E045E06E142C7E92640D59B7CEFC8"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-E4EF22DF74E5A866509376C84711F0A24AAAAF2713CAA94B9B268C6BE0F96799"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-AD71632C6BF3AF868151923F68650B2DB329D92F28EEDB7DED5651AC5C38C897"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-B43CF8B8B5A7277C5914982BC906BBC3D21459CC3CBC1E40C0B56D683C325AAB"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-F59365C4C534504DA570573673DBB523E564E68E10F1C5BF6D484D7DD4EB62C1"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-CB27041593753477740258E1D5798DCC6A8DF503EE4C8D1213E02A95C70197CC"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-E9284E6A81A6127075AE944E02B8142FA78F6D5C806568084CF9012C54B94555"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-7EF983A4299BF41352528BA25A078326C07D4E4CF934FFA30AC2E3BE217D8739"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-51322B4F569AEFB3A85038CAEEAD8297B360B771C48015A0EF2FAA70AF7D5795"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-A17300DBF25D69B4655567557DFEB1A19BBC22A138EF4B6E8E956292D876F3A3"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-237144312A15902D38423675545020417289F27924CDF2B8FDFB6F26992BCAB8"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-17958C53C5121F6AB9E08285EF9A47A553AA8DE1F62FB792BCBA34ECB913A335"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-F9EEFFAF40D695A1D62CAA38AFBF0A29FB35E389C017E2E16E691964EEE9A6D4"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-0674623EB6936FE029EB251B2F4CB950A6E160EDDE4CE8CD201D5B151E937206"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-1CA39500BDFD1A6343A6B85BF2A6E5CF7CEDA8D17D4C7AA4524087BEFFBFD56C"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-405B162527D764DBDCDF1E2815AB4069443D6B3A1DCD6FB4063357C52B3FFBB4"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-D70814907E997A0E77D800D375AAEF69982CFB4C11D393B8048BEA878C05D8C1"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-11610CC47915BDD587A66D8C9616BCA7FD87D11D964E9E27C74F8386B457261D"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-8074C6B1FC3D7CD5DF95860D08D9A4A890FE0817332CFD021BD4AEA41A8CA00A"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-A5B49CB7BF02F2C4A12C3BDBF919E7B78495612680B7D71FC1F9299B73516FB6"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-25C19DB3EFAFA16654D59ED07DB43AAB01A17815648F738128266525FE075C20"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-B36D98BC2EB1B28FC6F23A64BB8E7AC9A142B794C7C8A6A510B1E1DAF43FD7FF"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-CCCA450BC5D3375CF63933CB30CC93EFF1C61DF0C2F0EA488B5FB5B06D64A2D5"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-C58D5601CF0EEFA2F91469BF1F3F064DB4F8522D6FDE542443D1FE2F677B946B"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-EC2E8BECEEA3301DFF422DB93F16123E5C9E24DD9694580986F4C7D0193B3F7A"
+    },
+    {
+      "event_type": "EVIDENCE_ACCEPTANCE_RECORDED",
+      "subject_id": "ACC-2606CD40A702B47FF56CC5C56A4F7AE9EC08874485D22C0FC8553077CFFCEB89"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-50FB6741F3B0C7E765A6D2394456CAD4A25AEA9B6BCA8B2F54258C4357BF5820"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-063A6812D7504722AD477B419ECD00380F4DAF7798F9837B2B25B25BAE9B3979"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-47E68A5A610FCE951F4FDD8974D0D13E3CBB8E0D81C72C75B9557192DBBB638D"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-A9DB6A209180271499F76FD6E93A63E27E31336BFC74E382BC5A1910E134BAEE"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-1C080898D34532C263D4C7484E3A17B857F3CDA58FDD6A1D2F0A39BF094C04AB"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-752D611C5FD350CCCC5D987D83062D0458C8E7205A963FEE11C8278AF6D9DBA7"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-6C3D0A2841444AD948EFA49267BCA88225B00212615840804015F5793F509CDB"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-1886D910A9AB45091793FA756A0147EE65D8768BC20579C11F4D2E38C667B9B5"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-9BBF2521068CF33FB766D16F4BCE5D5A87911C5E05012FE85305DF5CFB4A1233"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-BF1923FDEAD441C873760DF08592B4E96AB16BF291F51B62D9845D4309DB1DE7"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-76A6C40F48FF30DED65028305AE7D8B8F1B1C9FEC1901D9F33F3FC60FF0E7FD0"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-46E0CA322A5662E643F779D9638BBED573AF445B2D6D8BC4AF17FD772006A244"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-F14BDD837973D454BFAECCCB326DB8A7451AEEAFFEE3366915B191B0FD0D79FA"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-6FA045D4519B5C79330B49F5E90DF18121F49A0CAFC11C8C66FA7C22256EA42C"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-C8F17361CA53D9D44157E668E46AC8F8D04C0116FD28C03020248C7724226380"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-C14B3B3798BE1B087550C55C83D9428D7804193B6ABD9F514BE109D192AD6B0C"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-D88802DF39636E9C70C3CC0B44A2CADB6FD90BFC09131B7C1561A66A7AE7D03B"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-FD9F26F0402F53A047D82AFCE3E29B1BD84698FE93AB6890B88819174122D31D"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-4118948C10BF792B194428D03169E2082714D218E11097E2C2C14169D9C181F1"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-8E3BA4A782250EC03872CF5920F7F4228FE43D9EA6607FDCE3D515562406B707"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-931DF2D19520B9F0FA82A0A7BC07D620215F9214BFDC426DED363E5A81F0BAB6"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-1271B56F45985E983D3ED814FC631B6F9F45C2AF1FC67B9AE365FB31BC985085"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-65C4F780761184981BC6396E233FF98D50E9918F2D230C29237F10E1DC56D94B"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-88C74B5C2921653985D5D22B4849911994A7EBB67BBEFFA683E9DF3145625ED5"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-B4A52A8A06C3F17663523CCF9A0E57D1CE16B200678F04B1B052EE75CDF16436"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-01F75D44C8528DA1F851C400485BA7C1C763AB9D3BA31C287D5CAE84C326D5EB"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-DF83F1D181C2BF9652F673DE1F24A29A883B18D450E5FCFD6CC3C8AD8CBCC7CC"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-F5A901E51A55B48369C2868BD000B8B8805A6DEEEC6AF0C1DAEAA98B58BFF6F9"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-34F46FBACB05F3E4CE8061250289D194F2DD690CEA093386156D4B7CE5F5D35F"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-34FCE1558915BE4D2C860F7C82A61123FC541E0516B313D0DAD223590F66D02B"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-1CAB5ABA997A32FE46FE3241AB5AF402E3876493CEF8A9F167AB94927EA909B9"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-F83C096FF01BE599AA78655FFB71853C714990FDB67A18F4177AA55387DF9B86"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-E3E577366280EE57424AFC64D97FC82784BA34F0AA87A325D6E4FB7F090A85A7"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-B9EEF3ED0EDCCAE05BEAA771EE28F7692574F5B398F122F09A0B34F56F140B90"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-667A36CE86D08AADFA3CE8985B160E8F00D255979180B92F94D3048588C97750"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-F8F91186DD58450EC5D19084BD1F701C04D01364A5C8AA077BBD71F96EF883DF"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-A8EA377ED0254DB31BD73D254D33338B7DD14DB89980EE7FD68DF0A889C4147D"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-3BD1CC86A9C777320AD65C25498082316AA075489E3EC8417F6B6BBDF3F83A5B"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-8BA36811455626E55D90FA0F639FA6C0EAF3EA5A6C231AF7E86066F158A2D8B7"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-C8452EA9E4E72B6CF8CD34981F52C93A5CDD256777AD814966DC0C0689CEC4EB"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-5B59DABA197E84B162425E8CD918B87BCCFD3ECDF9F3F7DF9DF6661A86E9DC49"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-06DF2877CA986EDF5754FB1FBA7722D7214EFF78DE4D39105E380A6A762F0B97"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-FF0EE43F5A0F60411C0D09943FA9C26AD26482FCB5B73FCB8AFA701449E6F95B"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-83B73C268154A6B3F26A8569334C27AFE73A82BAFF79199164D7C9BA94F1D9BE"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-BA4315B729D0D0548221076296F253B16CAAF1E42D717C61A4330964CBC2A292"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-758602F62F643B6FBFD9B79F5490FC7CD9799083F55E198F8389DA63E3699D74"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-E30A2B4667278B77407CB8526BCA78A4F8084C16267F63AD6E8A7FFC2FCFE73D"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-C6E8623B2BC9BCE35885E49CB4C3C1E8288ECFCC22AB6D48A98E50C60FDC9A1F"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-A2BAF1CBB43FD316EA467393B17D17FE9F2386209E7994BF8233BF44245890B3"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-21CAF726E39AD545C87CB8DC4F6FADE34689EF885338028C852C661C350124D5"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-700673A87B880B503E82878EFB59401848005246108EE5C01A62AFA9704F0377"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-4AAF9D0CD5A1B9DC463FC71EDC932926520D0297EBE24AA76D7A018B662A4028"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-4765B55CF65CE5BCA477B654F549332F843F123106235E61D83BF168D36BB018"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-4E712FAB063F1950D61EC5506538DCC1C267E7F84E2B564D2CC69E32580FB6AC"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-D0652A58CA2669D66D912F55C95078E41D0292294BA9651353F6DC63A7DE0874"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-DCD5F23D35FA62636B9FCBC0957946FE5153BF7AF9E9B479C079375ADD74EE62"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-DFB7E566FB73655057197523B709A63373558735028791E4F348A406902C8C40"
+    },
+    {
+      "event_type": "REQUIREMENT_ASSESSED",
+      "subject_id": "REQ-473C4F5AED34F6319F164D4DBCF298767F853EB7D3C742CB6116F047986912D5"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-487AFFA4B7BC14366F4469E9A057AC246E539BED2A7F984C7145C0D8606B8358"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-C0C1A0E16034336EA355F2F1D00581C58D4D19F0FD05E4608173F6DC6ECB0678"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-7000164EA551A1123B881A19FC3B7C26298B3BCE6AC895C57CB744B3B14711AE"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-A313648B48F65A286DB74562A013A8D0009458427A07ECB10EA4F2F49A509978"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-1867D5B9293FCE8392AF9A3D9CCCACB85BA640306789A0DD5D290B3B1C7EACA8"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-59DEB9D7E5663F9480E673A186A8AA7309734AF5CC21061C3668DFFD81E79A5E"
+    },
+    {
+      "event_type": "FINDING_RECORDED",
+      "subject_id": "FND-9B58881FCB8C650CA7ED0E3727D2E6D5557D363AAB0DD4EBCCACAE7FD35F9E04"
+    },
+    {
+      "event_type": "REPORT_STATE_CHANGED",
+      "subject_id": "RPT-2B1B4B82223AFBCA9C27EF8EA1DDD80317D88CF52E4D4F07709CF134873FE4DA"
+    }
+  ],
+  "findings": [
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-487AFFA4B7BC14366F4469E9A057AC246E539BED2A7F984C7145C0D8606B8358",
+      "question_id": "Q-C06-6.1.2-001"
+    },
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-C0C1A0E16034336EA355F2F1D00581C58D4D19F0FD05E4608173F6DC6ECB0678",
+      "question_id": "Q-C06-6.1.2-002"
+    },
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-7000164EA551A1123B881A19FC3B7C26298B3BCE6AC895C57CB744B3B14711AE",
+      "question_id": "Q-C06-6.1.2-005"
+    },
+    {
+      "disposition": "ACCEPTED",
+      "finding_id": "FND-A313648B48F65A286DB74562A013A8D0009458427A07ECB10EA4F2F49A509978",
+      "question_id": "Q-C06-6.1.3-006"
+    },
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-1867D5B9293FCE8392AF9A3D9CCCACB85BA640306789A0DD5D290B3B1C7EACA8",
+      "question_id": "Q-C06-6.1.3-010"
+    },
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-59DEB9D7E5663F9480E673A186A8AA7309734AF5CC21061C3668DFFD81E79A5E",
+      "question_id": "Q-C06-6.1.4-006"
+    },
+    {
+      "disposition": "PENDING",
+      "finding_id": "FND-9B58881FCB8C650CA7ED0E3727D2E6D5557D363AAB0DD4EBCCACAE7FD35F9E04",
+      "question_id": "Q-C06-6.2-003"
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "FG01",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG02",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG03",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG04",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG05",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG06",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG07",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG08",
+      "reason_code": "unresolved_mandatory_questions",
+      "status": "FAIL"
+    },
+    {
+      "gate_id": "FG09",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG10",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG11",
+      "reason_code": "finding_dispositions_missing",
+      "status": "FAIL"
+    },
+    {
+      "gate_id": "FG12",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG13",
+      "reason_code": null,
+      "status": "PASS"
+    },
+    {
+      "gate_id": "FG14",
+      "reason_code": null,
+      "status": "PASS"
+    }
+  ],
+  "pending_finding_ids": [
+    "FND-1867D5B9293FCE8392AF9A3D9CCCACB85BA640306789A0DD5D290B3B1C7EACA8",
+    "FND-487AFFA4B7BC14366F4469E9A057AC246E539BED2A7F984C7145C0D8606B8358",
+    "FND-59DEB9D7E5663F9480E673A186A8AA7309734AF5CC21061C3668DFFD81E79A5E",
+    "FND-7000164EA551A1123B881A19FC3B7C26298B3BCE6AC895C57CB744B3B14711AE",
+    "FND-9B58881FCB8C650CA7ED0E3727D2E6D5557D363AAB0DD4EBCCACAE7FD35F9E04",
+    "FND-C0C1A0E16034336EA355F2F1D00581C58D4D19F0FD05E4608173F6DC6ECB0678"
+  ],
+  "publication_status": null,
+  "report_status": "DRAFT",
+  "scenario_id": "SCN-C06-02-INCOMPLETE",
+  "unresolved_requirement_assessment_ids": [
+    "REQ-34FCE1558915BE4D2C860F7C82A61123FC541E0516B313D0DAD223590F66D02B",
+    "REQ-3BD1CC86A9C777320AD65C25498082316AA075489E3EC8417F6B6BBDF3F83A5B",
+    "REQ-46E0CA322A5662E643F779D9638BBED573AF445B2D6D8BC4AF17FD772006A244",
+    "REQ-758602F62F643B6FBFD9B79F5490FC7CD9799083F55E198F8389DA63E3699D74",
+    "REQ-76A6C40F48FF30DED65028305AE7D8B8F1B1C9FEC1901D9F33F3FC60FF0E7FD0",
+    "REQ-C8F17361CA53D9D44157E668E46AC8F8D04C0116FD28C03020248C7724226380"
+  ],
+  "workflow_state": "BLOCKED"
+}

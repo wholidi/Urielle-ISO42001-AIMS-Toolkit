@@ -23,8 +23,6 @@ Risk assessment link: SYN-RA-01 assesses SYN-AI-01 on 2030-01-08 and records
 how the two significant findings inform SYN-RISK-01 and SYN-RISK-02.
 Synthetic approval granted: SYN-PERSON-01, 2030-01-07, SYN-APR-24.
 
-Sharing log for SCN-C06-01-COMPLETE scope: severity and mitigation summary
+Sharing log: severity and mitigation summary
 for SYN-IMP-01 and SYN-IMP-02 shared 2030-01-08 with SYN-IP-01 (support team)
 and SYN-IP-02 (service-user panel), reference SYN-SHARE-24.
-SCN-C06-02-INCOMPLETE uses a closed internal replay. No service-user panel
-participates in that scope and there is no external sharing trigger.
